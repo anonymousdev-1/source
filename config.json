@@ -1,0 +1,48 @@
+{
+  "source": {
+    "name": "anonymousdev-1",
+    "identifier": "io.github.anonymousdev-1.source",
+    "subtitle": "Note's · Calculatrice · calcul'ette",
+    "description": "Official source for the apps by anonymousdev-1. Works in AltStore, SideStore, LiveContainer and Note's. Updates are added automatically from the GitHub releases.\n\nSource officielle des apps d'anonymousdev-1. Fonctionne dans AltStore, SideStore, LiveContainer et Note's. Les mises à jour sont ajoutées automatiquement depuis les releases GitHub.",
+    "website": "https://github.com/anonymousdev-1",
+    "tintColor": "#F7931E",
+    "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/source/main/assets/icon.png",
+    "headerURL": "https://raw.githubusercontent.com/anonymousdev-1/source/main/assets/header.png",
+    "featuredApps": ["com.anonymousdev-1.note-s", "com.anonymousdev-1.calculette-vault"]
+  },
+  "apps": [
+    {
+      "repo": "anonymousdev-1/Note-s",
+      "name": "Note's",
+      "developerName": "anonymousdev-1",
+      "subtitle": "Run .ipa apps without installing them, hidden behind Notes.",
+      "localizedDescription": "Run iOS apps (.ipa) without installing them, hidden behind a real Notes app, with an iOS 27-style home screen.\n\n• Decoy: opens as a simple notes app; your secret code (or Face ID / Touch ID) reveals the home screen.\n• iOS 27-style home screen with Liquid Glass, light and dark wallpapers, large icons without names.\n• Based on LiveContainer: each app runs in its own isolated container, signed on the device (JIT-Less).\n• Sources, tweaks (.dylib / .deb / .framework), multitasking, 34 languages, iPhone SE to iPad Pro 13\".\n• Host for Calculatrice, which can run nested inside Note's.\n\n—\n\nLancez des apps iOS (.ipa) sans les installer, cachées derrière une vraie app Notes, avec un écran d'accueil façon iOS 27.\n\n• Leurre : s'ouvre comme une simple app de notes ; votre code secret (ou Face ID / Touch ID) révèle l'écran d'accueil.\n• Écran d'accueil façon iOS 27 avec Liquid Glass, fonds d'écran clair et sombre, grandes icônes sans nom.\n• Basée sur LiveContainer : chaque app tourne dans son propre conteneur isolé, signée sur l'appareil (JIT-Less).\n• Sources, tweaks (.dylib / .deb / .framework), multitâche, 34 langues, de l'iPhone SE à l'iPad Pro 13\".\n• Hôte de Calculatrice, qui peut tourner à l'intérieur de Note's.",
+      "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/icon.png",
+      "tintColor": "#F59E0B",
+      "category": "utilities",
+      "screenshots": ["01-decoy-folders", "03-setup-code", "05-home", "06-sources", "07-tweaks", "08-settings", "09-security", "10-signing"]
+    },
+    {
+      "repo": "anonymousdev-1/calculette_vault",
+      "name": "Calculatrice",
+      "developerName": "anonymousdev-1",
+      "subtitle": "A real calculator that secretly launches one hidden app.",
+      "localizedDescription": "A real iOS 26-style calculator that secretly launches one hidden app. Type your code, then \"=\".\n\n• Only a calculator when opened: no menu, no tab bar, nothing suspicious.\n• App code + \"=\" launches the hidden app (an .ipa you choose) instantly, full screen.\n• Admin code + \"=\" opens the secret Administration panel: hidden app, certificate, language, tweaks, backups.\n• On-device signing without a computer (JIT-Less), certificate refresh from SideStore.\n• Works on its own (SideStore / AltStore) or nested inside Note's. 34 languages.\n\n—\n\nUne vraie calculatrice façon iOS 26 qui lance en secret une app cachée. Tapez votre code, puis « = ».\n\n• Rien qu'une calculatrice à l'ouverture : pas de menu, pas de barre d'onglets, rien de suspect.\n• Code App + « = » lance instantanément l'app cachée (une .ipa de votre choix), en plein écran.\n• Code Admin + « = » ouvre le panneau Administration secret : app cachée, certificat, langue, tweaks, sauvegardes.\n• Signature sur l'appareil sans ordinateur (JIT-Less), certificat actualisé depuis SideStore.\n• Fonctionne seule (SideStore / AltStore) ou à l'intérieur de Note's. 34 langues.",
+      "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/icon.png",
+      "tintColor": "#FF9F0A",
+      "category": "utilities",
+      "screenshots": ["01-calculator", "02-app-code", "03-admin-code", "04-admin", "05-hidden-app", "06-certificate", "07-theme-extensions"]
+    },
+    {
+      "repo": "anonymousdev-1/calcul-ette",
+      "name": "calcul'ette",
+      "developerName": "anonymousdev-1",
+      "subtitle": "🔞 18+ · Native Pornhub player hidden behind a calculator.",
+      "localizedDescription": "🔞 18+ ONLY. A 100 % native iOS video player for Pornhub, hidden behind a working calculator. Unofficial client, not affiliated with Pornhub / Aylo.\n\n• Calculator decoy and passcode lock (4, 6, 8 digits or custom length), Face ID / Touch ID.\n• Home, Suggestions with infinite scroll, Shorties, search, account, history, playlists.\n• Encrypted offline downloads (AES-256) with auto-resume, speed and time remaining.\n• Optional recording during playback (camera only when you tap Record).\n• External VPN check, 34 languages, iPhone SE to iPad Pro 13\".\n\nScreenshots: thumbnails are hidden and explicit text is blurred, for obvious reasons.\n\n—\n\n🔞 RÉSERVÉ AUX 18 ANS ET PLUS. Un lecteur vidéo iOS 100 % natif pour Pornhub, caché derrière une calculatrice qui fonctionne. Client non officiel, sans lien avec Pornhub / Aylo.\n\n• Calculatrice leurre et code d'accès (4, 6, 8 chiffres ou longueur au choix), Face ID / Touch ID.\n• Accueil, Suggestions en défilement infini, Shorties, recherche, compte, historique, playlists.\n• Téléchargements hors ligne chiffrés (AES-256) avec reprise automatique, vitesse et temps restant.\n• Enregistrement optionnel pendant la lecture (caméra seulement quand vous touchez Filmer).\n• Vérification du VPN externe, 34 langues, de l'iPhone SE à l'iPad Pro 13\".\n\nCaptures : les miniatures sont masquées et les textes explicites floutés, pour des raisons évidentes.",
+      "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/icon.png",
+      "tintColor": "#F7931E",
+      "category": "entertainment",
+      "screenshots": ["01-home", "02-suggestions", "03-shorties", "08-offline", "11-settings", "16-camera", "17-vpn", "20-about-support"]
+    }
+  ]
+}

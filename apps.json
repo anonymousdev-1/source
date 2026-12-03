@@ -1,0 +1,389 @@
+{
+  "name": "anonymousdev-1",
+  "identifier": "io.github.anonymousdev-1.source",
+  "subtitle": "Note's · Calculatrice · calcul'ette",
+  "description": "Official source for the apps by anonymousdev-1. Works in AltStore, SideStore, LiveContainer and Note's. Updates are added automatically from the GitHub releases.\n\nSource officielle des apps d'anonymousdev-1. Fonctionne dans AltStore, SideStore, LiveContainer et Note's. Les mises à jour sont ajoutées automatiquement depuis les releases GitHub.",
+  "website": "https://github.com/anonymousdev-1",
+  "tintColor": "#F7931E",
+  "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/source/main/assets/icon.png",
+  "headerURL": "https://raw.githubusercontent.com/anonymousdev-1/source/main/assets/header.png",
+  "featuredApps": [
+    "com.anonymousdev-1.note-s",
+    "com.anonymousdev-1.calculette-vault"
+  ],
+  "apps": [
+    {
+      "name": "Note's",
+      "bundleIdentifier": "com.anonymousdev-1.note-s",
+      "developerName": "anonymousdev-1",
+      "subtitle": "Run .ipa apps without installing them, hidden behind Notes.",
+      "localizedDescription": "Run iOS apps (.ipa) without installing them, hidden behind a real Notes app, with an iOS 27-style home screen.\n\n• Decoy: opens as a simple notes app; your secret code (or Face ID / Touch ID) reveals the home screen.\n• iOS 27-style home screen with Liquid Glass, light and dark wallpapers, large icons without names.\n• Based on LiveContainer: each app runs in its own isolated container, signed on the device (JIT-Less).\n• Sources, tweaks (.dylib / .deb / .framework), multitasking, 34 languages, iPhone SE to iPad Pro 13\".\n• Host for Calculatrice, which can run nested inside Note's.\n\n—\n\nLancez des apps iOS (.ipa) sans les installer, cachées derrière une vraie app Notes, avec un écran d'accueil façon iOS 27.\n\n• Leurre : s'ouvre comme une simple app de notes ; votre code secret (ou Face ID / Touch ID) révèle l'écran d'accueil.\n• Écran d'accueil façon iOS 27 avec Liquid Glass, fonds d'écran clair et sombre, grandes icônes sans nom.\n• Basée sur LiveContainer : chaque app tourne dans son propre conteneur isolé, signée sur l'appareil (JIT-Less).\n• Sources, tweaks (.dylib / .deb / .framework), multitâche, 34 langues, de l'iPhone SE à l'iPad Pro 13\".\n• Hôte de Calculatrice, qui peut tourner à l'intérieur de Note's.",
+      "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/icon.png",
+      "tintColor": "#F59E0B",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/01-decoy-folders.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/03-setup-code.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/05-home.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/06-sources.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/07-tweaks.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/08-settings.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/09-security.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png",
+            "width": 750,
+            "height": 1294
+          }
+        ]
+      },
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/01-decoy-folders.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/03-setup-code.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/05-home.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/06-sources.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/07-tweaks.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/08-settings.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/09-security.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
+      ],
+      "versions": [
+        {
+          "version": "2.2.2",
+          "buildVersion": "222",
+          "date": "2026-12-02T20:43:15Z",
+          "localizedDescription": "## Note's 2.2.2\n\n### 🇬🇧 English\n- **First release on this repository.**\n- **New bundle ID: `com.anonymousdev-1.note-s`.** It installs as a new app next to older versions, which used `com.kdt.livecontainer`. If you need your apps and data, export them from the old app first.\n- **Support buttons** at the bottom of Settings: *Support me on Ko-fi* and *My GitHub*, translated into the 34 languages.\n- Includes everything from 2.2.x: iOS 27-style home screen, separate light and dark wallpapers, Standard / Large icons, a fixed signing issue (\"code signature is invalid\"), nested Calculatrice, and 34 languages.\n\n**Install:** download `Notes.ipa`, then add it in SideStore › My Apps › + and choose **Keep extensions**.\n\n### 🇫🇷 Français\n- **Première version sur ce dépôt.**\n- **Nouvel identifiant : `com.anonymousdev-1.note-s`.** Note's s'installe comme une nouvelle app, à côté des anciennes versions, qui utilisaient `com.kdt.livecontainer`. Si vous avez besoin de vos apps et de vos données, exportez-les d'abord depuis l'ancienne app.\n- **Boutons de soutien** en bas des Réglages : *Me soutenir sur Ko-fi* et *Mon GitHub*, traduits dans les 34 langues.\n- Comprend tout le contenu des versions 2.2.x : écran d'accueil façon iOS 27, fonds d'écran clair et sombre séparés, icônes Standard / Grandes, correction de la signature (« code signature is invalid »), Calculatrice imbriquée et 34 langues.\n\n**Installation :** téléchargez `Notes.ipa`, puis ajoutez-le dans SideStore › Mes apps › + et choisissez **Garder les extensions**.",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.2.2/Notes.ipa",
+          "size": 8607873,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access",
+          "com.apple.developer.healthkit.background-delivery",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.team-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSAlarmKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSAppleMusicUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothAlwaysUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothPeripheralUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCameraUsageDescription": "The guest app is requesting for this permission.",
+          "NSContactsUsageDescription": "The guest app is requesting for this permission.",
+          "NSFaceIDUsageDescription": "Déverrouiller Note's avec Face ID.",
+          "NSFallDetectionUsageDescription": "The guest app is requesting for this permission.",
+          "NSGKFriendListUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthClinicalHealthRecordsShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthUpdateUsageDescription": "The guest app is requesting for this permission.",
+          "NSHomeKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSIdentityUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocalNetworkUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSMicrophoneUsageDescription": "The guest app is requesting for this permission.",
+          "NSMotionUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionAllowOnceUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryAddUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryUsageDescription": "The guest app is requesting for this permission.",
+          "NSRemindersFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSSensorKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSSiriUsageDescription": "The guest app is requesting for this permission.",
+          "NSSpeechRecognitionUsageDescription": "The guest app is requesting for this permission.",
+          "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
+        }
+      },
+      "version": "2.2.2",
+      "versionDate": "2026-12-02T20:43:15Z",
+      "versionDescription": "## Note's 2.2.2\n\n### 🇬🇧 English\n- **First release on this repository.**\n- **New bundle ID: `com.anonymousdev-1.note-s`.** It installs as a new app next to older versions, which used `com.kdt.livecontainer`. If you need your apps and data, export them from the old app first.\n- **Support buttons** at the bottom of Settings: *Support me on Ko-fi* and *My GitHub*, translated into the 34 languages.\n- Includes everything from 2.2.x: iOS 27-style home screen, separate light and dark wallpapers, Standard / Large icons, a fixed signing issue (\"code signature is invalid\"), nested Calculatrice, and 34 languages.\n\n**Install:** download `Notes.ipa`, then add it in SideStore › My Apps › + and choose **Keep extensions**.\n\n### 🇫🇷 Français\n- **Première version sur ce dépôt.**\n- **Nouvel identifiant : `com.anonymousdev-1.note-s`.** Note's s'installe comme une nouvelle app, à côté des anciennes versions, qui utilisaient `com.kdt.livecontainer`. Si vous avez besoin de vos apps et de vos données, exportez-les d'abord depuis l'ancienne app.\n- **Boutons de soutien** en bas des Réglages : *Me soutenir sur Ko-fi* et *Mon GitHub*, traduits dans les 34 langues.\n- Comprend tout le contenu des versions 2.2.x : écran d'accueil façon iOS 27, fonds d'écran clair et sombre séparés, icônes Standard / Grandes, correction de la signature (« code signature is invalid »), Calculatrice imbriquée et 34 langues.\n\n**Installation :** téléchargez `Notes.ipa`, puis ajoutez-le dans SideStore › Mes apps › + et choisissez **Garder les extensions**.",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.2.2/Notes.ipa",
+      "size": 8607873,
+      "beta": false,
+      "website": "https://github.com/anonymousdev-1/Note-s"
+    },
+    {
+      "name": "Calculatrice",
+      "bundleIdentifier": "com.anonymousdev-1.calculette-vault",
+      "developerName": "anonymousdev-1",
+      "subtitle": "A real calculator that secretly launches one hidden app.",
+      "localizedDescription": "A real iOS 26-style calculator that secretly launches one hidden app. Type your code, then \"=\".\n\n• Only a calculator when opened: no menu, no tab bar, nothing suspicious.\n• App code + \"=\" launches the hidden app (an .ipa you choose) instantly, full screen.\n• Admin code + \"=\" opens the secret Administration panel: hidden app, certificate, language, tweaks, backups.\n• On-device signing without a computer (JIT-Less), certificate refresh from SideStore.\n• Works on its own (SideStore / AltStore) or nested inside Note's. 34 languages.\n\n—\n\nUne vraie calculatrice façon iOS 26 qui lance en secret une app cachée. Tapez votre code, puis « = ».\n\n• Rien qu'une calculatrice à l'ouverture : pas de menu, pas de barre d'onglets, rien de suspect.\n• Code App + « = » lance instantanément l'app cachée (une .ipa de votre choix), en plein écran.\n• Code Admin + « = » ouvre le panneau Administration secret : app cachée, certificat, langue, tweaks, sauvegardes.\n• Signature sur l'appareil sans ordinateur (JIT-Less), certificat actualisé depuis SideStore.\n• Fonctionne seule (SideStore / AltStore) ou à l'intérieur de Note's. 34 langues.",
+      "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/icon.png",
+      "tintColor": "#FF9F0A",
+      "category": "utilities",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/01-calculator.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/02-app-code.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/03-admin-code.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/04-admin.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/05-hidden-app.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/06-certificate.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/07-theme-extensions.png",
+            "width": 750,
+            "height": 1294
+          }
+        ]
+      },
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/01-calculator.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/02-app-code.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/03-admin-code.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/04-admin.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/05-hidden-app.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/06-certificate.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/07-theme-extensions.png"
+      ],
+      "versions": [
+        {
+          "version": "1.2.3",
+          "buildVersion": "123",
+          "date": "2026-12-02T20:43:18Z",
+          "localizedDescription": "## Calculatrice 1.2.3\n\n### 🇬🇧 English\n- **First release on this repository.**\n- **New bundle ID: `com.anonymousdev-1.calculette-vault`.** It installs as a new app next to older versions, which used `com.calcvault.calculatrice`. You will set your codes again and re-import your hidden app.\n- **Support buttons** at the bottom of Administration: *Support me on Ko-fi* and *My GitHub*, translated into the 34 languages.\n- The footer now shows the real app version.\n- Works standalone (SideStore) and inside [Note's](https://github.com/anonymousdev-1/Note-s), where it uses Note's certificate.\n\n**Install:** download `Calculatrice.ipa`, then add it in SideStore (or inside Note's).\n\n### 🇫🇷 Français\n- **Première version sur ce dépôt.**\n- **Nouvel identifiant : `com.anonymousdev-1.calculette-vault`.** Calculatrice s'installe comme une nouvelle app, à côté des anciennes versions, qui utilisaient `com.calcvault.calculatrice`. Vous recréerez vos codes et réimporterez votre app cachée.\n- **Boutons de soutien** en bas d'Administration : *Me soutenir sur Ko-fi* et *Mon GitHub*, traduits dans les 34 langues.\n- Le pied de page affiche maintenant la vraie version de l'app.\n- Fonctionne seule (SideStore) et dans [Note's](https://github.com/anonymousdev-1/Note-s), où elle utilise le certificat de Note's.\n\n**Installation :** téléchargez `Calculatrice.ipa`, puis ajoutez-le dans SideStore (ou dans Note's).",
+          "downloadURL": "https://github.com/anonymousdev-1/calculette_vault/releases/download/v1.2.3/Calculatrice.ipa",
+          "size": 4987172,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access",
+          "com.apple.developer.healthkit.background-delivery",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.team-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSAlarmKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSAppleMusicUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothAlwaysUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothPeripheralUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCameraUsageDescription": "The guest app is requesting for this permission.",
+          "NSContactsUsageDescription": "The guest app is requesting for this permission.",
+          "NSFaceIDUsageDescription": "Déverrouiller Calculatrice avec Face ID.",
+          "NSFallDetectionUsageDescription": "The guest app is requesting for this permission.",
+          "NSGKFriendListUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthClinicalHealthRecordsShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthUpdateUsageDescription": "The guest app is requesting for this permission.",
+          "NSHomeKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSIdentityUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocalNetworkUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSMicrophoneUsageDescription": "The guest app is requesting for this permission.",
+          "NSMotionUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionAllowOnceUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryAddUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryUsageDescription": "The guest app is requesting for this permission.",
+          "NSRemindersFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSSensorKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSSiriUsageDescription": "The guest app is requesting for this permission.",
+          "NSSpeechRecognitionUsageDescription": "The guest app is requesting for this permission.",
+          "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
+        }
+      },
+      "version": "1.2.3",
+      "versionDate": "2026-12-02T20:43:18Z",
+      "versionDescription": "## Calculatrice 1.2.3\n\n### 🇬🇧 English\n- **First release on this repository.**\n- **New bundle ID: `com.anonymousdev-1.calculette-vault`.** It installs as a new app next to older versions, which used `com.calcvault.calculatrice`. You will set your codes again and re-import your hidden app.\n- **Support buttons** at the bottom of Administration: *Support me on Ko-fi* and *My GitHub*, translated into the 34 languages.\n- The footer now shows the real app version.\n- Works standalone (SideStore) and inside [Note's](https://github.com/anonymousdev-1/Note-s), where it uses Note's certificate.\n\n**Install:** download `Calculatrice.ipa`, then add it in SideStore (or inside Note's).\n\n### 🇫🇷 Français\n- **Première version sur ce dépôt.**\n- **Nouvel identifiant : `com.anonymousdev-1.calculette-vault`.** Calculatrice s'installe comme une nouvelle app, à côté des anciennes versions, qui utilisaient `com.calcvault.calculatrice`. Vous recréerez vos codes et réimporterez votre app cachée.\n- **Boutons de soutien** en bas d'Administration : *Me soutenir sur Ko-fi* et *Mon GitHub*, traduits dans les 34 langues.\n- Le pied de page affiche maintenant la vraie version de l'app.\n- Fonctionne seule (SideStore) et dans [Note's](https://github.com/anonymousdev-1/Note-s), où elle utilise le certificat de Note's.\n\n**Installation :** téléchargez `Calculatrice.ipa`, puis ajoutez-le dans SideStore (ou dans Note's).",
+      "downloadURL": "https://github.com/anonymousdev-1/calculette_vault/releases/download/v1.2.3/Calculatrice.ipa",
+      "size": 4987172,
+      "beta": false,
+      "website": "https://github.com/anonymousdev-1/calculette_vault"
+    },
+    {
+      "name": "calcul'ette",
+      "bundleIdentifier": "com.anonymousdev-1.calcul-ette",
+      "developerName": "anonymousdev-1",
+      "subtitle": "🔞 18+ · Native Pornhub player hidden behind a calculator.",
+      "localizedDescription": "🔞 18+ ONLY. A 100 % native iOS video player for Pornhub, hidden behind a working calculator. Unofficial client, not affiliated with Pornhub / Aylo.\n\n• Calculator decoy and passcode lock (4, 6, 8 digits or custom length), Face ID / Touch ID.\n• Home, Suggestions with infinite scroll, Shorties, search, account, history, playlists.\n• Encrypted offline downloads (AES-256) with auto-resume, speed and time remaining.\n• Optional recording during playback (camera only when you tap Record).\n• External VPN check, 34 languages, iPhone SE to iPad Pro 13\".\n\nScreenshots: thumbnails are hidden and explicit text is blurred, for obvious reasons.\n\n—\n\n🔞 RÉSERVÉ AUX 18 ANS ET PLUS. Un lecteur vidéo iOS 100 % natif pour Pornhub, caché derrière une calculatrice qui fonctionne. Client non officiel, sans lien avec Pornhub / Aylo.\n\n• Calculatrice leurre et code d'accès (4, 6, 8 chiffres ou longueur au choix), Face ID / Touch ID.\n• Accueil, Suggestions en défilement infini, Shorties, recherche, compte, historique, playlists.\n• Téléchargements hors ligne chiffrés (AES-256) avec reprise automatique, vitesse et temps restant.\n• Enregistrement optionnel pendant la lecture (caméra seulement quand vous touchez Filmer).\n• Vérification du VPN externe, 34 langues, de l'iPhone SE à l'iPad Pro 13\".\n\nCaptures : les miniatures sont masquées et les textes explicites floutés, pour des raisons évidentes.",
+      "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/icon.png",
+      "tintColor": "#F7931E",
+      "category": "entertainment",
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/01-home.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/02-suggestions.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/03-shorties.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/08-offline.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/11-settings.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/16-camera.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/17-vpn.png",
+            "width": 750,
+            "height": 1294
+          },
+          {
+            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/20-about-support.png",
+            "width": 750,
+            "height": 1294
+          }
+        ]
+      },
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/01-home.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/02-suggestions.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/03-shorties.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/08-offline.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/11-settings.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/16-camera.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/17-vpn.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/20-about-support.png"
+      ],
+      "versions": [
+        {
+          "version": "4.4.4",
+          "buildVersion": "53",
+          "date": "2026-12-02T21:15:18Z",
+          "localizedDescription": "## calcul'ette 4.4.4\n\n> 🔞 **18+ only.** Unofficial Pornhub video client hidden behind a working calculator. Not affiliated with Pornhub / Aylo.\n\n### 🇬🇧 English\n- **New bundle ID** `com.anonymousdev-1.calcul-ette` — installs as a new app next to older versions (data from previous versions is not migrated).\n- **Support** section at the bottom of Settings: Ko-fi button and link to GitHub.\n- Clean project: a single `calcul-ette.xcodeproj`, sources without version suffixes.\n- Install with SideStore, AltStore, or Note's (unsigned IPA, sign it yourself).\n\n### 🇫🇷 Français\n- **Nouvel identifiant** `com.anonymousdev-1.calcul-ette` : s'installe comme une nouvelle app à côté des anciennes versions (les données des versions précédentes ne sont pas reprises).\n- Section **Soutien** en bas des Réglages : bouton Ko-fi et lien vers GitHub.\n- Projet nettoyé : un seul `calcul-ette.xcodeproj`, sources sans suffixe de version.\n- Installation avec SideStore, AltStore ou Note's (IPA non signée, à signer soi-même).\n\n> 🔞 **Réservé aux 18 ans et plus.** Client vidéo Pornhub non officiel caché derrière une vraie calculatrice. Aucun lien avec Pornhub / Aylo.",
+          "downloadURL": "https://github.com/anonymousdev-1/calcul-ette/releases/download/v4.4.4/calculette_V44_4.ipa",
+          "size": 2934576,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Uniquement quand vous touchez « Filmer » : filmer avec la caméra avant, arrière ou les deux pendant une vidéo. Les vidéos restent privées dans l'app.",
+          "NSFaceIDUsageDescription": "Déverrouiller l'application avec Face ID.",
+          "NSMicrophoneUsageDescription": "Uniquement pendant un enregistrement que vous avez lancé avec « Filmer », pour enregistrer le son. Désactivable dans les réglages de l'app.",
+          "NSPhotoLibraryAddUsageDescription": "Seulement si vous choisissez « Enregistrer dans Photos » sur l'un de vos enregistrements."
+        }
+      },
+      "version": "4.4.4",
+      "versionDate": "2026-12-02T21:15:18Z",
+      "versionDescription": "## calcul'ette 4.4.4\n\n> 🔞 **18+ only.** Unofficial Pornhub video client hidden behind a working calculator. Not affiliated with Pornhub / Aylo.\n\n### 🇬🇧 English\n- **New bundle ID** `com.anonymousdev-1.calcul-ette` — installs as a new app next to older versions (data from previous versions is not migrated).\n- **Support** section at the bottom of Settings: Ko-fi button and link to GitHub.\n- Clean project: a single `calcul-ette.xcodeproj`, sources without version suffixes.\n- Install with SideStore, AltStore, or Note's (unsigned IPA, sign it yourself).\n\n### 🇫🇷 Français\n- **Nouvel identifiant** `com.anonymousdev-1.calcul-ette` : s'installe comme une nouvelle app à côté des anciennes versions (les données des versions précédentes ne sont pas reprises).\n- Section **Soutien** en bas des Réglages : bouton Ko-fi et lien vers GitHub.\n- Projet nettoyé : un seul `calcul-ette.xcodeproj`, sources sans suffixe de version.\n- Installation avec SideStore, AltStore ou Note's (IPA non signée, à signer soi-même).\n\n> 🔞 **Réservé aux 18 ans et plus.** Client vidéo Pornhub non officiel caché derrière une vraie calculatrice. Aucun lien avec Pornhub / Aylo.",
+      "downloadURL": "https://github.com/anonymousdev-1/calcul-ette/releases/download/v4.4.4/calculette_V44_4.ipa",
+      "size": 2934576,
+      "beta": false,
+      "website": "https://github.com/anonymousdev-1/calcul-ette"
+    }
+  ],
+  "news": [
+    {
+      "identifier": "com.anonymousdev-1.calcul-ette-4.4.4-53",
+      "title": "calcul'ette 4.4.4",
+      "caption": "calcul'ette 4.4.4 is available. / calcul'ette 4.4.4 est disponible.",
+      "date": "2026-12-02T21:15:18Z",
+      "tintColor": "#F7931E",
+      "appID": "com.anonymousdev-1.calcul-ette",
+      "url": "https://github.com/anonymousdev-1/calcul-ette/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.calculette-vault-1.2.3-123",
+      "title": "Calculatrice 1.2.3",
+      "caption": "Calculatrice 1.2.3 is available. / Calculatrice 1.2.3 est disponible.",
+      "date": "2026-12-02T20:43:18Z",
+      "tintColor": "#FF9F0A",
+      "appID": "com.anonymousdev-1.calculette-vault",
+      "url": "https://github.com/anonymousdev-1/calculette_vault/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s-2.2.2-222",
+      "title": "Note's 2.2.2",
+      "caption": "Note's 2.2.2 is available. / Note's 2.2.2 est disponible.",
+      "date": "2026-12-02T20:43:15Z",
+      "tintColor": "#F59E0B",
+      "appID": "com.anonymousdev-1.note-s",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    }
+  ]
+}

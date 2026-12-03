@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>anonymousdev-1 · App Source</title>
+<style>
+  :root { --bg:#0e0e10; --card:#1a1a1e; --fg:#f2f2f5; --muted:#a0a0a8; --orange:#f7931e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+         min-height:100vh; display:flex; flex-direction:column; align-items:center; padding:32px 18px 48px; }
+  .hero { text-align:center; max-width:640px; }
+  .logo { width:128px; height:128px; border-radius:28px; box-shadow:0 10px 30px rgba(247,147,30,.35); }
+  h1 { font-size:28px; margin:18px 0 6px; }
+  p.tag { color:var(--muted); margin:0 0 22px; font-size:15px; line-height:1.5; }
+  .btn { display:inline-block; background:var(--orange); color:#1a0f00; font-weight:700; text-decoration:none;
+         padding:15px 26px; border-radius:14px; font-size:17px; box-shadow:0 6px 18px rgba(247,147,30,.4); }
+  .btn:active { transform:translateY(1px); }
+  .card { background:var(--card); border:1px solid #2a2a30; border-radius:16px; padding:16px 18px;
+          width:100%; max-width:640px; margin-top:18px; }
+  .card h2 { font-size:15px; margin:0 0 8px; color:var(--muted); font-weight:600; text-transform:uppercase; letter-spacing:.04em; }
+  .app { display:flex; align-items:center; gap:14px; padding:10px 0; border-top:1px solid #26262c; }
+  .app:first-of-type { border-top:0; }
+  .app img { width:46px; height:46px; border-radius:10px; }
+  .app .n { font-weight:600; }
+  .app .s { color:var(--muted); font-size:13px; }
+  code { background:#000; padding:3px 7px; border-radius:6px; font-size:13px; word-break:break-all; }
+  .ko { margin-top:26px; }
+  footer { color:var(--muted); font-size:12px; margin-top:30px; text-align:center; }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <img class="logo" src="assets/icon.png" alt="anonymousdev-1" />
+    <h1>anonymousdev-1 App Source</h1>
+    <p class="tag">One tap adds Note's, Calculatrice &amp; calcul'ette to AltStore, SideStore, LiveContainer and Note's. The source updates itself from the GitHub releases.</p>
+    <a class="btn" href="https://akaalias.github.io/?source=https://anonymousdev-1.github.io/source/apps.json">Add source to my app</a>
+    <a class="btn" style="background:#2a2a30;color:#fff;box-shadow:none;margin-left:8px" href="apps.json">View apps.json</a>
+  </div>
+
+  <div class="card">
+    <h2>Add manually</h2>
+    <p style="color:var(--muted);font-size:14px;margin:0">Sources → + → URL, then paste:</p>
+    <p><code>https://anonymousdev-1.github.io/source/apps.json</code></p>
+  </div>
+
+  <div class="card">
+    <h2>Included apps</h2>
+    <div class="app">
+      <img src="https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/icon.png" alt="" />
+      <div><div class="n">Note's</div><div class="s">Run .ipa apps without installing them, hidden behind Notes.</div></div>
+    </div>
+    <div class="app">
+      <img src="https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/icon.png" alt="" />
+      <div><div class="n">Calculatrice</div><div class="s">A real calculator that secretly launches one hidden app.</div></div>
+    </div>
+    <div class="app">
+      <img src="https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/icon.png" alt="" />
+      <div><div class="n">calcul'ette</div><div class="s">🔞 18+ native Pornhub player hidden behind a calculator.</div></div>
+    </div>
+  </div>
+
+  <a class="ko" href="https://ko-fi.com/T6S12AUCBR">
+    <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support on Ko-fi" />
+  </a>
+
+  <footer>anonymousdev-1 · Not affiliated with Pornhub / Aylo.</footer>
+</body>
+</html>

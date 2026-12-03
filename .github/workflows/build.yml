@@ -1,0 +1,44 @@
+name: Build source
+
+on:
+  schedule:
+    - cron: '23 */6 * * *'          # refresh every 6h
+  workflow_dispatch: {}              # manual run
+  release:
+    types: [published, edited, released]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-source
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Refresh apps.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "anonymousdev-1"
+          git config user.email "364008590+anonymousdev-1@users.noreply.github.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add apps.json scripts/cache.json
+            git commit -m "refresh apps.json [skip ci]"
+            git push
+          else
+            echo "no changes"
+          fi
