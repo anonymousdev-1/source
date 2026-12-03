@@ -43,6 +43,15 @@
       ],
       "versions": [
         {
+          "version": "2.4.2",
+          "buildVersion": "242",
+          "date": "2026-12-03T21:31:49Z",
+          "localizedDescription": "**2.4.2 — Multiple Note's**\n\n- \"Simultaneous multi-containers\" becomes **Multiple Note's**: the settings page now gives direct download links for **Note's 2** and **Note's 3** instead of re-packaged LiveContainer 2/3. / « Multi-conteneurs simultanés » devient **Multiples Note's** : la page Réglages donne maintenant des liens directs pour télécharger **Note's 2** et **Note's 3** au lieu des LiveContainer 2/3 re-packagés.\n- **Note's 2 & 3 are secondary copies**: same features as before **plus interface customization**, but they do not install guest apps — install everything from Note's and convert the apps to *shared apps* to use them everywhere. / **Note's 2 et 3 sont des copies secondaires** : mêmes fonctionnalités **plus la personnalisation de l'interface**, mais elles n'installent pas d'apps invitées — installez tout depuis Note's et convertissez les apps en *apps partagées* pour les utiliser partout.\n- Launch priority of the copies for shared apps: Note's / Note's 2 / Note's 3.",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.2/Notes.ipa",
+          "size": 17375091,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.4.1",
           "buildVersion": "241",
           "date": "2026-12-03T20:13:38Z",
@@ -125,11 +134,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.1",
-      "versionDate": "2026-12-03T20:13:38Z",
-      "versionDescription": "**2.4.1 — fix / correctif**\n\n- **Fix: changing the app icon now works** (Settings › App icon). / **Correctif : le changement d'icône fonctionne maintenant** (Réglages › Icône de l'app).\n- If the system still refuses, an alert now shows the exact reason. / Si le système refuse encore, une alerte affiche la raison exacte.",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.1/Notes.ipa",
-      "size": 17382588,
+      "version": "2.4.2",
+      "versionDate": "2026-12-03T21:31:49Z",
+      "versionDescription": "**2.4.2 — Multiple Note's**\n\n- \"Simultaneous multi-containers\" becomes **Multiple Note's**: the settings page now gives direct download links for **Note's 2** and **Note's 3** instead of re-packaged LiveContainer 2/3. / « Multi-conteneurs simultanés » devient **Multiples Note's** : la page Réglages donne maintenant des liens directs pour télécharger **Note's 2** et **Note's 3** au lieu des LiveContainer 2/3 re-packagés.\n- **Note's 2 & 3 are secondary copies**: same features as before **plus interface customization**, but they do not install guest apps — install everything from Note's and convert the apps to *shared apps* to use them everywhere. / **Note's 2 et 3 sont des copies secondaires** : mêmes fonctionnalités **plus la personnalisation de l'interface**, mais elles n'installent pas d'apps invitées — installez tout depuis Note's et convertissez les apps en *apps partagées* pour les utiliser partout.\n- Launch priority of the copies for shared apps: Note's / Note's 2 / Note's 3.",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.2/Notes.ipa",
+      "size": 17375091,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -163,6 +172,15 @@
         "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
       ],
       "versions": [
+        {
+          "version": "2.4.2",
+          "buildVersion": "242",
+          "date": "2026-12-03T21:31:49Z",
+          "localizedDescription": "**2.4.2 — Multiple Note's**\n\n- \"Simultaneous multi-containers\" becomes **Multiple Note's**: the settings page now gives direct download links for **Note's 2** and **Note's 3** instead of re-packaged LiveContainer 2/3. / « Multi-conteneurs simultanés » devient **Multiples Note's** : la page Réglages donne maintenant des liens directs pour télécharger **Note's 2** et **Note's 3** au lieu des LiveContainer 2/3 re-packagés.\n- **Note's 2 & 3 are secondary copies**: same features as before **plus interface customization**, but they do not install guest apps — install everything from Note's and convert the apps to *shared apps* to use them everywhere. / **Note's 2 et 3 sont des copies secondaires** : mêmes fonctionnalités **plus la personnalisation de l'interface**, mais elles n'installent pas d'apps invitées — installez tout depuis Note's et convertissez les apps en *apps partagées* pour les utiliser partout.\n- Launch priority of the copies for shared apps: Note's / Note's 2 / Note's 3.",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.2/Notes-2.ipa",
+          "size": 17358358,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.4.1",
           "buildVersion": "241",
@@ -228,11 +246,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.1",
-      "versionDate": "2026-12-03T20:13:38Z",
-      "versionDescription": "**2.4.1 — fix / correctif**\n\n- **Fix: changing the app icon now works** (Settings › App icon). / **Correctif : le changement d'icône fonctionne maintenant** (Réglages › Icône de l'app).\n- If the system still refuses, an alert now shows the exact reason. / Si le système refuse encore, une alerte affiche la raison exacte.",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.1/Notes-2.ipa",
-      "size": 17365908,
+      "version": "2.4.2",
+      "versionDate": "2026-12-03T21:31:49Z",
+      "versionDescription": "**2.4.2 — Multiple Note's**\n\n- \"Simultaneous multi-containers\" becomes **Multiple Note's**: the settings page now gives direct download links for **Note's 2** and **Note's 3** instead of re-packaged LiveContainer 2/3. / « Multi-conteneurs simultanés » devient **Multiples Note's** : la page Réglages donne maintenant des liens directs pour télécharger **Note's 2** et **Note's 3** au lieu des LiveContainer 2/3 re-packagés.\n- **Note's 2 & 3 are secondary copies**: same features as before **plus interface customization**, but they do not install guest apps — install everything from Note's and convert the apps to *shared apps* to use them everywhere. / **Note's 2 et 3 sont des copies secondaires** : mêmes fonctionnalités **plus la personnalisation de l'interface**, mais elles n'installent pas d'apps invitées — installez tout depuis Note's et convertissez les apps en *apps partagées* pour les utiliser partout.\n- Launch priority of the copies for shared apps: Note's / Note's 2 / Note's 3.",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.2/Notes-2.ipa",
+      "size": 17358358,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -266,6 +284,15 @@
         "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
       ],
       "versions": [
+        {
+          "version": "2.4.2",
+          "buildVersion": "242",
+          "date": "2026-12-03T21:31:49Z",
+          "localizedDescription": "**2.4.2 — Multiple Note's**\n\n- \"Simultaneous multi-containers\" becomes **Multiple Note's**: the settings page now gives direct download links for **Note's 2** and **Note's 3** instead of re-packaged LiveContainer 2/3. / « Multi-conteneurs simultanés » devient **Multiples Note's** : la page Réglages donne maintenant des liens directs pour télécharger **Note's 2** et **Note's 3** au lieu des LiveContainer 2/3 re-packagés.\n- **Note's 2 & 3 are secondary copies**: same features as before **plus interface customization**, but they do not install guest apps — install everything from Note's and convert the apps to *shared apps* to use them everywhere. / **Note's 2 et 3 sont des copies secondaires** : mêmes fonctionnalités **plus la personnalisation de l'interface**, mais elles n'installent pas d'apps invitées — installez tout depuis Note's et convertissez les apps en *apps partagées* pour les utiliser partout.\n- Launch priority of the copies for shared apps: Note's / Note's 2 / Note's 3.",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.2/Notes-3.ipa",
+          "size": 17359066,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.4.1",
           "buildVersion": "241",
@@ -331,11 +358,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.1",
-      "versionDate": "2026-12-03T20:13:38Z",
-      "versionDescription": "**2.4.1 — fix / correctif**\n\n- **Fix: changing the app icon now works** (Settings › App icon). / **Correctif : le changement d'icône fonctionne maintenant** (Réglages › Icône de l'app).\n- If the system still refuses, an alert now shows the exact reason. / Si le système refuse encore, une alerte affiche la raison exacte.",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.1/Notes-3.ipa",
-      "size": 17366564,
+      "version": "2.4.2",
+      "versionDate": "2026-12-03T21:31:49Z",
+      "versionDescription": "**2.4.2 — Multiple Note's**\n\n- \"Simultaneous multi-containers\" becomes **Multiple Note's**: the settings page now gives direct download links for **Note's 2** and **Note's 3** instead of re-packaged LiveContainer 2/3. / « Multi-conteneurs simultanés » devient **Multiples Note's** : la page Réglages donne maintenant des liens directs pour télécharger **Note's 2** et **Note's 3** au lieu des LiveContainer 2/3 re-packagés.\n- **Note's 2 & 3 are secondary copies**: same features as before **plus interface customization**, but they do not install guest apps — install everything from Note's and convert the apps to *shared apps* to use them everywhere. / **Note's 2 et 3 sont des copies secondaires** : mêmes fonctionnalités **plus la personnalisation de l'interface**, mais elles n'installent pas d'apps invitées — installez tout depuis Note's et convertissez les apps en *apps partagées* pour les utiliser partout.\n- Launch priority of the copies for shared apps: Note's / Note's 2 / Note's 3.",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.2/Notes-3.ipa",
+      "size": 17359066,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -500,6 +527,36 @@
   ],
   "news": [
     {
+      "identifier": "com.anonymousdev-1.note-s-2.4.2-242",
+      "title": "Note's 2.4.2",
+      "caption": "Note's 2.4.2 is available. / Note's 2.4.2 est disponible.",
+      "date": "2026-12-03T21:31:49Z",
+      "tintColor": "#F59E0B",
+      "appID": "com.anonymousdev-1.note-s",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s2-2.4.2-242",
+      "title": "Note's 2 2.4.2",
+      "caption": "Note's 2 2.4.2 is available. / Note's 2 2.4.2 est disponible.",
+      "date": "2026-12-03T21:31:49Z",
+      "tintColor": "#FF3B30",
+      "appID": "com.anonymousdev-1.note-s2",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s3-2.4.2-242",
+      "title": "Note's 3 2.4.2",
+      "caption": "Note's 3 2.4.2 is available. / Note's 3 2.4.2 est disponible.",
+      "date": "2026-12-03T21:31:49Z",
+      "tintColor": "#007AFF",
+      "appID": "com.anonymousdev-1.note-s3",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
       "identifier": "com.anonymousdev-1.note-s-2.4.1-241",
       "title": "Note's 2.4.1",
       "caption": "Note's 2.4.1 is available. / Note's 2.4.1 est disponible.",
@@ -507,7 +564,7 @@
       "tintColor": "#F59E0B",
       "appID": "com.anonymousdev-1.note-s",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s2-2.4.1-241",
@@ -517,7 +574,7 @@
       "tintColor": "#FF3B30",
       "appID": "com.anonymousdev-1.note-s2",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s3-2.4.1-241",
@@ -527,7 +584,7 @@
       "tintColor": "#007AFF",
       "appID": "com.anonymousdev-1.note-s3",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.calculette-vault-1.2.4-124",
@@ -566,16 +623,6 @@
       "date": "2026-12-03T18:50:46Z",
       "tintColor": "#007AFF",
       "appID": "com.anonymousdev-1.note-s3",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s-2.3.1-232",
-      "title": "Note's 2.3.1",
-      "caption": "Note's 2.3.1 is available. / Note's 2.3.1 est disponible.",
-      "date": "2026-12-03T17:25:59Z",
-      "tintColor": "#F59E0B",
-      "appID": "com.anonymousdev-1.note-s",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
       "notify": false
     },
