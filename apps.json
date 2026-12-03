@@ -43,6 +43,15 @@
       ],
       "versions": [
         {
+          "version": "2.4.1",
+          "buildVersion": "241",
+          "date": "2026-12-03T20:13:38Z",
+          "localizedDescription": "**2.4.1 — fix / correctif**\n\n- **Fix: changing the app icon now works** (Settings › App icon). / **Correctif : le changement d'icône fonctionne maintenant** (Réglages › Icône de l'app).\n- If the system still refuses, an alert now shows the exact reason. / Si le système refuse encore, une alerte affiche la raison exacte.",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.1/Notes.ipa",
+          "size": 17382588,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.4.0",
           "buildVersion": "240",
           "date": "2026-12-03T18:50:46Z",
@@ -116,11 +125,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.0",
-      "versionDate": "2026-12-03T18:50:46Z",
-      "versionDescription": "**New in 2.4**\n\n- **Choose the app icon** — Settings › App icon: red, blue, green, purple, pink or black hat. / **Icône au choix** — Réglages › Icône de l'app : chapeau rouge, bleu, vert, violet, rose ou noir.\n- **Cancel button** while an export/import is running. / **Bouton Annuler** pendant un export/import.\n- **Import directly from the Files app** — the picker opens right away. / **Import direct depuis l'app Fichiers** — le sélecteur s'ouvre immédiatement.\n- **Note's 2 & Note's 3** — same app, separate bundles (red / blue hat) so several copies can live side by side, each with its own data. / **Note's 2 et Note's 3** — même app, bundles séparés (chapeau rouge / bleu) pour installer plusieurs copies côte à côte, chacune avec ses données.\n\nDownloads / Téléchargements : `Notes.ipa` (Note's) · `Notes-2.ipa` (Note's 2) · `Notes-3.ipa` (Note's 3) · `Notes-LiveContainer.ipa` (hôte LiveContainer)",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.0/Notes.ipa",
-      "size": 14690692,
+      "version": "2.4.1",
+      "versionDate": "2026-12-03T20:13:38Z",
+      "versionDescription": "**2.4.1 — fix / correctif**\n\n- **Fix: changing the app icon now works** (Settings › App icon). / **Correctif : le changement d'icône fonctionne maintenant** (Réglages › Icône de l'app).\n- If the system still refuses, an alert now shows the exact reason. / Si le système refuse encore, une alerte affiche la raison exacte.",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.1/Notes.ipa",
+      "size": 17382588,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -154,6 +163,15 @@
         "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
       ],
       "versions": [
+        {
+          "version": "2.4.1",
+          "buildVersion": "241",
+          "date": "2026-12-03T20:13:38Z",
+          "localizedDescription": "**2.4.1 — fix / correctif**\n\n- **Fix: changing the app icon now works** (Settings › App icon). / **Correctif : le changement d'icône fonctionne maintenant** (Réglages › Icône de l'app).\n- If the system still refuses, an alert now shows the exact reason. / Si le système refuse encore, une alerte affiche la raison exacte.",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.1/Notes-2.ipa",
+          "size": 17365908,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.4.0",
           "buildVersion": "240",
@@ -210,11 +228,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.0",
-      "versionDate": "2026-12-03T18:50:46Z",
-      "versionDescription": "**New in 2.4**\n\n- **Choose the app icon** — Settings › App icon: red, blue, green, purple, pink or black hat. / **Icône au choix** — Réglages › Icône de l'app : chapeau rouge, bleu, vert, violet, rose ou noir.\n- **Cancel button** while an export/import is running. / **Bouton Annuler** pendant un export/import.\n- **Import directly from the Files app** — the picker opens right away. / **Import direct depuis l'app Fichiers** — le sélecteur s'ouvre immédiatement.\n- **Note's 2 & Note's 3** — same app, separate bundles (red / blue hat) so several copies can live side by side, each with its own data. / **Note's 2 et Note's 3** — même app, bundles séparés (chapeau rouge / bleu) pour installer plusieurs copies côte à côte, chacune avec ses données.\n\nDownloads / Téléchargements : `Notes.ipa` (Note's) · `Notes-2.ipa` (Note's 2) · `Notes-3.ipa` (Note's 3) · `Notes-LiveContainer.ipa` (hôte LiveContainer)",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.0/Notes-2.ipa",
-      "size": 14687291,
+      "version": "2.4.1",
+      "versionDate": "2026-12-03T20:13:38Z",
+      "versionDescription": "**2.4.1 — fix / correctif**\n\n- **Fix: changing the app icon now works** (Settings › App icon). / **Correctif : le changement d'icône fonctionne maintenant** (Réglages › Icône de l'app).\n- If the system still refuses, an alert now shows the exact reason. / Si le système refuse encore, une alerte affiche la raison exacte.",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.1/Notes-2.ipa",
+      "size": 17365908,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -248,6 +266,15 @@
         "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
       ],
       "versions": [
+        {
+          "version": "2.4.1",
+          "buildVersion": "241",
+          "date": "2026-12-03T20:13:38Z",
+          "localizedDescription": "**2.4.1 — fix / correctif**\n\n- **Fix: changing the app icon now works** (Settings › App icon). / **Correctif : le changement d'icône fonctionne maintenant** (Réglages › Icône de l'app).\n- If the system still refuses, an alert now shows the exact reason. / Si le système refuse encore, une alerte affiche la raison exacte.",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.1/Notes-3.ipa",
+          "size": 17366564,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.4.0",
           "buildVersion": "240",
@@ -304,11 +331,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.0",
-      "versionDate": "2026-12-03T18:50:46Z",
-      "versionDescription": "**New in 2.4**\n\n- **Choose the app icon** — Settings › App icon: red, blue, green, purple, pink or black hat. / **Icône au choix** — Réglages › Icône de l'app : chapeau rouge, bleu, vert, violet, rose ou noir.\n- **Cancel button** while an export/import is running. / **Bouton Annuler** pendant un export/import.\n- **Import directly from the Files app** — the picker opens right away. / **Import direct depuis l'app Fichiers** — le sélecteur s'ouvre immédiatement.\n- **Note's 2 & Note's 3** — same app, separate bundles (red / blue hat) so several copies can live side by side, each with its own data. / **Note's 2 et Note's 3** — même app, bundles séparés (chapeau rouge / bleu) pour installer plusieurs copies côte à côte, chacune avec ses données.\n\nDownloads / Téléchargements : `Notes.ipa` (Note's) · `Notes-2.ipa` (Note's 2) · `Notes-3.ipa` (Note's 3) · `Notes-LiveContainer.ipa` (hôte LiveContainer)",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.0/Notes-3.ipa",
-      "size": 14687162,
+      "version": "2.4.1",
+      "versionDate": "2026-12-03T20:13:38Z",
+      "versionDescription": "**2.4.1 — fix / correctif**\n\n- **Fix: changing the app icon now works** (Settings › App icon). / **Correctif : le changement d'icône fonctionne maintenant** (Réglages › Icône de l'app).\n- If the system still refuses, an alert now shows the exact reason. / Si le système refuse encore, une alerte affiche la raison exacte.",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.1/Notes-3.ipa",
+      "size": 17366564,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -473,6 +500,36 @@
   ],
   "news": [
     {
+      "identifier": "com.anonymousdev-1.note-s-2.4.1-241",
+      "title": "Note's 2.4.1",
+      "caption": "Note's 2.4.1 is available. / Note's 2.4.1 est disponible.",
+      "date": "2026-12-03T20:13:38Z",
+      "tintColor": "#F59E0B",
+      "appID": "com.anonymousdev-1.note-s",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s2-2.4.1-241",
+      "title": "Note's 2 2.4.1",
+      "caption": "Note's 2 2.4.1 is available. / Note's 2 2.4.1 est disponible.",
+      "date": "2026-12-03T20:13:38Z",
+      "tintColor": "#FF3B30",
+      "appID": "com.anonymousdev-1.note-s2",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s3-2.4.1-241",
+      "title": "Note's 3 2.4.1",
+      "caption": "Note's 3 2.4.1 is available. / Note's 3 2.4.1 est disponible.",
+      "date": "2026-12-03T20:13:38Z",
+      "tintColor": "#007AFF",
+      "appID": "com.anonymousdev-1.note-s3",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
       "identifier": "com.anonymousdev-1.calculette-vault-1.2.4-124",
       "title": "Calculatrice 1.2.4",
       "caption": "Calculatrice 1.2.4 is available. / Calculatrice 1.2.4 est disponible.",
@@ -490,7 +547,7 @@
       "tintColor": "#F59E0B",
       "appID": "com.anonymousdev-1.note-s",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s2-2.4.0-240",
@@ -500,7 +557,7 @@
       "tintColor": "#FF3B30",
       "appID": "com.anonymousdev-1.note-s2",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s3-2.4.0-240",
@@ -510,7 +567,7 @@
       "tintColor": "#007AFF",
       "appID": "com.anonymousdev-1.note-s3",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s-2.3.1-232",
@@ -540,16 +597,6 @@
       "tintColor": "#FF9F0A",
       "appID": "com.anonymousdev-1.calculette-vault",
       "url": "https://github.com/anonymousdev-1/calculette_vault/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s-2.2.2-222",
-      "title": "Note's 2.2.2",
-      "caption": "Note's 2.2.2 is available. / Note's 2.2.2 est disponible.",
-      "date": "2026-12-02T20:43:15Z",
-      "tintColor": "#F59E0B",
-      "appID": "com.anonymousdev-1.note-s",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
       "notify": false
     }
   ]
