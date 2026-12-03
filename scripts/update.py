@@ -71,8 +71,12 @@ def main():
         releases = [r for r in releases if not r["draft"] and not r["prerelease"]]
         releases.sort(key=lambda r: r["published_at"], reverse=True)
         versions, latest_info, latest_rel = [], None, None
+        wanted = (cfg.get("asset") or "").lower()
         for rel in releases:
-            ipa = next((a for a in rel["assets"] if a["name"].lower().endswith(".ipa")), None)
+            if wanted:
+                ipa = next((a for a in rel["assets"] if a["name"].lower() == wanted), None)
+            else:
+                ipa = next((a for a in rel["assets"] if a["name"].lower().endswith(".ipa")), None)
             if not ipa:
                 continue
             url = ipa["browser_download_url"]

@@ -43,6 +43,15 @@
       ],
       "versions": [
         {
+          "version": "2.4.0",
+          "buildVersion": "240",
+          "date": "2026-12-03T18:50:46Z",
+          "localizedDescription": "**New in 2.4**\n\n- **Choose the app icon** — Settings › App icon: red, blue, green, purple, pink or black hat. / **Icône au choix** — Réglages › Icône de l'app : chapeau rouge, bleu, vert, violet, rose ou noir.\n- **Cancel button** while an export/import is running. / **Bouton Annuler** pendant un export/import.\n- **Import directly from the Files app** — the picker opens right away. / **Import direct depuis l'app Fichiers** — le sélecteur s'ouvre immédiatement.\n- **Note's 2 & Note's 3** — same app, separate bundles (red / blue hat) so several copies can live side by side, each with its own data. / **Note's 2 et Note's 3** — même app, bundles séparés (chapeau rouge / bleu) pour installer plusieurs copies côte à côte, chacune avec ses données.\n\nDownloads / Téléchargements : `Notes.ipa` (Note's) · `Notes-2.ipa` (Note's 2) · `Notes-3.ipa` (Note's 3) · `Notes-LiveContainer.ipa` (hôte LiveContainer)",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.0/Notes.ipa",
+          "size": 14690692,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.3.1",
           "buildVersion": "232",
           "date": "2026-12-03T17:25:59Z",
@@ -107,11 +116,199 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.3.1",
-      "versionDate": "2026-12-03T17:25:59Z",
-      "versionDescription": "Export / Import de toutes les données + import direct depuis l'autre LiveContainer.\n\n- Sauvegardes enregistrées automatiquement dans le dossier Sauvegardes de l'app\n- Reprise automatique par fichier après fermeture ou erreur\n- Nouveau bouton « Importer depuis un autre LiveContainer » (dossier partagé)\n- Écran de partage d'IPA renommé Note's\n- Progression en direct (%), export et import bien plus rapides",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.3.1/Notes.ipa",
-      "size": 8647462,
+      "version": "2.4.0",
+      "versionDate": "2026-12-03T18:50:46Z",
+      "versionDescription": "**New in 2.4**\n\n- **Choose the app icon** — Settings › App icon: red, blue, green, purple, pink or black hat. / **Icône au choix** — Réglages › Icône de l'app : chapeau rouge, bleu, vert, violet, rose ou noir.\n- **Cancel button** while an export/import is running. / **Bouton Annuler** pendant un export/import.\n- **Import directly from the Files app** — the picker opens right away. / **Import direct depuis l'app Fichiers** — le sélecteur s'ouvre immédiatement.\n- **Note's 2 & Note's 3** — same app, separate bundles (red / blue hat) so several copies can live side by side, each with its own data. / **Note's 2 et Note's 3** — même app, bundles séparés (chapeau rouge / bleu) pour installer plusieurs copies côte à côte, chacune avec ses données.\n\nDownloads / Téléchargements : `Notes.ipa` (Note's) · `Notes-2.ipa` (Note's 2) · `Notes-3.ipa` (Note's 3) · `Notes-LiveContainer.ipa` (hôte LiveContainer)",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.0/Notes.ipa",
+      "size": 14690692,
+      "beta": false,
+      "website": "https://github.com/anonymousdev-1/Note-s"
+    },
+    {
+      "name": "Note's 2",
+      "bundleIdentifier": "com.anonymousdev-1.note-s2",
+      "developerName": "anonymousdev-1",
+      "subtitle": "A second Note's with a red hat — install it side by side with the original.",
+      "localizedDescription": "The second copy of Note's (bundle com.anonymousdev-1.note-s2, red hat). Identical to Note's — decoy Notes app, secret code, iOS 27-style home screen, guest apps — but a separate app, so it can be installed next to Note's or Note's 3. Each copy keeps its own data, its own settings and its own guest apps.\n\n—\n\nLa deuxième copie de Note's (bundle com.anonymousdev-1.note-s2, chapeau rouge). Identique à Note's — leurre Notes, code secret, écran d'accueil façon iOS 27, apps invitées — mais c'est une app séparée : installez-la à côté de Note's ou de Note's 3. Chaque copie garde ses données, ses réglages et ses apps invitées.",
+      "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/icon-2.png",
+      "tintColor": "#FF3B30",
+      "category": "utilities",
+      "screenshots": [
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/01-decoy-folders.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/03-setup-code.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/05-home.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/06-sources.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/07-tweaks.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/08-settings.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/09-security.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
+      ],
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/01-decoy-folders.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/03-setup-code.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/05-home.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/06-sources.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/07-tweaks.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/08-settings.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/09-security.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
+      ],
+      "versions": [
+        {
+          "version": "2.4.0",
+          "buildVersion": "240",
+          "date": "2026-12-03T18:50:46Z",
+          "localizedDescription": "**New in 2.4**\n\n- **Choose the app icon** — Settings › App icon: red, blue, green, purple, pink or black hat. / **Icône au choix** — Réglages › Icône de l'app : chapeau rouge, bleu, vert, violet, rose ou noir.\n- **Cancel button** while an export/import is running. / **Bouton Annuler** pendant un export/import.\n- **Import directly from the Files app** — the picker opens right away. / **Import direct depuis l'app Fichiers** — le sélecteur s'ouvre immédiatement.\n- **Note's 2 & Note's 3** — same app, separate bundles (red / blue hat) so several copies can live side by side, each with its own data. / **Note's 2 et Note's 3** — même app, bundles séparés (chapeau rouge / bleu) pour installer plusieurs copies côte à côte, chacune avec ses données.\n\nDownloads / Téléchargements : `Notes.ipa` (Note's) · `Notes-2.ipa` (Note's 2) · `Notes-3.ipa` (Note's 3) · `Notes-LiveContainer.ipa` (hôte LiveContainer)",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.0/Notes-2.ipa",
+          "size": 14687291,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access",
+          "com.apple.developer.healthkit.background-delivery",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.team-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSAlarmKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSAppleMusicUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothAlwaysUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothPeripheralUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCameraUsageDescription": "The guest app is requesting for this permission.",
+          "NSContactsUsageDescription": "The guest app is requesting for this permission.",
+          "NSFaceIDUsageDescription": "Déverrouiller Note's avec Face ID.",
+          "NSFallDetectionUsageDescription": "The guest app is requesting for this permission.",
+          "NSGKFriendListUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthClinicalHealthRecordsShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthUpdateUsageDescription": "The guest app is requesting for this permission.",
+          "NSHomeKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSIdentityUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocalNetworkUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSMicrophoneUsageDescription": "The guest app is requesting for this permission.",
+          "NSMotionUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionAllowOnceUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryAddUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryUsageDescription": "The guest app is requesting for this permission.",
+          "NSRemindersFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSSensorKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSSiriUsageDescription": "The guest app is requesting for this permission.",
+          "NSSpeechRecognitionUsageDescription": "The guest app is requesting for this permission.",
+          "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
+        }
+      },
+      "version": "2.4.0",
+      "versionDate": "2026-12-03T18:50:46Z",
+      "versionDescription": "**New in 2.4**\n\n- **Choose the app icon** — Settings › App icon: red, blue, green, purple, pink or black hat. / **Icône au choix** — Réglages › Icône de l'app : chapeau rouge, bleu, vert, violet, rose ou noir.\n- **Cancel button** while an export/import is running. / **Bouton Annuler** pendant un export/import.\n- **Import directly from the Files app** — the picker opens right away. / **Import direct depuis l'app Fichiers** — le sélecteur s'ouvre immédiatement.\n- **Note's 2 & Note's 3** — same app, separate bundles (red / blue hat) so several copies can live side by side, each with its own data. / **Note's 2 et Note's 3** — même app, bundles séparés (chapeau rouge / bleu) pour installer plusieurs copies côte à côte, chacune avec ses données.\n\nDownloads / Téléchargements : `Notes.ipa` (Note's) · `Notes-2.ipa` (Note's 2) · `Notes-3.ipa` (Note's 3) · `Notes-LiveContainer.ipa` (hôte LiveContainer)",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.0/Notes-2.ipa",
+      "size": 14687291,
+      "beta": false,
+      "website": "https://github.com/anonymousdev-1/Note-s"
+    },
+    {
+      "name": "Note's 3",
+      "bundleIdentifier": "com.anonymousdev-1.note-s3",
+      "developerName": "anonymousdev-1",
+      "subtitle": "A third Note's with a blue hat — install it side by side with the others.",
+      "localizedDescription": "The third copy of Note's (bundle com.anonymousdev-1.note-s3, blue hat). Identical to Note's — decoy Notes app, secret code, iOS 27-style home screen, guest apps — but a separate app, so it can be installed next to Note's or Note's 2. Each copy keeps its own data, its own settings and its own guest apps.\n\n—\n\nLa troisième copie de Note's (bundle com.anonymousdev-1.note-s3, chapeau bleu). Identique à Note's — leurre Notes, code secret, écran d'accueil façon iOS 27, apps invitées — mais c'est une app séparée : installez-la à côté de Note's ou de Note's 2. Chaque copie garde ses données, ses réglages et ses apps invitées.",
+      "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/icon-3.png",
+      "tintColor": "#007AFF",
+      "category": "utilities",
+      "screenshots": [
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/01-decoy-folders.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/03-setup-code.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/05-home.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/06-sources.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/07-tweaks.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/08-settings.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/09-security.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
+      ],
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/01-decoy-folders.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/03-setup-code.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/05-home.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/06-sources.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/07-tweaks.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/08-settings.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/09-security.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
+      ],
+      "versions": [
+        {
+          "version": "2.4.0",
+          "buildVersion": "240",
+          "date": "2026-12-03T18:50:46Z",
+          "localizedDescription": "**New in 2.4**\n\n- **Choose the app icon** — Settings › App icon: red, blue, green, purple, pink or black hat. / **Icône au choix** — Réglages › Icône de l'app : chapeau rouge, bleu, vert, violet, rose ou noir.\n- **Cancel button** while an export/import is running. / **Bouton Annuler** pendant un export/import.\n- **Import directly from the Files app** — the picker opens right away. / **Import direct depuis l'app Fichiers** — le sélecteur s'ouvre immédiatement.\n- **Note's 2 & Note's 3** — same app, separate bundles (red / blue hat) so several copies can live side by side, each with its own data. / **Note's 2 et Note's 3** — même app, bundles séparés (chapeau rouge / bleu) pour installer plusieurs copies côte à côte, chacune avec ses données.\n\nDownloads / Téléchargements : `Notes.ipa` (Note's) · `Notes-2.ipa` (Note's 2) · `Notes-3.ipa` (Note's 3) · `Notes-LiveContainer.ipa` (hôte LiveContainer)",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.0/Notes-3.ipa",
+          "size": 14687162,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access",
+          "com.apple.developer.healthkit.background-delivery",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.team-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSAlarmKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSAppleMusicUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothAlwaysUsageDescription": "The guest app is requesting for this permission.",
+          "NSBluetoothPeripheralUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCalendarsWriteOnlyAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSCameraUsageDescription": "The guest app is requesting for this permission.",
+          "NSContactsUsageDescription": "The guest app is requesting for this permission.",
+          "NSFaceIDUsageDescription": "Déverrouiller Note's avec Face ID.",
+          "NSFallDetectionUsageDescription": "The guest app is requesting for this permission.",
+          "NSGKFriendListUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthClinicalHealthRecordsShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthShareUsageDescription": "The guest app is requesting for this permission.",
+          "NSHealthUpdateUsageDescription": "The guest app is requesting for this permission.",
+          "NSHomeKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSIdentityUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocalNetworkUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationUsageDescription": "The guest app is requesting for this permission.",
+          "NSLocationWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+          "NSMicrophoneUsageDescription": "The guest app is requesting for this permission.",
+          "NSMotionUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionAllowOnceUsageDescription": "The guest app is requesting for this permission.",
+          "NSNearbyInteractionUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryAddUsageDescription": "The guest app is requesting for this permission.",
+          "NSPhotoLibraryUsageDescription": "The guest app is requesting for this permission.",
+          "NSRemindersFullAccessUsageDescription": "The guest app is requesting for this permission.",
+          "NSSensorKitUsageDescription": "The guest app is requesting for this permission.",
+          "NSSiriUsageDescription": "The guest app is requesting for this permission.",
+          "NSSpeechRecognitionUsageDescription": "The guest app is requesting for this permission.",
+          "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
+        }
+      },
+      "version": "2.4.0",
+      "versionDate": "2026-12-03T18:50:46Z",
+      "versionDescription": "**New in 2.4**\n\n- **Choose the app icon** — Settings › App icon: red, blue, green, purple, pink or black hat. / **Icône au choix** — Réglages › Icône de l'app : chapeau rouge, bleu, vert, violet, rose ou noir.\n- **Cancel button** while an export/import is running. / **Bouton Annuler** pendant un export/import.\n- **Import directly from the Files app** — the picker opens right away. / **Import direct depuis l'app Fichiers** — le sélecteur s'ouvre immédiatement.\n- **Note's 2 & Note's 3** — same app, separate bundles (red / blue hat) so several copies can live side by side, each with its own data. / **Note's 2 et Note's 3** — même app, bundles séparés (chapeau rouge / bleu) pour installer plusieurs copies côte à côte, chacune avec ses données.\n\nDownloads / Téléchargements : `Notes.ipa` (Note's) · `Notes-2.ipa` (Note's 2) · `Notes-3.ipa` (Note's 3) · `Notes-LiveContainer.ipa` (hôte LiveContainer)",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.0/Notes-3.ipa",
+      "size": 14687162,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -143,6 +340,15 @@
         "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/07-theme-extensions.png"
       ],
       "versions": [
+        {
+          "version": "1.2.4",
+          "buildVersion": "124",
+          "date": "2026-12-03T18:55:40Z",
+          "localizedDescription": "**New in 1.2.4**\n\n- **Certificate options always available** — \"Import/Replace a certificate (.p12)\" is now always visible, even when a certificate is already installed. / **Options certificat toujours visibles** — « Importer/Remplacer un certificat (.p12) » reste affichée même quand un certificat est déjà installé.\n- **Import certificate from SideStore** — also offered when the calculator runs nested inside Note's (best effort: it may not work there). / **Importer depuis SideStore** — proposée aussi quand la Calculatrice tourne dans Note's (au mieux : peut ne pas fonctionner dans ce cas).\n- **Wider SideStore search** — the certificate is looked up in the vault itself, LiveContainer, SideStore and AltStore keychain services. / **Recherche élargie** — le certificat est cherché dans les trousseaux de la Calculatrice elle-même, de LiveContainer, de SideStore et d'AltStore.",
+          "downloadURL": "https://github.com/anonymousdev-1/calculette_vault/releases/download/v1.2.4/Calculatrice.ipa",
+          "size": 4987611,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.2.3",
           "buildVersion": "123",
@@ -199,11 +405,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "1.2.3",
-      "versionDate": "2026-12-02T20:43:18Z",
-      "versionDescription": "## Calculatrice 1.2.3\n\n### 🇬🇧 English\n- **First release on this repository.**\n- **New bundle ID: `com.anonymousdev-1.calculette-vault`.** It installs as a new app next to older versions, which used `com.calcvault.calculatrice`. You will set your codes again and re-import your hidden app.\n- **Support buttons** at the bottom of Administration: *Support me on Ko-fi* and *My GitHub*, translated into the 34 languages.\n- The footer now shows the real app version.\n- Works standalone (SideStore) and inside [Note's](https://github.com/anonymousdev-1/Note-s), where it uses Note's certificate.\n\n**Install:** download `Calculatrice.ipa`, then add it in SideStore (or inside Note's).\n\n### 🇫🇷 Français\n- **Première version sur ce dépôt.**\n- **Nouvel identifiant : `com.anonymousdev-1.calculette-vault`.** Calculatrice s'installe comme une nouvelle app, à côté des anciennes versions, qui utilisaient `com.calcvault.calculatrice`. Vous recréerez vos codes et réimporterez votre app cachée.\n- **Boutons de soutien** en bas d'Administration : *Me soutenir sur Ko-fi* et *Mon GitHub*, traduits dans les 34 langues.\n- Le pied de page affiche maintenant la vraie version de l'app.\n- Fonctionne seule (SideStore) et dans [Note's](https://github.com/anonymousdev-1/Note-s), où elle utilise le certificat de Note's.\n\n**Installation :** téléchargez `Calculatrice.ipa`, puis ajoutez-le dans SideStore (ou dans Note's).",
-      "downloadURL": "https://github.com/anonymousdev-1/calculette_vault/releases/download/v1.2.3/Calculatrice.ipa",
-      "size": 4987172,
+      "version": "1.2.4",
+      "versionDate": "2026-12-03T18:55:40Z",
+      "versionDescription": "**New in 1.2.4**\n\n- **Certificate options always available** — \"Import/Replace a certificate (.p12)\" is now always visible, even when a certificate is already installed. / **Options certificat toujours visibles** — « Importer/Remplacer un certificat (.p12) » reste affichée même quand un certificat est déjà installé.\n- **Import certificate from SideStore** — also offered when the calculator runs nested inside Note's (best effort: it may not work there). / **Importer depuis SideStore** — proposée aussi quand la Calculatrice tourne dans Note's (au mieux : peut ne pas fonctionner dans ce cas).\n- **Wider SideStore search** — the certificate is looked up in the vault itself, LiveContainer, SideStore and AltStore keychain services. / **Recherche élargie** — le certificat est cherché dans les trousseaux de la Calculatrice elle-même, de LiveContainer, de SideStore et d'AltStore.",
+      "downloadURL": "https://github.com/anonymousdev-1/calculette_vault/releases/download/v1.2.4/Calculatrice.ipa",
+      "size": 4987611,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/calculette_vault"
     },
@@ -267,6 +473,46 @@
   ],
   "news": [
     {
+      "identifier": "com.anonymousdev-1.calculette-vault-1.2.4-124",
+      "title": "Calculatrice 1.2.4",
+      "caption": "Calculatrice 1.2.4 is available. / Calculatrice 1.2.4 est disponible.",
+      "date": "2026-12-03T18:55:40Z",
+      "tintColor": "#FF9F0A",
+      "appID": "com.anonymousdev-1.calculette-vault",
+      "url": "https://github.com/anonymousdev-1/calculette_vault/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s-2.4.0-240",
+      "title": "Note's 2.4.0",
+      "caption": "Note's 2.4.0 is available. / Note's 2.4.0 est disponible.",
+      "date": "2026-12-03T18:50:46Z",
+      "tintColor": "#F59E0B",
+      "appID": "com.anonymousdev-1.note-s",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s2-2.4.0-240",
+      "title": "Note's 2 2.4.0",
+      "caption": "Note's 2 2.4.0 is available. / Note's 2 2.4.0 est disponible.",
+      "date": "2026-12-03T18:50:46Z",
+      "tintColor": "#FF3B30",
+      "appID": "com.anonymousdev-1.note-s2",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s3-2.4.0-240",
+      "title": "Note's 3 2.4.0",
+      "caption": "Note's 3 2.4.0 is available. / Note's 3 2.4.0 est disponible.",
+      "date": "2026-12-03T18:50:46Z",
+      "tintColor": "#007AFF",
+      "appID": "com.anonymousdev-1.note-s3",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
       "identifier": "com.anonymousdev-1.note-s-2.3.1-232",
       "title": "Note's 2.3.1",
       "caption": "Note's 2.3.1 is available. / Note's 2.3.1 est disponible.",
@@ -274,7 +520,7 @@
       "tintColor": "#F59E0B",
       "appID": "com.anonymousdev-1.note-s",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.calcul-ette-4.4.4-53",
@@ -294,7 +540,7 @@
       "tintColor": "#FF9F0A",
       "appID": "com.anonymousdev-1.calculette-vault",
       "url": "https://github.com/anonymousdev-1/calculette_vault/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s-2.2.2-222",

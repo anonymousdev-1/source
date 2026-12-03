@@ -8,7 +8,10 @@
     "tintColor": "#F7931E",
     "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/source/main/assets/icon.png",
     "headerURL": "https://raw.githubusercontent.com/anonymousdev-1/source/main/assets/header.png",
-    "featuredApps": ["com.anonymousdev-1.note-s", "com.anonymousdev-1.calculette-vault"]
+    "featuredApps": [
+      "com.anonymousdev-1.note-s",
+      "com.anonymousdev-1.calculette-vault"
+    ]
   },
   "apps": [
     {
@@ -20,7 +23,59 @@
       "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/icon.png",
       "tintColor": "#F59E0B",
       "category": "utilities",
-      "screenshots": ["01-decoy-folders", "03-setup-code", "05-home", "06-sources", "07-tweaks", "08-settings", "09-security", "10-signing"]
+      "screenshots": [
+        "01-decoy-folders",
+        "03-setup-code",
+        "05-home",
+        "06-sources",
+        "07-tweaks",
+        "08-settings",
+        "09-security",
+        "10-signing"
+      ],
+      "asset": "Notes.ipa"
+    },
+    {
+      "repo": "anonymousdev-1/Note-s",
+      "asset": "Notes-2.ipa",
+      "name": "Note's 2",
+      "developerName": "anonymousdev-1",
+      "subtitle": "A second Note's with a red hat — install it side by side with the original.",
+      "localizedDescription": "The second copy of Note's (bundle com.anonymousdev-1.note-s2, red hat). Identical to Note's — decoy Notes app, secret code, iOS 27-style home screen, guest apps — but a separate app, so it can be installed next to Note's or Note's 3. Each copy keeps its own data, its own settings and its own guest apps.\n\n—\n\nLa deuxième copie de Note's (bundle com.anonymousdev-1.note-s2, chapeau rouge). Identique à Note's — leurre Notes, code secret, écran d'accueil façon iOS 27, apps invitées — mais c'est une app séparée : installez-la à côté de Note's ou de Note's 3. Chaque copie garde ses données, ses réglages et ses apps invitées.",
+      "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/icon-2.png",
+      "tintColor": "#FF3B30",
+      "category": "utilities",
+      "screenshots": [
+        "01-decoy-folders",
+        "03-setup-code",
+        "05-home",
+        "06-sources",
+        "07-tweaks",
+        "08-settings",
+        "09-security",
+        "10-signing"
+      ]
+    },
+    {
+      "repo": "anonymousdev-1/Note-s",
+      "asset": "Notes-3.ipa",
+      "name": "Note's 3",
+      "developerName": "anonymousdev-1",
+      "subtitle": "A third Note's with a blue hat — install it side by side with the others.",
+      "localizedDescription": "The third copy of Note's (bundle com.anonymousdev-1.note-s3, blue hat). Identical to Note's — decoy Notes app, secret code, iOS 27-style home screen, guest apps — but a separate app, so it can be installed next to Note's or Note's 2. Each copy keeps its own data, its own settings and its own guest apps.\n\n—\n\nLa troisième copie de Note's (bundle com.anonymousdev-1.note-s3, chapeau bleu). Identique à Note's — leurre Notes, code secret, écran d'accueil façon iOS 27, apps invitées — mais c'est une app séparée : installez-la à côté de Note's ou de Note's 2. Chaque copie garde ses données, ses réglages et ses apps invitées.",
+      "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/icon-3.png",
+      "tintColor": "#007AFF",
+      "category": "utilities",
+      "screenshots": [
+        "01-decoy-folders",
+        "03-setup-code",
+        "05-home",
+        "06-sources",
+        "07-tweaks",
+        "08-settings",
+        "09-security",
+        "10-signing"
+      ]
     },
     {
       "repo": "anonymousdev-1/calculette_vault",
@@ -31,7 +86,15 @@
       "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/icon.png",
       "tintColor": "#FF9F0A",
       "category": "utilities",
-      "screenshots": ["01-calculator", "02-app-code", "03-admin-code", "04-admin", "05-hidden-app", "06-certificate", "07-theme-extensions"]
+      "screenshots": [
+        "01-calculator",
+        "02-app-code",
+        "03-admin-code",
+        "04-admin",
+        "05-hidden-app",
+        "06-certificate",
+        "07-theme-extensions"
+      ]
     },
     {
       "repo": "anonymousdev-1/calcul-ette",
@@ -42,7 +105,16 @@
       "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/icon.png",
       "tintColor": "#F7931E",
       "category": "entertainment",
-      "screenshots": ["01-home", "02-suggestions", "03-shorties", "08-offline", "11-settings", "16-camera", "17-vpn", "20-about-support"]
+      "screenshots": [
+        "01-home",
+        "02-suggestions",
+        "03-shorties",
+        "08-offline",
+        "11-settings",
+        "16-camera",
+        "17-vpn",
+        "20-about-support"
+      ]
     }
   ]
 }
