@@ -43,6 +43,15 @@
       ],
       "versions": [
         {
+          "version": "2.4.4",
+          "buildVersion": "244",
+          "date": "2026-12-03T22:12:06Z",
+          "localizedDescription": "**2.4.4 — wallpaper preview clipping fix / correctif aperçus fond d'écran**\n\n- The two wallpaper previews are now strictly clipped to their own tile: no more overlap between the previews and no bleed over the page edges. / Les deux aperçus sont maintenant strictement rognés à leur propre tuile : plus de chevauchement entre les aperçus et plus de débordement sur les bords de la page.",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.4/Notes.ipa",
+          "size": 17374648,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.4.3",
           "buildVersion": "243",
           "date": "2026-12-03T21:56:57Z",
@@ -143,11 +152,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.3",
-      "versionDate": "2026-12-03T21:56:57Z",
-      "versionDescription": "**2.4.3 — Home screen wallpaper fixes / correctifs fond d'écran**\n\n- **Preview proportions fixed**: the wallpaper previews keep a real phone shape and the image no longer stretches the settings page. / **Aperçus corrigés** : les aperçus de fond d'écran gardent une forme d'écran réaliste et l'image ne déforme plus la page de réglages.\n- **Independent light / dark slots**: setting just the light OR the dark wallpaper no longer fills the other slot. \"Same image if only one is chosen\" is now off by default (toggle still available). / **Emplacements indépendants** : ajouter seulement le fond clair OU le fond sombre ne remplit plus l'autre emplacement. « Même image si une seule est choisie » est désactivé par défaut (l'interrupteur reste disponible).",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.3/Notes.ipa",
-      "size": 17374535,
+      "version": "2.4.4",
+      "versionDate": "2026-12-03T22:12:06Z",
+      "versionDescription": "**2.4.4 — wallpaper preview clipping fix / correctif aperçus fond d'écran**\n\n- The two wallpaper previews are now strictly clipped to their own tile: no more overlap between the previews and no bleed over the page edges. / Les deux aperçus sont maintenant strictement rognés à leur propre tuile : plus de chevauchement entre les aperçus et plus de débordement sur les bords de la page.",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.4/Notes.ipa",
+      "size": 17374648,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -181,6 +190,15 @@
         "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
       ],
       "versions": [
+        {
+          "version": "2.4.4",
+          "buildVersion": "244",
+          "date": "2026-12-03T22:12:06Z",
+          "localizedDescription": "**2.4.4 — wallpaper preview clipping fix / correctif aperçus fond d'écran**\n\n- The two wallpaper previews are now strictly clipped to their own tile: no more overlap between the previews and no bleed over the page edges. / Les deux aperçus sont maintenant strictement rognés à leur propre tuile : plus de chevauchement entre les aperçus et plus de débordement sur les bords de la page.",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.4/Notes-2.ipa",
+          "size": 17357914,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.4.3",
           "buildVersion": "243",
@@ -264,11 +282,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.3",
-      "versionDate": "2026-12-03T21:56:57Z",
-      "versionDescription": "**2.4.3 — Home screen wallpaper fixes / correctifs fond d'écran**\n\n- **Preview proportions fixed**: the wallpaper previews keep a real phone shape and the image no longer stretches the settings page. / **Aperçus corrigés** : les aperçus de fond d'écran gardent une forme d'écran réaliste et l'image ne déforme plus la page de réglages.\n- **Independent light / dark slots**: setting just the light OR the dark wallpaper no longer fills the other slot. \"Same image if only one is chosen\" is now off by default (toggle still available). / **Emplacements indépendants** : ajouter seulement le fond clair OU le fond sombre ne remplit plus l'autre emplacement. « Même image si une seule est choisie » est désactivé par défaut (l'interrupteur reste disponible).",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.3/Notes-2.ipa",
-      "size": 17357802,
+      "version": "2.4.4",
+      "versionDate": "2026-12-03T22:12:06Z",
+      "versionDescription": "**2.4.4 — wallpaper preview clipping fix / correctif aperçus fond d'écran**\n\n- The two wallpaper previews are now strictly clipped to their own tile: no more overlap between the previews and no bleed over the page edges. / Les deux aperçus sont maintenant strictement rognés à leur propre tuile : plus de chevauchement entre les aperçus et plus de débordement sur les bords de la page.",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.4/Notes-2.ipa",
+      "size": 17357914,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -302,6 +320,15 @@
         "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
       ],
       "versions": [
+        {
+          "version": "2.4.4",
+          "buildVersion": "244",
+          "date": "2026-12-03T22:12:06Z",
+          "localizedDescription": "**2.4.4 — wallpaper preview clipping fix / correctif aperçus fond d'écran**\n\n- The two wallpaper previews are now strictly clipped to their own tile: no more overlap between the previews and no bleed over the page edges. / Les deux aperçus sont maintenant strictement rognés à leur propre tuile : plus de chevauchement entre les aperçus et plus de débordement sur les bords de la page.",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.4/Notes-3.ipa",
+          "size": 17357776,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.4.3",
           "buildVersion": "243",
@@ -385,11 +412,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.3",
-      "versionDate": "2026-12-03T21:56:57Z",
-      "versionDescription": "**2.4.3 — Home screen wallpaper fixes / correctifs fond d'écran**\n\n- **Preview proportions fixed**: the wallpaper previews keep a real phone shape and the image no longer stretches the settings page. / **Aperçus corrigés** : les aperçus de fond d'écran gardent une forme d'écran réaliste et l'image ne déforme plus la page de réglages.\n- **Independent light / dark slots**: setting just the light OR the dark wallpaper no longer fills the other slot. \"Same image if only one is chosen\" is now off by default (toggle still available). / **Emplacements indépendants** : ajouter seulement le fond clair OU le fond sombre ne remplit plus l'autre emplacement. « Même image si une seule est choisie » est désactivé par défaut (l'interrupteur reste disponible).",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.3/Notes-3.ipa",
-      "size": 17358515,
+      "version": "2.4.4",
+      "versionDate": "2026-12-03T22:12:06Z",
+      "versionDescription": "**2.4.4 — wallpaper preview clipping fix / correctif aperçus fond d'écran**\n\n- The two wallpaper previews are now strictly clipped to their own tile: no more overlap between the previews and no bleed over the page edges. / Les deux aperçus sont maintenant strictement rognés à leur propre tuile : plus de chevauchement entre les aperçus et plus de débordement sur les bords de la page.",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.4/Notes-3.ipa",
+      "size": 17357776,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -554,6 +581,36 @@
   ],
   "news": [
     {
+      "identifier": "com.anonymousdev-1.note-s-2.4.4-244",
+      "title": "Note's 2.4.4",
+      "caption": "Note's 2.4.4 is available. / Note's 2.4.4 est disponible.",
+      "date": "2026-12-03T22:12:06Z",
+      "tintColor": "#F59E0B",
+      "appID": "com.anonymousdev-1.note-s",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s2-2.4.4-244",
+      "title": "Note's 2 2.4.4",
+      "caption": "Note's 2 2.4.4 is available. / Note's 2 2.4.4 est disponible.",
+      "date": "2026-12-03T22:12:06Z",
+      "tintColor": "#FF3B30",
+      "appID": "com.anonymousdev-1.note-s2",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s3-2.4.4-244",
+      "title": "Note's 3 2.4.4",
+      "caption": "Note's 3 2.4.4 is available. / Note's 3 2.4.4 est disponible.",
+      "date": "2026-12-03T22:12:06Z",
+      "tintColor": "#007AFF",
+      "appID": "com.anonymousdev-1.note-s3",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
       "identifier": "com.anonymousdev-1.note-s-2.4.3-243",
       "title": "Note's 2.4.3",
       "caption": "Note's 2.4.3 is available. / Note's 2.4.3 est disponible.",
@@ -561,7 +618,7 @@
       "tintColor": "#F59E0B",
       "appID": "com.anonymousdev-1.note-s",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s2-2.4.3-243",
@@ -571,7 +628,7 @@
       "tintColor": "#FF3B30",
       "appID": "com.anonymousdev-1.note-s2",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s3-2.4.3-243",
@@ -581,7 +638,7 @@
       "tintColor": "#007AFF",
       "appID": "com.anonymousdev-1.note-s3",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s-2.4.2-242",
@@ -608,36 +665,6 @@
       "title": "Note's 3 2.4.2",
       "caption": "Note's 3 2.4.2 is available. / Note's 3 2.4.2 est disponible.",
       "date": "2026-12-03T21:31:49Z",
-      "tintColor": "#007AFF",
-      "appID": "com.anonymousdev-1.note-s3",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s-2.4.1-241",
-      "title": "Note's 2.4.1",
-      "caption": "Note's 2.4.1 is available. / Note's 2.4.1 est disponible.",
-      "date": "2026-12-03T20:13:38Z",
-      "tintColor": "#F59E0B",
-      "appID": "com.anonymousdev-1.note-s",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s2-2.4.1-241",
-      "title": "Note's 2 2.4.1",
-      "caption": "Note's 2 2.4.1 is available. / Note's 2 2.4.1 est disponible.",
-      "date": "2026-12-03T20:13:38Z",
-      "tintColor": "#FF3B30",
-      "appID": "com.anonymousdev-1.note-s2",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s3-2.4.1-241",
-      "title": "Note's 3 2.4.1",
-      "caption": "Note's 3 2.4.1 is available. / Note's 3 2.4.1 est disponible.",
-      "date": "2026-12-03T20:13:38Z",
       "tintColor": "#007AFF",
       "appID": "com.anonymousdev-1.note-s3",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
