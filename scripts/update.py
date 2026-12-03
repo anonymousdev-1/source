@@ -101,11 +101,12 @@ def main():
             continue
 
         repo_name = owner_repo.split("/")[1]
-        shots = []
-        for name in cfg.get("screenshots", []):
-            u = f"https://raw.githubusercontent.com/{owner_repo}/main/docs/screenshots/{name}.png"
-            w, h = png_size(u, sizes)
-            shots.append({"imageURL": u, "width": w, "height": h})
+        # AltStore / SideStore / LiveContainer / Note's all accept a plain array of
+        # screenshot URL strings (LiveContainer does NOT accept the {iphone:[{...}]} form).
+        shot_urls = [
+            f"https://raw.githubusercontent.com/{owner_repo}/main/docs/screenshots/{name}.png"
+            for name in cfg.get("screenshots", [])
+        ]
 
         latest = versions[0]
         app = {
@@ -117,8 +118,8 @@ def main():
             "iconURL": cfg["iconURL"],
             "tintColor": cfg["tintColor"],
             "category": cfg["category"],
-            "screenshots": {"iphone": shots},
-            "screenshotURLs": [s["imageURL"] for s in shots],
+            "screenshots": shot_urls,
+            "screenshotURLs": shot_urls,
             "versions": versions,
             "appPermissions": {
                 "entitlements": latest_info["entitlements"],

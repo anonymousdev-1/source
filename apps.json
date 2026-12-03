@@ -21,50 +21,16 @@
       "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/icon.png",
       "tintColor": "#F59E0B",
       "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/01-decoy-folders.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/03-setup-code.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/05-home.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/06-sources.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/07-tweaks.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/08-settings.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/09-security.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png",
-            "width": 750,
-            "height": 1294
-          }
-        ]
-      },
+      "screenshots": [
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/01-decoy-folders.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/03-setup-code.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/05-home.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/06-sources.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/07-tweaks.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/08-settings.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/09-security.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
+      ],
       "screenshotURLs": [
         "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/01-decoy-folders.png",
         "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/03-setup-code.png",
@@ -149,45 +115,15 @@
       "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/icon.png",
       "tintColor": "#FF9F0A",
       "category": "utilities",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/01-calculator.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/02-app-code.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/03-admin-code.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/04-admin.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/05-hidden-app.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/06-certificate.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/07-theme-extensions.png",
-            "width": 750,
-            "height": 1294
-          }
-        ]
-      },
+      "screenshots": [
+        "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/01-calculator.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/02-app-code.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/03-admin-code.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/04-admin.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/05-hidden-app.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/06-certificate.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/07-theme-extensions.png"
+      ],
       "screenshotURLs": [
         "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/01-calculator.png",
         "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/02-app-code.png",
@@ -271,50 +207,16 @@
       "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/icon.png",
       "tintColor": "#F7931E",
       "category": "entertainment",
-      "screenshots": {
-        "iphone": [
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/01-home.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/02-suggestions.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/03-shorties.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/08-offline.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/11-settings.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/16-camera.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/17-vpn.png",
-            "width": 750,
-            "height": 1294
-          },
-          {
-            "imageURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/20-about-support.png",
-            "width": 750,
-            "height": 1294
-          }
-        ]
-      },
+      "screenshots": [
+        "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/01-home.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/02-suggestions.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/03-shorties.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/08-offline.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/11-settings.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/16-camera.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/17-vpn.png",
+        "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/20-about-support.png"
+      ],
       "screenshotURLs": [
         "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/01-home.png",
         "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/02-suggestions.png",
