@@ -43,6 +43,15 @@
       ],
       "versions": [
         {
+          "version": "2.3.1",
+          "buildVersion": "232",
+          "date": "2026-12-03T17:25:59Z",
+          "localizedDescription": "Export / Import de toutes les données + import direct depuis l'autre LiveContainer.\n\n- Sauvegardes enregistrées automatiquement dans le dossier Sauvegardes de l'app\n- Reprise automatique par fichier après fermeture ou erreur\n- Nouveau bouton « Importer depuis un autre LiveContainer » (dossier partagé)\n- Écran de partage d'IPA renommé Note's\n- Progression en direct (%), export et import bien plus rapides",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.3.1/Notes.ipa",
+          "size": 8647462,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.2.2",
           "buildVersion": "222",
           "date": "2026-12-02T20:43:15Z",
@@ -98,11 +107,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.2.2",
-      "versionDate": "2026-12-02T20:43:15Z",
-      "versionDescription": "## Note's 2.2.2\n\n### 🇬🇧 English\n- **First release on this repository.**\n- **New bundle ID: `com.anonymousdev-1.note-s`.** It installs as a new app next to older versions, which used `com.kdt.livecontainer`. If you need your apps and data, export them from the old app first.\n- **Support buttons** at the bottom of Settings: *Support me on Ko-fi* and *My GitHub*, translated into the 34 languages.\n- Includes everything from 2.2.x: iOS 27-style home screen, separate light and dark wallpapers, Standard / Large icons, a fixed signing issue (\"code signature is invalid\"), nested Calculatrice, and 34 languages.\n\n**Install:** download `Notes.ipa`, then add it in SideStore › My Apps › + and choose **Keep extensions**.\n\n### 🇫🇷 Français\n- **Première version sur ce dépôt.**\n- **Nouvel identifiant : `com.anonymousdev-1.note-s`.** Note's s'installe comme une nouvelle app, à côté des anciennes versions, qui utilisaient `com.kdt.livecontainer`. Si vous avez besoin de vos apps et de vos données, exportez-les d'abord depuis l'ancienne app.\n- **Boutons de soutien** en bas des Réglages : *Me soutenir sur Ko-fi* et *Mon GitHub*, traduits dans les 34 langues.\n- Comprend tout le contenu des versions 2.2.x : écran d'accueil façon iOS 27, fonds d'écran clair et sombre séparés, icônes Standard / Grandes, correction de la signature (« code signature is invalid »), Calculatrice imbriquée et 34 langues.\n\n**Installation :** téléchargez `Notes.ipa`, puis ajoutez-le dans SideStore › Mes apps › + et choisissez **Garder les extensions**.",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.2.2/Notes.ipa",
-      "size": 8607873,
+      "version": "2.3.1",
+      "versionDate": "2026-12-03T17:25:59Z",
+      "versionDescription": "Export / Import de toutes les données + import direct depuis l'autre LiveContainer.\n\n- Sauvegardes enregistrées automatiquement dans le dossier Sauvegardes de l'app\n- Reprise automatique par fichier après fermeture ou erreur\n- Nouveau bouton « Importer depuis un autre LiveContainer » (dossier partagé)\n- Écran de partage d'IPA renommé Note's\n- Progression en direct (%), export et import bien plus rapides",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.3.1/Notes.ipa",
+      "size": 8647462,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -258,6 +267,16 @@
   ],
   "news": [
     {
+      "identifier": "com.anonymousdev-1.note-s-2.3.1-232",
+      "title": "Note's 2.3.1",
+      "caption": "Note's 2.3.1 is available. / Note's 2.3.1 est disponible.",
+      "date": "2026-12-03T17:25:59Z",
+      "tintColor": "#F59E0B",
+      "appID": "com.anonymousdev-1.note-s",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
       "identifier": "com.anonymousdev-1.calcul-ette-4.4.4-53",
       "title": "calcul'ette 4.4.4",
       "caption": "calcul'ette 4.4.4 is available. / calcul'ette 4.4.4 est disponible.",
@@ -285,7 +304,7 @@
       "tintColor": "#F59E0B",
       "appID": "com.anonymousdev-1.note-s",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     }
   ]
 }
