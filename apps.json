@@ -43,6 +43,15 @@
       ],
       "versions": [
         {
+          "version": "2.4.3",
+          "buildVersion": "243",
+          "date": "2026-12-03T21:56:57Z",
+          "localizedDescription": "**2.4.3 — Home screen wallpaper fixes / correctifs fond d'écran**\n\n- **Preview proportions fixed**: the wallpaper previews keep a real phone shape and the image no longer stretches the settings page. / **Aperçus corrigés** : les aperçus de fond d'écran gardent une forme d'écran réaliste et l'image ne déforme plus la page de réglages.\n- **Independent light / dark slots**: setting just the light OR the dark wallpaper no longer fills the other slot. \"Same image if only one is chosen\" is now off by default (toggle still available). / **Emplacements indépendants** : ajouter seulement le fond clair OU le fond sombre ne remplit plus l'autre emplacement. « Même image si une seule est choisie » est désactivé par défaut (l'interrupteur reste disponible).",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.3/Notes.ipa",
+          "size": 17374535,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.4.2",
           "buildVersion": "242",
           "date": "2026-12-03T21:31:49Z",
@@ -134,11 +143,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.2",
-      "versionDate": "2026-12-03T21:31:49Z",
-      "versionDescription": "**2.4.2 — Multiple Note's**\n\n- \"Simultaneous multi-containers\" becomes **Multiple Note's**: the settings page now gives direct download links for **Note's 2** and **Note's 3** instead of re-packaged LiveContainer 2/3. / « Multi-conteneurs simultanés » devient **Multiples Note's** : la page Réglages donne maintenant des liens directs pour télécharger **Note's 2** et **Note's 3** au lieu des LiveContainer 2/3 re-packagés.\n- **Note's 2 & 3 are secondary copies**: same features as before **plus interface customization**, but they do not install guest apps — install everything from Note's and convert the apps to *shared apps* to use them everywhere. / **Note's 2 et 3 sont des copies secondaires** : mêmes fonctionnalités **plus la personnalisation de l'interface**, mais elles n'installent pas d'apps invitées — installez tout depuis Note's et convertissez les apps en *apps partagées* pour les utiliser partout.\n- Launch priority of the copies for shared apps: Note's / Note's 2 / Note's 3.",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.2/Notes.ipa",
-      "size": 17375091,
+      "version": "2.4.3",
+      "versionDate": "2026-12-03T21:56:57Z",
+      "versionDescription": "**2.4.3 — Home screen wallpaper fixes / correctifs fond d'écran**\n\n- **Preview proportions fixed**: the wallpaper previews keep a real phone shape and the image no longer stretches the settings page. / **Aperçus corrigés** : les aperçus de fond d'écran gardent une forme d'écran réaliste et l'image ne déforme plus la page de réglages.\n- **Independent light / dark slots**: setting just the light OR the dark wallpaper no longer fills the other slot. \"Same image if only one is chosen\" is now off by default (toggle still available). / **Emplacements indépendants** : ajouter seulement le fond clair OU le fond sombre ne remplit plus l'autre emplacement. « Même image si une seule est choisie » est désactivé par défaut (l'interrupteur reste disponible).",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.3/Notes.ipa",
+      "size": 17374535,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -172,6 +181,15 @@
         "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
       ],
       "versions": [
+        {
+          "version": "2.4.3",
+          "buildVersion": "243",
+          "date": "2026-12-03T21:56:57Z",
+          "localizedDescription": "**2.4.3 — Home screen wallpaper fixes / correctifs fond d'écran**\n\n- **Preview proportions fixed**: the wallpaper previews keep a real phone shape and the image no longer stretches the settings page. / **Aperçus corrigés** : les aperçus de fond d'écran gardent une forme d'écran réaliste et l'image ne déforme plus la page de réglages.\n- **Independent light / dark slots**: setting just the light OR the dark wallpaper no longer fills the other slot. \"Same image if only one is chosen\" is now off by default (toggle still available). / **Emplacements indépendants** : ajouter seulement le fond clair OU le fond sombre ne remplit plus l'autre emplacement. « Même image si une seule est choisie » est désactivé par défaut (l'interrupteur reste disponible).",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.3/Notes-2.ipa",
+          "size": 17357802,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.4.2",
           "buildVersion": "242",
@@ -246,11 +264,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.2",
-      "versionDate": "2026-12-03T21:31:49Z",
-      "versionDescription": "**2.4.2 — Multiple Note's**\n\n- \"Simultaneous multi-containers\" becomes **Multiple Note's**: the settings page now gives direct download links for **Note's 2** and **Note's 3** instead of re-packaged LiveContainer 2/3. / « Multi-conteneurs simultanés » devient **Multiples Note's** : la page Réglages donne maintenant des liens directs pour télécharger **Note's 2** et **Note's 3** au lieu des LiveContainer 2/3 re-packagés.\n- **Note's 2 & 3 are secondary copies**: same features as before **plus interface customization**, but they do not install guest apps — install everything from Note's and convert the apps to *shared apps* to use them everywhere. / **Note's 2 et 3 sont des copies secondaires** : mêmes fonctionnalités **plus la personnalisation de l'interface**, mais elles n'installent pas d'apps invitées — installez tout depuis Note's et convertissez les apps en *apps partagées* pour les utiliser partout.\n- Launch priority of the copies for shared apps: Note's / Note's 2 / Note's 3.",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.2/Notes-2.ipa",
-      "size": 17358358,
+      "version": "2.4.3",
+      "versionDate": "2026-12-03T21:56:57Z",
+      "versionDescription": "**2.4.3 — Home screen wallpaper fixes / correctifs fond d'écran**\n\n- **Preview proportions fixed**: the wallpaper previews keep a real phone shape and the image no longer stretches the settings page. / **Aperçus corrigés** : les aperçus de fond d'écran gardent une forme d'écran réaliste et l'image ne déforme plus la page de réglages.\n- **Independent light / dark slots**: setting just the light OR the dark wallpaper no longer fills the other slot. \"Same image if only one is chosen\" is now off by default (toggle still available). / **Emplacements indépendants** : ajouter seulement le fond clair OU le fond sombre ne remplit plus l'autre emplacement. « Même image si une seule est choisie » est désactivé par défaut (l'interrupteur reste disponible).",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.3/Notes-2.ipa",
+      "size": 17357802,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -284,6 +302,15 @@
         "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
       ],
       "versions": [
+        {
+          "version": "2.4.3",
+          "buildVersion": "243",
+          "date": "2026-12-03T21:56:57Z",
+          "localizedDescription": "**2.4.3 — Home screen wallpaper fixes / correctifs fond d'écran**\n\n- **Preview proportions fixed**: the wallpaper previews keep a real phone shape and the image no longer stretches the settings page. / **Aperçus corrigés** : les aperçus de fond d'écran gardent une forme d'écran réaliste et l'image ne déforme plus la page de réglages.\n- **Independent light / dark slots**: setting just the light OR the dark wallpaper no longer fills the other slot. \"Same image if only one is chosen\" is now off by default (toggle still available). / **Emplacements indépendants** : ajouter seulement le fond clair OU le fond sombre ne remplit plus l'autre emplacement. « Même image si une seule est choisie » est désactivé par défaut (l'interrupteur reste disponible).",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.3/Notes-3.ipa",
+          "size": 17358515,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.4.2",
           "buildVersion": "242",
@@ -358,11 +385,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.2",
-      "versionDate": "2026-12-03T21:31:49Z",
-      "versionDescription": "**2.4.2 — Multiple Note's**\n\n- \"Simultaneous multi-containers\" becomes **Multiple Note's**: the settings page now gives direct download links for **Note's 2** and **Note's 3** instead of re-packaged LiveContainer 2/3. / « Multi-conteneurs simultanés » devient **Multiples Note's** : la page Réglages donne maintenant des liens directs pour télécharger **Note's 2** et **Note's 3** au lieu des LiveContainer 2/3 re-packagés.\n- **Note's 2 & 3 are secondary copies**: same features as before **plus interface customization**, but they do not install guest apps — install everything from Note's and convert the apps to *shared apps* to use them everywhere. / **Note's 2 et 3 sont des copies secondaires** : mêmes fonctionnalités **plus la personnalisation de l'interface**, mais elles n'installent pas d'apps invitées — installez tout depuis Note's et convertissez les apps en *apps partagées* pour les utiliser partout.\n- Launch priority of the copies for shared apps: Note's / Note's 2 / Note's 3.",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.2/Notes-3.ipa",
-      "size": 17359066,
+      "version": "2.4.3",
+      "versionDate": "2026-12-03T21:56:57Z",
+      "versionDescription": "**2.4.3 — Home screen wallpaper fixes / correctifs fond d'écran**\n\n- **Preview proportions fixed**: the wallpaper previews keep a real phone shape and the image no longer stretches the settings page. / **Aperçus corrigés** : les aperçus de fond d'écran gardent une forme d'écran réaliste et l'image ne déforme plus la page de réglages.\n- **Independent light / dark slots**: setting just the light OR the dark wallpaper no longer fills the other slot. \"Same image if only one is chosen\" is now off by default (toggle still available). / **Emplacements indépendants** : ajouter seulement le fond clair OU le fond sombre ne remplit plus l'autre emplacement. « Même image si une seule est choisie » est désactivé par défaut (l'interrupteur reste disponible).",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.3/Notes-3.ipa",
+      "size": 17358515,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -527,6 +554,36 @@
   ],
   "news": [
     {
+      "identifier": "com.anonymousdev-1.note-s-2.4.3-243",
+      "title": "Note's 2.4.3",
+      "caption": "Note's 2.4.3 is available. / Note's 2.4.3 est disponible.",
+      "date": "2026-12-03T21:56:57Z",
+      "tintColor": "#F59E0B",
+      "appID": "com.anonymousdev-1.note-s",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s2-2.4.3-243",
+      "title": "Note's 2 2.4.3",
+      "caption": "Note's 2 2.4.3 is available. / Note's 2 2.4.3 est disponible.",
+      "date": "2026-12-03T21:56:57Z",
+      "tintColor": "#FF3B30",
+      "appID": "com.anonymousdev-1.note-s2",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s3-2.4.3-243",
+      "title": "Note's 3 2.4.3",
+      "caption": "Note's 3 2.4.3 is available. / Note's 3 2.4.3 est disponible.",
+      "date": "2026-12-03T21:56:57Z",
+      "tintColor": "#007AFF",
+      "appID": "com.anonymousdev-1.note-s3",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
       "identifier": "com.anonymousdev-1.note-s-2.4.2-242",
       "title": "Note's 2.4.2",
       "caption": "Note's 2.4.2 is available. / Note's 2.4.2 est disponible.",
@@ -534,7 +591,7 @@
       "tintColor": "#F59E0B",
       "appID": "com.anonymousdev-1.note-s",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s2-2.4.2-242",
@@ -544,7 +601,7 @@
       "tintColor": "#FF3B30",
       "appID": "com.anonymousdev-1.note-s2",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s3-2.4.2-242",
@@ -554,7 +611,7 @@
       "tintColor": "#007AFF",
       "appID": "com.anonymousdev-1.note-s3",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s-2.4.1-241",
@@ -595,36 +652,6 @@
       "appID": "com.anonymousdev-1.calculette-vault",
       "url": "https://github.com/anonymousdev-1/calculette_vault/releases",
       "notify": true
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s-2.4.0-240",
-      "title": "Note's 2.4.0",
-      "caption": "Note's 2.4.0 is available. / Note's 2.4.0 est disponible.",
-      "date": "2026-12-03T18:50:46Z",
-      "tintColor": "#F59E0B",
-      "appID": "com.anonymousdev-1.note-s",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s2-2.4.0-240",
-      "title": "Note's 2 2.4.0",
-      "caption": "Note's 2 2.4.0 is available. / Note's 2 2.4.0 est disponible.",
-      "date": "2026-12-03T18:50:46Z",
-      "tintColor": "#FF3B30",
-      "appID": "com.anonymousdev-1.note-s2",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s3-2.4.0-240",
-      "title": "Note's 3 2.4.0",
-      "caption": "Note's 3 2.4.0 is available. / Note's 3 2.4.0 est disponible.",
-      "date": "2026-12-03T18:50:46Z",
-      "tintColor": "#007AFF",
-      "appID": "com.anonymousdev-1.note-s3",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.calcul-ette-4.4.4-53",
