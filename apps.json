@@ -631,6 +631,58 @@
       "size": 2934576,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/calcul-ette"
+    },
+    {
+      "name": "SnapFill",
+      "bundleIdentifier": "com.anonymousdev-1.snapfill",
+      "developerName": "anonymousdev-1",
+      "subtitle": "Prefill the Snapchat streak restore form and submit it in one tap.",
+      "localizedDescription": "Prefill the Snapchat Streak Restoration request form and submit it in one tap. 100% native iOS, no WebView.\n\n• Reproduces the Snapchat streak restore form in a pure native SwiftUI interface.\n• Every field is pre-filled from a profile you configure in Settings (email, username, account email, mobile, description).\n• Multiple profiles: create, edit, delete and switch the active one, stored locally.\n• Only the last two fields stay free: the chat type (friend or group) and the friend's username / group name.\n• Submit sends the request directly to Snapchat support through the same anonymous API the web form uses.\n• Unsigned IPA, installed with LiveContainer / SideStore / FlareStore. 39 languages.\n\n—\n\nPré-remplir le formulaire de demande de restauration de streak Snapchat et le soumettre en un clic. 100 % natif iOS, sans WebView.\n\n• Reproduit le formulaire de restauration de streak Snapchat dans une interface SwiftUI 100 % native.\n• Tous les champs sont pré-remplis à partir d'un profil configuré dans les Réglages (e-mail, nom d'utilisateur, e-mail du compte, mobile, description).\n• Plusieurs profils : créer, modifier, supprimer et choisir le profil actif, stockés localement.\n• Seuls les 2 derniers champs restent libres : le type de conversation (ami ou groupe) et le nom de l'ami / du groupe.\n• Soumettre envoie la demande directement au support Snapchat via la même API anonyme que le formulaire web.\n• IPA non signé, installable via LiveContainer / SideStore / FlareStore. 39 langues.",
+      "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/snapfill/main/docs/screenshots/icon.png",
+      "tintColor": "#00C7FF",
+      "category": "utilities",
+      "screenshots": [],
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.0.2",
+          "buildVersion": "1",
+          "date": "2026-12-04T07:52:32Z",
+          "localizedDescription": "Unsigned IPA built from f95fd84d99b9210ad21acaee85fba3ef3ec73fc0. Install with SideStore / LiveContainer / FlareStore (they re-sign on device).",
+          "downloadURL": "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261204-0752-f95fd84/snapfill-1.0.2-f95fd84.ipa",
+          "size": 1792633,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-04T07:12:00Z",
+          "localizedDescription": "Unsigned IPA built from eebcf11a7b27aa25d6e5e19c8fa45e358cfb1b5b (xcodegen). Install with SideStore / LiveContainer / FlareStore (they re-sign on device).",
+          "downloadURL": "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261204-0711-eebcf11/snapfill-1.0.0-eebcf11.ipa",
+          "size": 1776558,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-04T07:05:15Z",
+          "localizedDescription": "Unsigned IPA built from 1761a28526051017032d5b862837c6d6575cb458 (xcodegen). Install with SideStore / LiveContainer / FlareStore (they re-sign on device).",
+          "downloadURL": "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261204-0705-1761a28/snapfill-1.0.0-1761a28.ipa",
+          "size": 183504,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.2",
+      "versionDate": "2026-12-04T07:52:32Z",
+      "versionDescription": "Unsigned IPA built from f95fd84d99b9210ad21acaee85fba3ef3ec73fc0. Install with SideStore / LiveContainer / FlareStore (they re-sign on device).",
+      "downloadURL": "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261204-0752-f95fd84/snapfill-1.0.2-f95fd84.ipa",
+      "size": 1792633,
+      "beta": false,
+      "website": "https://github.com/anonymousdev-1/snapfill"
     }
   ],
   "news": [
@@ -663,6 +715,36 @@
       "appID": "com.anonymousdev-1.note-s3",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
       "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.snapfill-1.0.2-1",
+      "title": "SnapFill 1.0.2",
+      "caption": "SnapFill 1.0.2 is available. / SnapFill 1.0.2 est disponible.",
+      "date": "2026-12-04T07:52:32Z",
+      "tintColor": "#00C7FF",
+      "appID": "com.anonymousdev-1.snapfill",
+      "url": "https://github.com/anonymousdev-1/snapfill/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.snapfill-1.0.0-1",
+      "title": "SnapFill 1.0.0",
+      "caption": "SnapFill 1.0.0 is available. / SnapFill 1.0.0 est disponible.",
+      "date": "2026-12-04T07:12:00Z",
+      "tintColor": "#00C7FF",
+      "appID": "com.anonymousdev-1.snapfill",
+      "url": "https://github.com/anonymousdev-1/snapfill/releases",
+      "notify": false
+    },
+    {
+      "identifier": "com.anonymousdev-1.snapfill-1.0.0-1",
+      "title": "SnapFill 1.0.0",
+      "caption": "SnapFill 1.0.0 is available. / SnapFill 1.0.0 est disponible.",
+      "date": "2026-12-04T07:05:15Z",
+      "tintColor": "#00C7FF",
+      "appID": "com.anonymousdev-1.snapfill",
+      "url": "https://github.com/anonymousdev-1/snapfill/releases",
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s-2.4.5-245",
@@ -722,36 +804,6 @@
       "tintColor": "#007AFF",
       "appID": "com.anonymousdev-1.note-s3",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.calculette-vault-1.2.4-124",
-      "title": "Calculatrice 1.2.4",
-      "caption": "Calculatrice 1.2.4 is available. / Calculatrice 1.2.4 est disponible.",
-      "date": "2026-12-03T18:55:40Z",
-      "tintColor": "#FF9F0A",
-      "appID": "com.anonymousdev-1.calculette-vault",
-      "url": "https://github.com/anonymousdev-1/calculette_vault/releases",
-      "notify": true
-    },
-    {
-      "identifier": "com.anonymousdev-1.calcul-ette-4.4.4-53",
-      "title": "calcul'ette 4.4.4",
-      "caption": "calcul'ette 4.4.4 is available. / calcul'ette 4.4.4 est disponible.",
-      "date": "2026-12-02T21:15:18Z",
-      "tintColor": "#F7931E",
-      "appID": "com.anonymousdev-1.calcul-ette",
-      "url": "https://github.com/anonymousdev-1/calcul-ette/releases",
-      "notify": true
-    },
-    {
-      "identifier": "com.anonymousdev-1.calculette-vault-1.2.3-123",
-      "title": "Calculatrice 1.2.3",
-      "caption": "Calculatrice 1.2.3 is available. / Calculatrice 1.2.3 est disponible.",
-      "date": "2026-12-02T20:43:18Z",
-      "tintColor": "#FF9F0A",
-      "appID": "com.anonymousdev-1.calculette-vault",
-      "url": "https://github.com/anonymousdev-1/calculette_vault/releases",
       "notify": false
     }
   ]

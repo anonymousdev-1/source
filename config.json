@@ -115,6 +115,17 @@
         "17-vpn",
         "20-about-support"
       ]
+    },
+    {
+      "repo": "anonymousdev-1/snapfill",
+      "name": "SnapFill",
+      "developerName": "anonymousdev-1",
+      "subtitle": "Prefill the Snapchat streak restore form and submit it in one tap.",
+      "localizedDescription": "Prefill the Snapchat Streak Restoration request form and submit it in one tap. 100% native iOS, no WebView.\n\n• Reproduces the Snapchat streak restore form in a pure native SwiftUI interface.\n• Every field is pre-filled from a profile you configure in Settings (email, username, account email, mobile, description).\n• Multiple profiles: create, edit, delete and switch the active one, stored locally.\n• Only the last two fields stay free: the chat type (friend or group) and the friend's username / group name.\n• Submit sends the request directly to Snapchat support through the same anonymous API the web form uses.\n• Unsigned IPA, installed with LiveContainer / SideStore / FlareStore. 39 languages.\n\n—\n\nPré-remplir le formulaire de demande de restauration de streak Snapchat et le soumettre en un clic. 100 % natif iOS, sans WebView.\n\n• Reproduit le formulaire de restauration de streak Snapchat dans une interface SwiftUI 100 % native.\n• Tous les champs sont pré-remplis à partir d'un profil configuré dans les Réglages (e-mail, nom d'utilisateur, e-mail du compte, mobile, description).\n• Plusieurs profils : créer, modifier, supprimer et choisir le profil actif, stockés localement.\n• Seuls les 2 derniers champs restent libres : le type de conversation (ami ou groupe) et le nom de l'ami / du groupe.\n• Soumettre envoie la demande directement au support Snapchat via la même API anonyme que le formulaire web.\n• IPA non signé, installable via LiveContainer / SideStore / FlareStore. 39 langues.",
+      "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/snapfill/main/docs/screenshots/icon.png",
+      "tintColor": "#00C7FF",
+      "category": "utilities",
+      "screenshots": []
     }
   ]
 }
