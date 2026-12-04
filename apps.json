@@ -681,6 +681,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.0.3",
+          "buildVersion": "1",
+          "date": "2026-12-04T20:15:48Z",
+          "localizedDescription": "Unsigned IPA built from e0618b19a61cbdba0bb6ab6c347083a9afa9aea8. Install with SideStore / LiveContainer / FlareStore (they re-sign on device).",
+          "downloadURL": "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261204-2011-e0618b1/snapfill-1.0.3-e0618b1.ipa",
+          "size": 1825434,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.2",
           "buildVersion": "1",
           "date": "2026-12-04T07:52:32Z",
@@ -712,16 +721,26 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.2",
-      "versionDate": "2026-12-04T07:52:32Z",
-      "versionDescription": "Unsigned IPA built from f95fd84d99b9210ad21acaee85fba3ef3ec73fc0. Install with SideStore / LiveContainer / FlareStore (they re-sign on device).",
-      "downloadURL": "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261204-0752-f95fd84/snapfill-1.0.2-f95fd84.ipa",
-      "size": 1792633,
+      "version": "1.0.3",
+      "versionDate": "2026-12-04T20:15:48Z",
+      "versionDescription": "Unsigned IPA built from e0618b19a61cbdba0bb6ab6c347083a9afa9aea8. Install with SideStore / LiveContainer / FlareStore (they re-sign on device).",
+      "downloadURL": "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261204-2011-e0618b1/snapfill-1.0.3-e0618b1.ipa",
+      "size": 1825434,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/snapfill"
     }
   ],
   "news": [
+    {
+      "identifier": "com.anonymousdev-1.snapfill-1.0.3-1",
+      "title": "SnapFill 1.0.3",
+      "caption": "SnapFill 1.0.3 is available. / SnapFill 1.0.3 est disponible.",
+      "date": "2026-12-04T20:15:48Z",
+      "tintColor": "#00C7FF",
+      "appID": "com.anonymousdev-1.snapfill",
+      "url": "https://github.com/anonymousdev-1/snapfill/releases",
+      "notify": true
+    },
     {
       "identifier": "com.anonymousdev-1.calculette-vault-1.2.5-125",
       "title": "Calculatrice 1.2.5",
@@ -800,23 +819,13 @@
       "tintColor": "#00C7FF",
       "appID": "com.anonymousdev-1.snapfill",
       "url": "https://github.com/anonymousdev-1/snapfill/releases",
-      "notify": true
-    },
-    {
-      "identifier": "com.anonymousdev-1.snapfill-1.0.0-1",
-      "title": "SnapFill 1.0.0",
-      "caption": "SnapFill 1.0.0 is available. / SnapFill 1.0.0 est disponible.",
-      "date": "2026-12-04T07:12:00Z",
-      "tintColor": "#00C7FF",
-      "appID": "com.anonymousdev-1.snapfill",
-      "url": "https://github.com/anonymousdev-1/snapfill/releases",
       "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.snapfill-1.0.0-1",
       "title": "SnapFill 1.0.0",
       "caption": "SnapFill 1.0.0 is available. / SnapFill 1.0.0 est disponible.",
-      "date": "2026-12-04T07:05:15Z",
+      "date": "2026-12-04T07:12:00Z",
       "tintColor": "#00C7FF",
       "appID": "com.anonymousdev-1.snapfill",
       "url": "https://github.com/anonymousdev-1/snapfill/releases",
