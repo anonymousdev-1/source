@@ -43,6 +43,15 @@
       ],
       "versions": [
         {
+          "version": "2.4.7",
+          "buildVersion": "247",
+          "date": "2026-12-04T19:55:41Z",
+          "localizedDescription": "**2.4.7 — dedicated callback scheme / schéma de callback dédié**\n\n- Note's now also registers the dedicated **notes://** URL scheme (in addition to livecontainer://). It lets apps — like the new Calculatrice 1.2.5 \"Refresh from SideStore\" cascade — send it a certificate callback without any ambiguity with the LiveContainer app, which claims the same livecontainer:// scheme. / Note's enregistre désormais le schéma d'URL dédié **notes://** (en plus de livecontainer://). Il permet aux apps — comme la cascade « Rafraîchir depuis SideStore » de la Calculatrice 1.2.5 — de lui envoyer un callback de certificat sans aucune ambiguïté avec l'app LiveContainer, qui revendique le même schéma livecontainer://.",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.7/Notes.ipa",
+          "size": 17380685,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.4.6",
           "buildVersion": "246",
           "date": "2026-12-04T11:52:33Z",
@@ -170,11 +179,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.6",
-      "versionDate": "2026-12-04T11:52:33Z",
-      "versionDescription": "**2.4.6 — certificate export / export du certificat**\n\n- New in Settings › JIT-Less signing: **\"Exporter le certificat de signature (.p12)\"** — saves the exact PKCS#12 file used by the signer to the app's Export folder (visible in the Files app), shows its password, and opens the share sheet. Useful to back up your signing identity or re-import it into another app (Calculatrice, SideStore…). / Nouveau dans Réglages › Signature JIT-Less : **« Exporter le certificat de signature (.p12) »** — enregistre le fichier PKCS#12 utilisé par le signataire dans le dossier Export de l'app (visible dans Fichiers), affiche son mot de passe et ouvre la feuille de partage. Pratique pour sauvegarder votre identité de signature ou la réimporter dans une autre app (Calculatrice, SideStore…).",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.6/Notes.ipa",
-      "size": 17380697,
+      "version": "2.4.7",
+      "versionDate": "2026-12-04T19:55:41Z",
+      "versionDescription": "**2.4.7 — dedicated callback scheme / schéma de callback dédié**\n\n- Note's now also registers the dedicated **notes://** URL scheme (in addition to livecontainer://). It lets apps — like the new Calculatrice 1.2.5 \"Refresh from SideStore\" cascade — send it a certificate callback without any ambiguity with the LiveContainer app, which claims the same livecontainer:// scheme. / Note's enregistre désormais le schéma d'URL dédié **notes://** (en plus de livecontainer://). Il permet aux apps — comme la cascade « Rafraîchir depuis SideStore » de la Calculatrice 1.2.5 — de lui envoyer un callback de certificat sans aucune ambiguïté avec l'app LiveContainer, qui revendique le même schéma livecontainer://.",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.7/Notes.ipa",
+      "size": 17380685,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -208,6 +217,15 @@
         "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
       ],
       "versions": [
+        {
+          "version": "2.4.7",
+          "buildVersion": "247",
+          "date": "2026-12-04T19:55:41Z",
+          "localizedDescription": "**2.4.7 — dedicated callback scheme / schéma de callback dédié**\n\n- Note's now also registers the dedicated **notes://** URL scheme (in addition to livecontainer://). It lets apps — like the new Calculatrice 1.2.5 \"Refresh from SideStore\" cascade — send it a certificate callback without any ambiguity with the LiveContainer app, which claims the same livecontainer:// scheme. / Note's enregistre désormais le schéma d'URL dédié **notes://** (en plus de livecontainer://). Il permet aux apps — comme la cascade « Rafraîchir depuis SideStore » de la Calculatrice 1.2.5 — de lui envoyer un callback de certificat sans aucune ambiguïté avec l'app LiveContainer, qui revendique le même schéma livecontainer://.",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.7/Notes-2.ipa",
+          "size": 17363986,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.4.6",
           "buildVersion": "246",
@@ -318,11 +336,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.6",
-      "versionDate": "2026-12-04T11:52:33Z",
-      "versionDescription": "**2.4.6 — certificate export / export du certificat**\n\n- New in Settings › JIT-Less signing: **\"Exporter le certificat de signature (.p12)\"** — saves the exact PKCS#12 file used by the signer to the app's Export folder (visible in the Files app), shows its password, and opens the share sheet. Useful to back up your signing identity or re-import it into another app (Calculatrice, SideStore…). / Nouveau dans Réglages › Signature JIT-Less : **« Exporter le certificat de signature (.p12) »** — enregistre le fichier PKCS#12 utilisé par le signataire dans le dossier Export de l'app (visible dans Fichiers), affiche son mot de passe et ouvre la feuille de partage. Pratique pour sauvegarder votre identité de signature ou la réimporter dans une autre app (Calculatrice, SideStore…).",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.6/Notes-2.ipa",
-      "size": 17363972,
+      "version": "2.4.7",
+      "versionDate": "2026-12-04T19:55:41Z",
+      "versionDescription": "**2.4.7 — dedicated callback scheme / schéma de callback dédié**\n\n- Note's now also registers the dedicated **notes://** URL scheme (in addition to livecontainer://). It lets apps — like the new Calculatrice 1.2.5 \"Refresh from SideStore\" cascade — send it a certificate callback without any ambiguity with the LiveContainer app, which claims the same livecontainer:// scheme. / Note's enregistre désormais le schéma d'URL dédié **notes://** (en plus de livecontainer://). Il permet aux apps — comme la cascade « Rafraîchir depuis SideStore » de la Calculatrice 1.2.5 — de lui envoyer un callback de certificat sans aucune ambiguïté avec l'app LiveContainer, qui revendique le même schéma livecontainer://.",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.7/Notes-2.ipa",
+      "size": 17363986,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -356,6 +374,15 @@
         "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
       ],
       "versions": [
+        {
+          "version": "2.4.7",
+          "buildVersion": "247",
+          "date": "2026-12-04T19:55:41Z",
+          "localizedDescription": "**2.4.7 — dedicated callback scheme / schéma de callback dédié**\n\n- Note's now also registers the dedicated **notes://** URL scheme (in addition to livecontainer://). It lets apps — like the new Calculatrice 1.2.5 \"Refresh from SideStore\" cascade — send it a certificate callback without any ambiguity with the LiveContainer app, which claims the same livecontainer:// scheme. / Note's enregistre désormais le schéma d'URL dédié **notes://** (en plus de livecontainer://). Il permet aux apps — comme la cascade « Rafraîchir depuis SideStore » de la Calculatrice 1.2.5 — de lui envoyer un callback de certificat sans aucune ambiguïté avec l'app LiveContainer, qui revendique le même schéma livecontainer://.",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.7/Notes-3.ipa",
+          "size": 17364651,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.4.6",
           "buildVersion": "246",
@@ -466,11 +493,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.6",
-      "versionDate": "2026-12-04T11:52:33Z",
-      "versionDescription": "**2.4.6 — certificate export / export du certificat**\n\n- New in Settings › JIT-Less signing: **\"Exporter le certificat de signature (.p12)\"** — saves the exact PKCS#12 file used by the signer to the app's Export folder (visible in the Files app), shows its password, and opens the share sheet. Useful to back up your signing identity or re-import it into another app (Calculatrice, SideStore…). / Nouveau dans Réglages › Signature JIT-Less : **« Exporter le certificat de signature (.p12) »** — enregistre le fichier PKCS#12 utilisé par le signataire dans le dossier Export de l'app (visible dans Fichiers), affiche son mot de passe et ouvre la feuille de partage. Pratique pour sauvegarder votre identité de signature ou la réimporter dans une autre app (Calculatrice, SideStore…).",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.6/Notes-3.ipa",
-      "size": 17364729,
+      "version": "2.4.7",
+      "versionDate": "2026-12-04T19:55:41Z",
+      "versionDescription": "**2.4.7 — dedicated callback scheme / schéma de callback dédié**\n\n- Note's now also registers the dedicated **notes://** URL scheme (in addition to livecontainer://). It lets apps — like the new Calculatrice 1.2.5 \"Refresh from SideStore\" cascade — send it a certificate callback without any ambiguity with the LiveContainer app, which claims the same livecontainer:// scheme. / Note's enregistre désormais le schéma d'URL dédié **notes://** (en plus de livecontainer://). Il permet aux apps — comme la cascade « Rafraîchir depuis SideStore » de la Calculatrice 1.2.5 — de lui envoyer un callback de certificat sans aucune ambiguïté avec l'app LiveContainer, qui revendique le même schéma livecontainer://.",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.7/Notes-3.ipa",
+      "size": 17364651,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -502,6 +529,15 @@
         "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/07-theme-extensions.png"
       ],
       "versions": [
+        {
+          "version": "1.2.5",
+          "buildVersion": "125",
+          "date": "2026-12-04T19:55:48Z",
+          "localizedDescription": "**1.2.5 — SideStore certificate refresh cascade / cascade de rafraîchissement du certificat**\n\n- \"Rafraîchir depuis SideStore\" now runs a sequential cascade: 1) callback to itself (calculatrice://), 2) callback to Note's (notes://, needs Note's 2.4.7+), 3) callback to LiveContainer (livecontainer://) — each attempt only runs if the previous one failed. / « Rafraîchir depuis SideStore » exécute désormais une cascade séquentielle : 1) callback vers elle-même (calculatrice://), 2) callback vers Note's (notes://, nécessite Note's 2.4.7+), 3) callback vers LiveContainer (livecontainer://) — chaque test ne s'exécute que si le précédent n'a rien donné.\n- Success is detected either by a direct callback or by the signing certificate changing in the shared stores; a waiting UI with a Cancel button shows the current target. The keychain fallback is unchanged. / Le succès est détecté par callback direct OU par changement du certificat stocké dans les magasins partagés ; une interface d'attente avec un bouton Annuler affiche la cible en cours. Le repli trousseau est inchangé.",
+          "downloadURL": "https://github.com/anonymousdev-1/calculette_vault/releases/download/v1.2.5/Calculatrice.ipa",
+          "size": 4995901,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.2.4",
           "buildVersion": "124",
@@ -567,11 +603,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "1.2.4",
-      "versionDate": "2026-12-03T18:55:40Z",
-      "versionDescription": "**New in 1.2.4**\n\n- **Certificate options always available** — \"Import/Replace a certificate (.p12)\" is now always visible, even when a certificate is already installed. / **Options certificat toujours visibles** — « Importer/Remplacer un certificat (.p12) » reste affichée même quand un certificat est déjà installé.\n- **Import certificate from SideStore** — also offered when the calculator runs nested inside Note's (best effort: it may not work there). / **Importer depuis SideStore** — proposée aussi quand la Calculatrice tourne dans Note's (au mieux : peut ne pas fonctionner dans ce cas).\n- **Wider SideStore search** — the certificate is looked up in the vault itself, LiveContainer, SideStore and AltStore keychain services. / **Recherche élargie** — le certificat est cherché dans les trousseaux de la Calculatrice elle-même, de LiveContainer, de SideStore et d'AltStore.",
-      "downloadURL": "https://github.com/anonymousdev-1/calculette_vault/releases/download/v1.2.4/Calculatrice.ipa",
-      "size": 4987611,
+      "version": "1.2.5",
+      "versionDate": "2026-12-04T19:55:48Z",
+      "versionDescription": "**1.2.5 — SideStore certificate refresh cascade / cascade de rafraîchissement du certificat**\n\n- \"Rafraîchir depuis SideStore\" now runs a sequential cascade: 1) callback to itself (calculatrice://), 2) callback to Note's (notes://, needs Note's 2.4.7+), 3) callback to LiveContainer (livecontainer://) — each attempt only runs if the previous one failed. / « Rafraîchir depuis SideStore » exécute désormais une cascade séquentielle : 1) callback vers elle-même (calculatrice://), 2) callback vers Note's (notes://, nécessite Note's 2.4.7+), 3) callback vers LiveContainer (livecontainer://) — chaque test ne s'exécute que si le précédent n'a rien donné.\n- Success is detected either by a direct callback or by the signing certificate changing in the shared stores; a waiting UI with a Cancel button shows the current target. The keychain fallback is unchanged. / Le succès est détecté par callback direct OU par changement du certificat stocké dans les magasins partagés ; une interface d'attente avec un bouton Annuler affiche la cible en cours. Le repli trousseau est inchangé.",
+      "downloadURL": "https://github.com/anonymousdev-1/calculette_vault/releases/download/v1.2.5/Calculatrice.ipa",
+      "size": 4995901,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/calculette_vault"
     },
@@ -687,6 +723,46 @@
   ],
   "news": [
     {
+      "identifier": "com.anonymousdev-1.calculette-vault-1.2.5-125",
+      "title": "Calculatrice 1.2.5",
+      "caption": "Calculatrice 1.2.5 is available. / Calculatrice 1.2.5 est disponible.",
+      "date": "2026-12-04T19:55:48Z",
+      "tintColor": "#FF9F0A",
+      "appID": "com.anonymousdev-1.calculette-vault",
+      "url": "https://github.com/anonymousdev-1/calculette_vault/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s-2.4.7-247",
+      "title": "Note's 2.4.7",
+      "caption": "Note's 2.4.7 is available. / Note's 2.4.7 est disponible.",
+      "date": "2026-12-04T19:55:41Z",
+      "tintColor": "#F59E0B",
+      "appID": "com.anonymousdev-1.note-s",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s2-2.4.7-247",
+      "title": "Note's 2 2.4.7",
+      "caption": "Note's 2 2.4.7 is available. / Note's 2 2.4.7 est disponible.",
+      "date": "2026-12-04T19:55:41Z",
+      "tintColor": "#FF3B30",
+      "appID": "com.anonymousdev-1.note-s2",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s3-2.4.7-247",
+      "title": "Note's 3 2.4.7",
+      "caption": "Note's 3 2.4.7 is available. / Note's 3 2.4.7 est disponible.",
+      "date": "2026-12-04T19:55:41Z",
+      "tintColor": "#007AFF",
+      "appID": "com.anonymousdev-1.note-s3",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
       "identifier": "com.anonymousdev-1.note-s-2.4.6-246",
       "title": "Note's 2.4.6",
       "caption": "Note's 2.4.6 is available. / Note's 2.4.6 est disponible.",
@@ -694,7 +770,7 @@
       "tintColor": "#F59E0B",
       "appID": "com.anonymousdev-1.note-s",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s2-2.4.6-246",
@@ -704,7 +780,7 @@
       "tintColor": "#FF3B30",
       "appID": "com.anonymousdev-1.note-s2",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s3-2.4.6-246",
@@ -714,7 +790,7 @@
       "tintColor": "#007AFF",
       "appID": "com.anonymousdev-1.note-s3",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.snapfill-1.0.2-1",
@@ -763,46 +839,6 @@
       "date": "2026-12-04T07:04:34Z",
       "tintColor": "#FF3B30",
       "appID": "com.anonymousdev-1.note-s2",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s3-2.4.5-245",
-      "title": "Note's 3 2.4.5",
-      "caption": "Note's 3 2.4.5 is available. / Note's 3 2.4.5 est disponible.",
-      "date": "2026-12-04T07:04:34Z",
-      "tintColor": "#007AFF",
-      "appID": "com.anonymousdev-1.note-s3",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s-2.4.4-244",
-      "title": "Note's 2.4.4",
-      "caption": "Note's 2.4.4 is available. / Note's 2.4.4 est disponible.",
-      "date": "2026-12-03T22:12:06Z",
-      "tintColor": "#F59E0B",
-      "appID": "com.anonymousdev-1.note-s",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s2-2.4.4-244",
-      "title": "Note's 2 2.4.4",
-      "caption": "Note's 2 2.4.4 is available. / Note's 2 2.4.4 est disponible.",
-      "date": "2026-12-03T22:12:06Z",
-      "tintColor": "#FF3B30",
-      "appID": "com.anonymousdev-1.note-s2",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s3-2.4.4-244",
-      "title": "Note's 3 2.4.4",
-      "caption": "Note's 3 2.4.4 is available. / Note's 3 2.4.4 est disponible.",
-      "date": "2026-12-03T22:12:06Z",
-      "tintColor": "#007AFF",
-      "appID": "com.anonymousdev-1.note-s3",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
       "notify": false
     }
