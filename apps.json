@@ -43,6 +43,15 @@
       ],
       "versions": [
         {
+          "version": "2.4.6",
+          "buildVersion": "246",
+          "date": "2026-12-04T11:52:33Z",
+          "localizedDescription": "**2.4.6 — certificate export / export du certificat**\n\n- New in Settings › JIT-Less signing: **\"Exporter le certificat de signature (.p12)\"** — saves the exact PKCS#12 file used by the signer to the app's Export folder (visible in the Files app), shows its password, and opens the share sheet. Useful to back up your signing identity or re-import it into another app (Calculatrice, SideStore…). / Nouveau dans Réglages › Signature JIT-Less : **« Exporter le certificat de signature (.p12) »** — enregistre le fichier PKCS#12 utilisé par le signataire dans le dossier Export de l'app (visible dans Fichiers), affiche son mot de passe et ouvre la feuille de partage. Pratique pour sauvegarder votre identité de signature ou la réimporter dans une autre app (Calculatrice, SideStore…).",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.6/Notes.ipa",
+          "size": 17380697,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.4.5",
           "buildVersion": "245",
           "date": "2026-12-04T07:04:34Z",
@@ -161,11 +170,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.5",
-      "versionDate": "2026-12-04T07:04:34Z",
-      "versionDescription": "**2.4.5 — icon picker fixed for real / sélecteur d'icône vraiment corrigé**\n\n- **The color rows were not tappable at all**: the SwiftUI Picker requires the selection tag on each row's root view — it was on the inner text, so taps did nothing and the icon never changed. Now tapping a color shows the iOS confirmation and the springboard icon changes. / **Les lignes de couleurs n'étaient pas cliquables du tout** : le Picker SwiftUI exige la balise de sélection sur la vue racine de chaque ligne — elle était sur le texte, donc les taps ne faisaient rien et l'icône ne changeait jamais. Maintenant, toucher une couleur affiche la confirmation iOS et l'icône change.",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.5/Notes.ipa",
-      "size": 17375088,
+      "version": "2.4.6",
+      "versionDate": "2026-12-04T11:52:33Z",
+      "versionDescription": "**2.4.6 — certificate export / export du certificat**\n\n- New in Settings › JIT-Less signing: **\"Exporter le certificat de signature (.p12)\"** — saves the exact PKCS#12 file used by the signer to the app's Export folder (visible in the Files app), shows its password, and opens the share sheet. Useful to back up your signing identity or re-import it into another app (Calculatrice, SideStore…). / Nouveau dans Réglages › Signature JIT-Less : **« Exporter le certificat de signature (.p12) »** — enregistre le fichier PKCS#12 utilisé par le signataire dans le dossier Export de l'app (visible dans Fichiers), affiche son mot de passe et ouvre la feuille de partage. Pratique pour sauvegarder votre identité de signature ou la réimporter dans une autre app (Calculatrice, SideStore…).",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.6/Notes.ipa",
+      "size": 17380697,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -199,6 +208,15 @@
         "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
       ],
       "versions": [
+        {
+          "version": "2.4.6",
+          "buildVersion": "246",
+          "date": "2026-12-04T11:52:33Z",
+          "localizedDescription": "**2.4.6 — certificate export / export du certificat**\n\n- New in Settings › JIT-Less signing: **\"Exporter le certificat de signature (.p12)\"** — saves the exact PKCS#12 file used by the signer to the app's Export folder (visible in the Files app), shows its password, and opens the share sheet. Useful to back up your signing identity or re-import it into another app (Calculatrice, SideStore…). / Nouveau dans Réglages › Signature JIT-Less : **« Exporter le certificat de signature (.p12) »** — enregistre le fichier PKCS#12 utilisé par le signataire dans le dossier Export de l'app (visible dans Fichiers), affiche son mot de passe et ouvre la feuille de partage. Pratique pour sauvegarder votre identité de signature ou la réimporter dans une autre app (Calculatrice, SideStore…).",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.6/Notes-2.ipa",
+          "size": 17363972,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.4.5",
           "buildVersion": "245",
@@ -300,11 +318,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.5",
-      "versionDate": "2026-12-04T07:04:34Z",
-      "versionDescription": "**2.4.5 — icon picker fixed for real / sélecteur d'icône vraiment corrigé**\n\n- **The color rows were not tappable at all**: the SwiftUI Picker requires the selection tag on each row's root view — it was on the inner text, so taps did nothing and the icon never changed. Now tapping a color shows the iOS confirmation and the springboard icon changes. / **Les lignes de couleurs n'étaient pas cliquables du tout** : le Picker SwiftUI exige la balise de sélection sur la vue racine de chaque ligne — elle était sur le texte, donc les taps ne faisaient rien et l'icône ne changeait jamais. Maintenant, toucher une couleur affiche la confirmation iOS et l'icône change.",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.5/Notes-2.ipa",
-      "size": 17358355,
+      "version": "2.4.6",
+      "versionDate": "2026-12-04T11:52:33Z",
+      "versionDescription": "**2.4.6 — certificate export / export du certificat**\n\n- New in Settings › JIT-Less signing: **\"Exporter le certificat de signature (.p12)\"** — saves the exact PKCS#12 file used by the signer to the app's Export folder (visible in the Files app), shows its password, and opens the share sheet. Useful to back up your signing identity or re-import it into another app (Calculatrice, SideStore…). / Nouveau dans Réglages › Signature JIT-Less : **« Exporter le certificat de signature (.p12) »** — enregistre le fichier PKCS#12 utilisé par le signataire dans le dossier Export de l'app (visible dans Fichiers), affiche son mot de passe et ouvre la feuille de partage. Pratique pour sauvegarder votre identité de signature ou la réimporter dans une autre app (Calculatrice, SideStore…).",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.6/Notes-2.ipa",
+      "size": 17363972,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -338,6 +356,15 @@
         "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
       ],
       "versions": [
+        {
+          "version": "2.4.6",
+          "buildVersion": "246",
+          "date": "2026-12-04T11:52:33Z",
+          "localizedDescription": "**2.4.6 — certificate export / export du certificat**\n\n- New in Settings › JIT-Less signing: **\"Exporter le certificat de signature (.p12)\"** — saves the exact PKCS#12 file used by the signer to the app's Export folder (visible in the Files app), shows its password, and opens the share sheet. Useful to back up your signing identity or re-import it into another app (Calculatrice, SideStore…). / Nouveau dans Réglages › Signature JIT-Less : **« Exporter le certificat de signature (.p12) »** — enregistre le fichier PKCS#12 utilisé par le signataire dans le dossier Export de l'app (visible dans Fichiers), affiche son mot de passe et ouvre la feuille de partage. Pratique pour sauvegarder votre identité de signature ou la réimporter dans une autre app (Calculatrice, SideStore…).",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.6/Notes-3.ipa",
+          "size": 17364729,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.4.5",
           "buildVersion": "245",
@@ -439,11 +466,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.5",
-      "versionDate": "2026-12-04T07:04:34Z",
-      "versionDescription": "**2.4.5 — icon picker fixed for real / sélecteur d'icône vraiment corrigé**\n\n- **The color rows were not tappable at all**: the SwiftUI Picker requires the selection tag on each row's root view — it was on the inner text, so taps did nothing and the icon never changed. Now tapping a color shows the iOS confirmation and the springboard icon changes. / **Les lignes de couleurs n'étaient pas cliquables du tout** : le Picker SwiftUI exige la balise de sélection sur la vue racine de chaque ligne — elle était sur le texte, donc les taps ne faisaient rien et l'icône ne changeait jamais. Maintenant, toucher une couleur affiche la confirmation iOS et l'icône change.",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.5/Notes-3.ipa",
-      "size": 17358263,
+      "version": "2.4.6",
+      "versionDate": "2026-12-04T11:52:33Z",
+      "versionDescription": "**2.4.6 — certificate export / export du certificat**\n\n- New in Settings › JIT-Less signing: **\"Exporter le certificat de signature (.p12)\"** — saves the exact PKCS#12 file used by the signer to the app's Export folder (visible in the Files app), shows its password, and opens the share sheet. Useful to back up your signing identity or re-import it into another app (Calculatrice, SideStore…). / Nouveau dans Réglages › Signature JIT-Less : **« Exporter le certificat de signature (.p12) »** — enregistre le fichier PKCS#12 utilisé par le signataire dans le dossier Export de l'app (visible dans Fichiers), affiche son mot de passe et ouvre la feuille de partage. Pratique pour sauvegarder votre identité de signature ou la réimporter dans une autre app (Calculatrice, SideStore…).",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.6/Notes-3.ipa",
+      "size": 17364729,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -608,6 +635,36 @@
   ],
   "news": [
     {
+      "identifier": "com.anonymousdev-1.note-s-2.4.6-246",
+      "title": "Note's 2.4.6",
+      "caption": "Note's 2.4.6 is available. / Note's 2.4.6 est disponible.",
+      "date": "2026-12-04T11:52:33Z",
+      "tintColor": "#F59E0B",
+      "appID": "com.anonymousdev-1.note-s",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s2-2.4.6-246",
+      "title": "Note's 2 2.4.6",
+      "caption": "Note's 2 2.4.6 is available. / Note's 2 2.4.6 est disponible.",
+      "date": "2026-12-04T11:52:33Z",
+      "tintColor": "#FF3B30",
+      "appID": "com.anonymousdev-1.note-s2",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s3-2.4.6-246",
+      "title": "Note's 3 2.4.6",
+      "caption": "Note's 3 2.4.6 is available. / Note's 3 2.4.6 est disponible.",
+      "date": "2026-12-04T11:52:33Z",
+      "tintColor": "#007AFF",
+      "appID": "com.anonymousdev-1.note-s3",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
       "identifier": "com.anonymousdev-1.note-s-2.4.5-245",
       "title": "Note's 2.4.5",
       "caption": "Note's 2.4.5 is available. / Note's 2.4.5 est disponible.",
@@ -615,7 +672,7 @@
       "tintColor": "#F59E0B",
       "appID": "com.anonymousdev-1.note-s",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s2-2.4.5-245",
@@ -625,7 +682,7 @@
       "tintColor": "#FF3B30",
       "appID": "com.anonymousdev-1.note-s2",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s3-2.4.5-245",
@@ -635,7 +692,7 @@
       "tintColor": "#007AFF",
       "appID": "com.anonymousdev-1.note-s3",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s-2.4.4-244",
@@ -662,36 +719,6 @@
       "title": "Note's 3 2.4.4",
       "caption": "Note's 3 2.4.4 is available. / Note's 3 2.4.4 est disponible.",
       "date": "2026-12-03T22:12:06Z",
-      "tintColor": "#007AFF",
-      "appID": "com.anonymousdev-1.note-s3",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s-2.4.3-243",
-      "title": "Note's 2.4.3",
-      "caption": "Note's 2.4.3 is available. / Note's 2.4.3 est disponible.",
-      "date": "2026-12-03T21:56:57Z",
-      "tintColor": "#F59E0B",
-      "appID": "com.anonymousdev-1.note-s",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s2-2.4.3-243",
-      "title": "Note's 2 2.4.3",
-      "caption": "Note's 2 2.4.3 is available. / Note's 2 2.4.3 est disponible.",
-      "date": "2026-12-03T21:56:57Z",
-      "tintColor": "#FF3B30",
-      "appID": "com.anonymousdev-1.note-s2",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s3-2.4.3-243",
-      "title": "Note's 3 2.4.3",
-      "caption": "Note's 3 2.4.3 is available. / Note's 3 2.4.3 est disponible.",
-      "date": "2026-12-03T21:56:57Z",
       "tintColor": "#007AFF",
       "appID": "com.anonymousdev-1.note-s3",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
