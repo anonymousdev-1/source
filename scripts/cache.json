@@ -1143,5 +1143,14 @@
   "minOSVersion": "17.0",
   "privacy": {},
   "version": "1.0.0"
+ },
+ "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261204-0711-eebcf11/snapfill-1.0.0-eebcf11.ipa": {
+  "buildVersion": "1",
+  "bundleIdentifier": "com.anonymousdev-1.snapfill",
+  "entitlements": [],
+  "ipaSize": 1776558,
+  "minOSVersion": "17.0",
+  "privacy": {},
+  "version": "1.0.0"
  }
 }
