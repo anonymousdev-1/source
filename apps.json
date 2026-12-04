@@ -681,6 +681,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.0.4",
+          "buildVersion": "1",
+          "date": "2026-12-04T20:59:27Z",
+          "localizedDescription": "Unsigned IPA built from 11fd7d70d72a92649a1f42eb7312e4a3c85734fa. Includes fix: ticket subject now exactly 'Snapstreaks Restore' so Snapchat processes the streak restoration request.",
+          "downloadURL": "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261204-2115-11fd7d7/snapfill-1.0.4-11fd7d7.ipa",
+          "size": 1825428,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.3",
           "buildVersion": "1",
           "date": "2026-12-04T20:15:48Z",
@@ -721,16 +730,26 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.3",
-      "versionDate": "2026-12-04T20:15:48Z",
-      "versionDescription": "Unsigned IPA built from e0618b19a61cbdba0bb6ab6c347083a9afa9aea8. Install with SideStore / LiveContainer / FlareStore (they re-sign on device).",
-      "downloadURL": "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261204-2011-e0618b1/snapfill-1.0.3-e0618b1.ipa",
-      "size": 1825434,
+      "version": "1.0.4",
+      "versionDate": "2026-12-04T20:59:27Z",
+      "versionDescription": "Unsigned IPA built from 11fd7d70d72a92649a1f42eb7312e4a3c85734fa. Includes fix: ticket subject now exactly 'Snapstreaks Restore' so Snapchat processes the streak restoration request.",
+      "downloadURL": "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261204-2115-11fd7d7/snapfill-1.0.4-11fd7d7.ipa",
+      "size": 1825428,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/snapfill"
     }
   ],
   "news": [
+    {
+      "identifier": "com.anonymousdev-1.snapfill-1.0.4-1",
+      "title": "SnapFill 1.0.4",
+      "caption": "SnapFill 1.0.4 is available. / SnapFill 1.0.4 est disponible.",
+      "date": "2026-12-04T20:59:27Z",
+      "tintColor": "#00C7FF",
+      "appID": "com.anonymousdev-1.snapfill",
+      "url": "https://github.com/anonymousdev-1/snapfill/releases",
+      "notify": true
+    },
     {
       "identifier": "com.anonymousdev-1.snapfill-1.0.3-1",
       "title": "SnapFill 1.0.3",
@@ -739,7 +758,7 @@
       "tintColor": "#00C7FF",
       "appID": "com.anonymousdev-1.snapfill",
       "url": "https://github.com/anonymousdev-1/snapfill/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.calculette-vault-1.2.5-125",
@@ -816,16 +835,6 @@
       "title": "SnapFill 1.0.2",
       "caption": "SnapFill 1.0.2 is available. / SnapFill 1.0.2 est disponible.",
       "date": "2026-12-04T07:52:32Z",
-      "tintColor": "#00C7FF",
-      "appID": "com.anonymousdev-1.snapfill",
-      "url": "https://github.com/anonymousdev-1/snapfill/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.snapfill-1.0.0-1",
-      "title": "SnapFill 1.0.0",
-      "caption": "SnapFill 1.0.0 is available. / SnapFill 1.0.0 est disponible.",
-      "date": "2026-12-04T07:12:00Z",
       "tintColor": "#00C7FF",
       "appID": "com.anonymousdev-1.snapfill",
       "url": "https://github.com/anonymousdev-1/snapfill/releases",
