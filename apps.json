@@ -43,6 +43,15 @@
       ],
       "versions": [
         {
+          "version": "2.4.8",
+          "buildVersion": "248",
+          "date": "2026-12-05T15:39:42Z",
+          "localizedDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**\n\n- Shared apps now **always launch in the Note's copy at the top of the \"Multiple Note's\" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.\n- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.8/Notes.ipa",
+          "size": 17382429,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.4.7",
           "buildVersion": "247",
           "date": "2026-12-04T19:55:41Z",
@@ -179,11 +188,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.7",
-      "versionDate": "2026-12-04T19:55:41Z",
-      "versionDescription": "**2.4.7 — dedicated callback scheme / schéma de callback dédié**\n\n- Note's now also registers the dedicated **notes://** URL scheme (in addition to livecontainer://). It lets apps — like the new Calculatrice 1.2.5 \"Refresh from SideStore\" cascade — send it a certificate callback without any ambiguity with the LiveContainer app, which claims the same livecontainer:// scheme. / Note's enregistre désormais le schéma d'URL dédié **notes://** (en plus de livecontainer://). Il permet aux apps — comme la cascade « Rafraîchir depuis SideStore » de la Calculatrice 1.2.5 — de lui envoyer un callback de certificat sans aucune ambiguïté avec l'app LiveContainer, qui revendique le même schéma livecontainer://.",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.7/Notes.ipa",
-      "size": 17380685,
+      "version": "2.4.8",
+      "versionDate": "2026-12-05T15:39:42Z",
+      "versionDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**\n\n- Shared apps now **always launch in the Note's copy at the top of the \"Multiple Note's\" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.\n- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.8/Notes.ipa",
+      "size": 17382429,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -217,6 +226,15 @@
         "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
       ],
       "versions": [
+        {
+          "version": "2.4.8",
+          "buildVersion": "248",
+          "date": "2026-12-05T15:39:42Z",
+          "localizedDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**\n\n- Shared apps now **always launch in the Note's copy at the top of the \"Multiple Note's\" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.\n- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.8/Notes-2.ipa",
+          "size": 17365733,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.4.7",
           "buildVersion": "247",
@@ -336,11 +354,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.7",
-      "versionDate": "2026-12-04T19:55:41Z",
-      "versionDescription": "**2.4.7 — dedicated callback scheme / schéma de callback dédié**\n\n- Note's now also registers the dedicated **notes://** URL scheme (in addition to livecontainer://). It lets apps — like the new Calculatrice 1.2.5 \"Refresh from SideStore\" cascade — send it a certificate callback without any ambiguity with the LiveContainer app, which claims the same livecontainer:// scheme. / Note's enregistre désormais le schéma d'URL dédié **notes://** (en plus de livecontainer://). Il permet aux apps — comme la cascade « Rafraîchir depuis SideStore » de la Calculatrice 1.2.5 — de lui envoyer un callback de certificat sans aucune ambiguïté avec l'app LiveContainer, qui revendique le même schéma livecontainer://.",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.7/Notes-2.ipa",
-      "size": 17363986,
+      "version": "2.4.8",
+      "versionDate": "2026-12-05T15:39:42Z",
+      "versionDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**\n\n- Shared apps now **always launch in the Note's copy at the top of the \"Multiple Note's\" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.\n- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.8/Notes-2.ipa",
+      "size": 17365733,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -374,6 +392,15 @@
         "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/10-signing.png"
       ],
       "versions": [
+        {
+          "version": "2.4.8",
+          "buildVersion": "248",
+          "date": "2026-12-05T15:39:42Z",
+          "localizedDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**\n\n- Shared apps now **always launch in the Note's copy at the top of the \"Multiple Note's\" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.\n- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
+          "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.8/Notes-3.ipa",
+          "size": 17366449,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "2.4.7",
           "buildVersion": "247",
@@ -493,11 +520,11 @@
           "NSUserTrackingUsageDescription": "The guest app is requesting for this permission."
         }
       },
-      "version": "2.4.7",
-      "versionDate": "2026-12-04T19:55:41Z",
-      "versionDescription": "**2.4.7 — dedicated callback scheme / schéma de callback dédié**\n\n- Note's now also registers the dedicated **notes://** URL scheme (in addition to livecontainer://). It lets apps — like the new Calculatrice 1.2.5 \"Refresh from SideStore\" cascade — send it a certificate callback without any ambiguity with the LiveContainer app, which claims the same livecontainer:// scheme. / Note's enregistre désormais le schéma d'URL dédié **notes://** (en plus de livecontainer://). Il permet aux apps — comme la cascade « Rafraîchir depuis SideStore » de la Calculatrice 1.2.5 — de lui envoyer un callback de certificat sans aucune ambiguïté avec l'app LiveContainer, qui revendique le même schéma livecontainer://.",
-      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.7/Notes-3.ipa",
-      "size": 17364651,
+      "version": "2.4.8",
+      "versionDate": "2026-12-05T15:39:42Z",
+      "versionDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**\n\n- Shared apps now **always launch in the Note's copy at the top of the \"Multiple Note's\" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.\n- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
+      "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.8/Notes-3.ipa",
+      "size": 17366449,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Note-s"
     },
@@ -759,6 +786,36 @@
   ],
   "news": [
     {
+      "identifier": "com.anonymousdev-1.note-s-2.4.8-248",
+      "title": "Note's 2.4.8",
+      "caption": "Note's 2.4.8 is available. / Note's 2.4.8 est disponible.",
+      "date": "2026-12-05T15:39:42Z",
+      "tintColor": "#F59E0B",
+      "appID": "com.anonymousdev-1.note-s",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s2-2.4.8-248",
+      "title": "Note's 2 2.4.8",
+      "caption": "Note's 2 2.4.8 is available. / Note's 2 2.4.8 est disponible.",
+      "date": "2026-12-05T15:39:42Z",
+      "tintColor": "#FF3B30",
+      "appID": "com.anonymousdev-1.note-s2",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
+      "identifier": "com.anonymousdev-1.note-s3-2.4.8-248",
+      "title": "Note's 3 2.4.8",
+      "caption": "Note's 3 2.4.8 is available. / Note's 3 2.4.8 est disponible.",
+      "date": "2026-12-05T15:39:42Z",
+      "tintColor": "#007AFF",
+      "appID": "com.anonymousdev-1.note-s3",
+      "url": "https://github.com/anonymousdev-1/Note-s/releases",
+      "notify": true
+    },
+    {
       "identifier": "com.anonymousdev-1.snapfill-1.0.6-1",
       "title": "SnapFill 1.0.6",
       "caption": "SnapFill 1.0.6 is available. / SnapFill 1.0.6 est disponible.",
@@ -806,7 +863,7 @@
       "tintColor": "#F59E0B",
       "appID": "com.anonymousdev-1.note-s",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s2-2.4.7-247",
@@ -816,7 +873,7 @@
       "tintColor": "#FF3B30",
       "appID": "com.anonymousdev-1.note-s2",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s3-2.4.7-247",
@@ -826,7 +883,7 @@
       "tintColor": "#007AFF",
       "appID": "com.anonymousdev-1.note-s3",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s-2.4.6-246",
@@ -843,36 +900,6 @@
       "title": "Note's 2 2.4.6",
       "caption": "Note's 2 2.4.6 is available. / Note's 2 2.4.6 est disponible.",
       "date": "2026-12-04T11:52:33Z",
-      "tintColor": "#FF3B30",
-      "appID": "com.anonymousdev-1.note-s2",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s3-2.4.6-246",
-      "title": "Note's 3 2.4.6",
-      "caption": "Note's 3 2.4.6 is available. / Note's 3 2.4.6 est disponible.",
-      "date": "2026-12-04T11:52:33Z",
-      "tintColor": "#007AFF",
-      "appID": "com.anonymousdev-1.note-s3",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s-2.4.5-245",
-      "title": "Note's 2.4.5",
-      "caption": "Note's 2.4.5 is available. / Note's 2.4.5 est disponible.",
-      "date": "2026-12-04T07:04:34Z",
-      "tintColor": "#F59E0B",
-      "appID": "com.anonymousdev-1.note-s",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s2-2.4.5-245",
-      "title": "Note's 2 2.4.5",
-      "caption": "Note's 2 2.4.5 is available. / Note's 2 2.4.5 est disponible.",
-      "date": "2026-12-04T07:04:34Z",
       "tintColor": "#FF3B30",
       "appID": "com.anonymousdev-1.note-s2",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
