@@ -1,4 +1,18 @@
 {
+ "https://github.com/anonymousdev-1/Chronuit/releases/download/v1.0.0/Chronuit.ipa": {
+  "buildVersion": "1",
+  "bundleIdentifier": "com.anonymousdev-1.chronuit",
+  "entitlements": [
+   "com.apple.developer.healthkit"
+  ],
+  "ipaSize": 2952503,
+  "minOSVersion": "16.0",
+  "privacy": {
+   "NSCameraUsageDescription": "Chronuit measures ambient light with the front and back cameras to switch the torch automatically. No photo or video is ever saved. / Chronuit mesure la lumière ambiante avec les caméras avant et arrière pour allumer la torche automatiquement. Aucune photo n'est enregistrée.",
+   "NSHealthShareUsageDescription": "Chronuit displays your running workouts live (distance, pace, heart rate) as recorded by Fitness, Strava or any HealthKit app. / Chronuit affiche en direct vos courses enregistrées par Fitness, Strava ou toute app compatible HealthKit."
+  },
+  "version": "1.0.0"
+ },
  "https://github.com/anonymousdev-1/Note-s/releases/download/v2.2.2/Notes.ipa": {
   "buildVersion": "222",
   "bundleIdentifier": "com.anonymousdev-1.note-s",

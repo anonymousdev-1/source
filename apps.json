@@ -1,7 +1,7 @@
 {
   "name": "anonymousdev-1",
   "identifier": "io.github.anonymousdev-1.source",
-  "subtitle": "Note's · Calculatrice · calcul'ette",
+  "subtitle": "Note's · Calculatrice · Chronuit · calcul'ette",
   "description": "Official source for the apps by anonymousdev-1. Works in AltStore, SideStore, LiveContainer and Note's. Updates are added automatically from the GitHub releases.\n\nSource officielle des apps d'anonymousdev-1. Fonctionne dans AltStore, SideStore, LiveContainer et Note's. Les mises à jour sont ajoutées automatiquement depuis les releases GitHub.",
   "website": "https://github.com/anonymousdev-1",
   "tintColor": "#F7931E",
@@ -782,9 +782,58 @@
       "size": 1825802,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/snapfill"
+    },
+    {
+      "name": "Chronuit",
+      "bundleIdentifier": "com.anonymousdev-1.chronuit",
+      "developerName": "anonymousdev-1",
+      "subtitle": "Live running stats from HealthKit + a torch with automatic light-sensing mode.",
+      "localizedDescription": "Your night-running companion. 100% native iOS, in-house design.\n\n• Live stats while you run: time, distance, pace, heart rate and calories, read straight from HealthKit — Fitness, Strava or any app that records is the source; Chronuit itself records nothing.\n• Torch button on top: manual on/off with adjustable intensity.\n• Auto mode: the front AND back cameras measure ambient light — not enough light turns the torch on automatically; when light comes back, only the front camera decides (no interference with the torch itself).\n• Clean dark UI with orange accent, rounded cards, SF Symbols. 35 languages, iOS 16+.\n\n—\n\nVotre compagnon de course de nuit. 100 % natif iOS, design maison.\n\n• Stats en direct pendant la course : temps, distance, allure, BPM et calories, lus directement dans HealthKit — Fitness, Strava ou toute app qui enregistre est la source ; Chronuit n'enregistre rien.\n• Bouton torche en haut : on/off manuel avec intensité réglable.\n• Mode auto : les caméras avant ET arrière mesurent la lumière ambiante — pas assez de lumière allume la torche automatiquement ; quand la lumière revient, seule la caméra avant décide (pas d'interférence avec la torche).\n• Interface sombre épurée, accent orange, cartes arrondies, SF Symbols. 35 langues, iOS 16+.",
+      "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/Chronuit/main/docs/screenshots/icon.png",
+      "tintColor": "#FF7A00",
+      "category": "utilities",
+      "screenshots": [],
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-06T11:21:48Z",
+          "localizedDescription": "**Chronuit 1.0.0** — première version.\n\n- **Stats de course en direct** (Temps / Distance / Allure / BPM / kcal) via HealthKit — l'app n'enregistre rien, elle affiche en direct ce que Fitness, Strava ou toute app compatible enregistre.\n- **Torche** manuelle (bouton on/off, intensité réglable).\n- **Mode auto** : mesure la lumière ambiante avec les caméras avant ET arrière — pas assez de lumière → torche ON ; la lumière revient → décision par la caméra avant uniquement.\n- 35 langues · iOS 16+ · non signée (installation via SideStore / TrollStore).",
+          "downloadURL": "https://github.com/anonymousdev-1/Chronuit/releases/download/v1.0.0/Chronuit.ipa",
+          "size": 2952503,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.healthkit"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Chronuit measures ambient light with the front and back cameras to switch the torch automatically. No photo or video is ever saved. / Chronuit mesure la lumière ambiante avec les caméras avant et arrière pour allumer la torche automatiquement. Aucune photo n'est enregistrée.",
+          "NSHealthShareUsageDescription": "Chronuit displays your running workouts live (distance, pace, heart rate) as recorded by Fitness, Strava or any HealthKit app. / Chronuit affiche en direct vos courses enregistrées par Fitness, Strava ou toute app compatible HealthKit."
+        }
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-06T11:21:48Z",
+      "versionDescription": "**Chronuit 1.0.0** — première version.\n\n- **Stats de course en direct** (Temps / Distance / Allure / BPM / kcal) via HealthKit — l'app n'enregistre rien, elle affiche en direct ce que Fitness, Strava ou toute app compatible enregistre.\n- **Torche** manuelle (bouton on/off, intensité réglable).\n- **Mode auto** : mesure la lumière ambiante avec les caméras avant ET arrière — pas assez de lumière → torche ON ; la lumière revient → décision par la caméra avant uniquement.\n- 35 langues · iOS 16+ · non signée (installation via SideStore / TrollStore).",
+      "downloadURL": "https://github.com/anonymousdev-1/Chronuit/releases/download/v1.0.0/Chronuit.ipa",
+      "size": 2952503,
+      "beta": false,
+      "website": "https://github.com/anonymousdev-1/Chronuit"
     }
   ],
   "news": [
+    {
+      "identifier": "com.anonymousdev-1.chronuit-1.0.0-1",
+      "title": "Chronuit 1.0.0",
+      "caption": "Chronuit 1.0.0 is available. / Chronuit 1.0.0 est disponible.",
+      "date": "2026-12-06T11:21:48Z",
+      "tintColor": "#FF7A00",
+      "appID": "com.anonymousdev-1.chronuit",
+      "url": "https://github.com/anonymousdev-1/Chronuit/releases",
+      "notify": true
+    },
     {
       "identifier": "com.anonymousdev-1.note-s-2.4.8-248",
       "title": "Note's 2.4.8",
@@ -892,16 +941,6 @@
       "date": "2026-12-04T11:52:33Z",
       "tintColor": "#F59E0B",
       "appID": "com.anonymousdev-1.note-s",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s2-2.4.6-246",
-      "title": "Note's 2 2.4.6",
-      "caption": "Note's 2 2.4.6 is available. / Note's 2 2.4.6 est disponible.",
-      "date": "2026-12-04T11:52:33Z",
-      "tintColor": "#FF3B30",
-      "appID": "com.anonymousdev-1.note-s2",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
       "notify": false
     }
