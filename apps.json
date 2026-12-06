@@ -5,7 +5,7 @@
   "description": "Official source for the apps by anonymousdev-1. Works in AltStore, SideStore, LiveContainer and Note's. Updates are added automatically from the GitHub releases.\n\nSource officielle des apps d'anonymousdev-1. Fonctionne dans AltStore, SideStore, LiveContainer et Note's. Les mises à jour sont ajoutées automatiquement depuis les releases GitHub.",
   "website": "https://github.com/anonymousdev-1",
   "tintColor": "#F7931E",
-  "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/source/main/assets/icon.png",
+  "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/source/main/assets/icon.png?v=7d749ed8a7bb",
   "headerURL": "https://raw.githubusercontent.com/anonymousdev-1/source/main/assets/header.png",
   "featuredApps": [
     "com.anonymousdev-1.note-s",
