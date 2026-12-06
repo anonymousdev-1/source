@@ -1707,5 +1707,14 @@
   "minOSVersion": "17.0",
   "privacy": {},
   "version": "1.0.6"
+ },
+ "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261206-1500-06def00/snapfill-1.0.8-06def00.ipa": {
+  "buildVersion": "1",
+  "bundleIdentifier": "com.anonymousdev-1.snapfill",
+  "entitlements": [],
+  "ipaSize": 1815974,
+  "minOSVersion": "17.0",
+  "privacy": {},
+  "version": "1.0.8"
  }
 }
