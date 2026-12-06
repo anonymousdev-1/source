@@ -796,6 +796,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.1.1",
+          "buildVersion": "3",
+          "date": "2026-12-06T13:13:15Z",
+          "localizedDescription": "**Chronuit 1.1.1** — build 3.\n\n- **La torche ne s'allume QUE dans le noir quasi complet** : seuils beaucoup plus bas (obscurité réelle), les caméras sans image récente sont ignorées (plus de fausse détection au démarrage), et les deux caméras doivent confirmer l'obscurité pendant 3 s.\n- **Permission Santé demandée explicitement** : invitation système au lancement, état visible dans l'app, boutons « Autoriser Santé » et « Ouvrir Réglages » si refusée.\n\nEN: Torch now fires ONLY in near-total darkness (much lower thresholds, stale cameras ignored, both cameras must confirm darkness for 3 s). Explicit Health permission flow with Allow/Open Settings buttons.",
+          "downloadURL": "https://github.com/anonymousdev-1/Chronuit/releases/download/v1.1.1/Chronuit.ipa",
+          "size": 2979600,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.0",
           "buildVersion": "2",
           "date": "2026-12-06T13:00:53Z",
@@ -823,16 +832,26 @@
           "NSHealthShareUsageDescription": "Chronuit displays your running workouts live (distance, pace, heart rate) as recorded by Fitness, Strava or any HealthKit app. / Chronuit affiche en direct vos courses enregistrées par Fitness, Strava ou toute app compatible HealthKit."
         }
       },
-      "version": "1.1.0",
-      "versionDate": "2026-12-06T13:00:53Z",
-      "versionDescription": "**Chronuit 1.1.0** — build 2.\n\n- **Nouvelles métriques** : vitesse sur le **km en cours** ET vitesse **moyenne de la course**, chacune en **X'XX''/km** et en **km/h** (+ Temps, Distance, BPM, kcal).\n- **Mode auto de la torche** : fonctionne dès l'ouverture de l'app, **même sans sport en cours** (demande de permission caméra explicite au premier lancement).\n- **Compatible Note's / LiveContainer** : installable comme app invitée (la permission caméra/santé est gérée par l'hôte).\n- Lecture adaptative des sources HealthKit (échantillons cumulatifs ou par intervalles — Fitness, Strava, Garmin…).\n\nEN: New current-km and session-average pace/speed (X'XX''/km + km/h); auto torch works anytime (no workout needed); LiveContainer-ready; adaptive HealthKit sources.",
-      "downloadURL": "https://github.com/anonymousdev-1/Chronuit/releases/download/v1.1.0/Chronuit.ipa",
-      "size": 2965563,
+      "version": "1.1.1",
+      "versionDate": "2026-12-06T13:13:15Z",
+      "versionDescription": "**Chronuit 1.1.1** — build 3.\n\n- **La torche ne s'allume QUE dans le noir quasi complet** : seuils beaucoup plus bas (obscurité réelle), les caméras sans image récente sont ignorées (plus de fausse détection au démarrage), et les deux caméras doivent confirmer l'obscurité pendant 3 s.\n- **Permission Santé demandée explicitement** : invitation système au lancement, état visible dans l'app, boutons « Autoriser Santé » et « Ouvrir Réglages » si refusée.\n\nEN: Torch now fires ONLY in near-total darkness (much lower thresholds, stale cameras ignored, both cameras must confirm darkness for 3 s). Explicit Health permission flow with Allow/Open Settings buttons.",
+      "downloadURL": "https://github.com/anonymousdev-1/Chronuit/releases/download/v1.1.1/Chronuit.ipa",
+      "size": 2979600,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Chronuit"
     }
   ],
   "news": [
+    {
+      "identifier": "com.anonymousdev-1.chronuit-1.1.1-3",
+      "title": "Chronuit 1.1.1",
+      "caption": "Chronuit 1.1.1 is available. / Chronuit 1.1.1 est disponible.",
+      "date": "2026-12-06T13:13:15Z",
+      "tintColor": "#FF7A00",
+      "appID": "com.anonymousdev-1.chronuit",
+      "url": "https://github.com/anonymousdev-1/Chronuit/releases",
+      "notify": true
+    },
     {
       "identifier": "com.anonymousdev-1.chronuit-1.1.0-2",
       "title": "Chronuit 1.1.0",
@@ -841,7 +860,7 @@
       "tintColor": "#FF7A00",
       "appID": "com.anonymousdev-1.chronuit",
       "url": "https://github.com/anonymousdev-1/Chronuit/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.chronuit-1.0.0-1",
@@ -940,16 +959,6 @@
       "date": "2026-12-04T19:55:41Z",
       "tintColor": "#FF3B30",
       "appID": "com.anonymousdev-1.note-s2",
-      "url": "https://github.com/anonymousdev-1/Note-s/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.note-s3-2.4.7-247",
-      "title": "Note's 3 2.4.7",
-      "caption": "Note's 3 2.4.7 is available. / Note's 3 2.4.7 est disponible.",
-      "date": "2026-12-04T19:55:41Z",
-      "tintColor": "#007AFF",
-      "appID": "com.anonymousdev-1.note-s3",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
       "notify": false
     }
