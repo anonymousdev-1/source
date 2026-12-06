@@ -2,7 +2,7 @@
   "source": {
     "name": "anonymousdev-1",
     "identifier": "io.github.anonymousdev-1.source",
-    "subtitle": "Note's · Calculatrice · Chronuit · calcul'ette",
+    "subtitle": "Note's · Calculatrice · calcul'ette",
     "description": "Official source for the apps by anonymousdev-1. Works in AltStore, SideStore, LiveContainer and Note's. Updates are added automatically from the GitHub releases.\n\nSource officielle des apps d'anonymousdev-1. Fonctionne dans AltStore, SideStore, LiveContainer et Note's. Les mises à jour sont ajoutées automatiquement depuis les releases GitHub.",
     "website": "https://github.com/anonymousdev-1",
     "tintColor": "#F7931E",
@@ -126,18 +126,6 @@
       "tintColor": "#00C7FF",
       "category": "utilities",
       "screenshots": []
-    },
-    {
-      "repo": "anonymousdev-1/Chronuit",
-      "name": "Chronuit",
-      "developerName": "anonymousdev-1",
-      "subtitle": "Live running stats from HealthKit + a torch with automatic light-sensing mode.",
-      "localizedDescription": "Your night-running companion. 100% native iOS, in-house design.\n\n• Live stats while you run: time, distance, current-km pace and speed, session-average pace and speed (both in X'XX''/km AND km/h), heart rate and calories — read straight from HealthKit. Fitness, Strava or any app that records is the source; Chronuit itself records nothing.\n• Torch button on top: manual on/off with adjustable intensity.\n• Auto mode works anytime — no workout needed: the front AND back cameras measure ambient light; not enough light turns the torch on automatically; when light comes back, only the front camera decides (no interference with the torch itself).\n• Works standalone (SideStore / AltStore) or as a guest app inside Note's / LiveContainer.\n• Clean dark UI with orange accent, rounded cards, SF Symbols. 35 languages, iOS 16+.\n\n—\n\nVotre compagnon de course de nuit. 100 % natif iOS, design maison.\n\n• Stats en direct pendant la course : temps, distance, allure et vitesse du km en cours, allure et vitesse moyennes (chacune en X'XX''/km ET en km/h), BPM et calories — lues directement dans HealthKit. Fitness, Strava ou toute app qui enregistre est la source ; Chronuit n'enregistre rien.\n• Bouton torche en haut : on/off manuel avec intensité réglable.\n• Mode auto qui marche à tout moment — même sans sport en cours : les caméras avant ET arrière mesurent la lumière ambiante ; pas assez de lumière allume la torche automatiquement ; quand la lumière revient, seule la caméra avant décide (pas d'interférence avec la torche).\n• Fonctionne seule (SideStore / AltStore) ou en app invitée dans Note's / LiveContainer.\n• Interface sombre épurée, accent orange, cartes arrondies, SF Symbols. 35 langues, iOS 16+.",
-      "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/Chronuit/main/docs/screenshots/icon.png",
-      "tintColor": "#FF7A00",
-      "category": "utilities",
-      "screenshots": [],
-      "asset": "Chronuit.ipa"
     }
   ]
 }
