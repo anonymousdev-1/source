@@ -796,6 +796,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.1.2",
+          "buildVersion": "4",
+          "date": "2026-12-06T13:24:30Z",
+          "localizedDescription": "**Chronuit 1.1.2** — build 4.\n\n**Correction « Autoriser Santé ne fait rien »** — iOS n'affiche la fenêtre de permission Santé qu'UNE SEULE FOIS. Une fois répondu, tout nouvel appel se complète en silence : le bouton ne pouvait rien faire. Maintenant :\n- le bouton vérifie d'abord (`getRequestStatusForAuthorization`) si iOS affichera encore la fenêtre → si oui elle apparaît ; sinon le bouton bascule en mode **« Ouvrir Réglages »** avec le chemin exact (Réglages › Santé › Données et autorisations › l'app hôte).\n- si la demande **échoue** (signature sans entitlement Santé, p. ex. certaine ré-signature), un état « bloqué » l'explique clairement : lancer Chronuit dans Note's / LiveContainer ou réinstaller avec une signature compatible.\n\nEN: \"Allow Health\" no longer dead-ends — iOS shows the Health sheet only once, so the button now checks first and switches to \"Open Settings\" mode with the exact path; a failed request (missing Health entitlement) gets its own explicit explanation.",
+          "downloadURL": "https://github.com/anonymousdev-1/Chronuit/releases/download/v1.1.2/Chronuit.ipa",
+          "size": 2989626,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.1",
           "buildVersion": "3",
           "date": "2026-12-06T13:13:15Z",
@@ -832,16 +841,26 @@
           "NSHealthShareUsageDescription": "Chronuit displays your running workouts live (distance, pace, heart rate) as recorded by Fitness, Strava or any HealthKit app. / Chronuit affiche en direct vos courses enregistrées par Fitness, Strava ou toute app compatible HealthKit."
         }
       },
-      "version": "1.1.1",
-      "versionDate": "2026-12-06T13:13:15Z",
-      "versionDescription": "**Chronuit 1.1.1** — build 3.\n\n- **La torche ne s'allume QUE dans le noir quasi complet** : seuils beaucoup plus bas (obscurité réelle), les caméras sans image récente sont ignorées (plus de fausse détection au démarrage), et les deux caméras doivent confirmer l'obscurité pendant 3 s.\n- **Permission Santé demandée explicitement** : invitation système au lancement, état visible dans l'app, boutons « Autoriser Santé » et « Ouvrir Réglages » si refusée.\n\nEN: Torch now fires ONLY in near-total darkness (much lower thresholds, stale cameras ignored, both cameras must confirm darkness for 3 s). Explicit Health permission flow with Allow/Open Settings buttons.",
-      "downloadURL": "https://github.com/anonymousdev-1/Chronuit/releases/download/v1.1.1/Chronuit.ipa",
-      "size": 2979600,
+      "version": "1.1.2",
+      "versionDate": "2026-12-06T13:24:30Z",
+      "versionDescription": "**Chronuit 1.1.2** — build 4.\n\n**Correction « Autoriser Santé ne fait rien »** — iOS n'affiche la fenêtre de permission Santé qu'UNE SEULE FOIS. Une fois répondu, tout nouvel appel se complète en silence : le bouton ne pouvait rien faire. Maintenant :\n- le bouton vérifie d'abord (`getRequestStatusForAuthorization`) si iOS affichera encore la fenêtre → si oui elle apparaît ; sinon le bouton bascule en mode **« Ouvrir Réglages »** avec le chemin exact (Réglages › Santé › Données et autorisations › l'app hôte).\n- si la demande **échoue** (signature sans entitlement Santé, p. ex. certaine ré-signature), un état « bloqué » l'explique clairement : lancer Chronuit dans Note's / LiveContainer ou réinstaller avec une signature compatible.\n\nEN: \"Allow Health\" no longer dead-ends — iOS shows the Health sheet only once, so the button now checks first and switches to \"Open Settings\" mode with the exact path; a failed request (missing Health entitlement) gets its own explicit explanation.",
+      "downloadURL": "https://github.com/anonymousdev-1/Chronuit/releases/download/v1.1.2/Chronuit.ipa",
+      "size": 2989626,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/Chronuit"
     }
   ],
   "news": [
+    {
+      "identifier": "com.anonymousdev-1.chronuit-1.1.2-4",
+      "title": "Chronuit 1.1.2",
+      "caption": "Chronuit 1.1.2 is available. / Chronuit 1.1.2 est disponible.",
+      "date": "2026-12-06T13:24:30Z",
+      "tintColor": "#FF7A00",
+      "appID": "com.anonymousdev-1.chronuit",
+      "url": "https://github.com/anonymousdev-1/Chronuit/releases",
+      "notify": true
+    },
     {
       "identifier": "com.anonymousdev-1.chronuit-1.1.1-3",
       "title": "Chronuit 1.1.1",
@@ -850,23 +869,13 @@
       "tintColor": "#FF7A00",
       "appID": "com.anonymousdev-1.chronuit",
       "url": "https://github.com/anonymousdev-1/Chronuit/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.chronuit-1.1.0-2",
       "title": "Chronuit 1.1.0",
       "caption": "Chronuit 1.1.0 is available. / Chronuit 1.1.0 est disponible.",
       "date": "2026-12-06T13:00:53Z",
-      "tintColor": "#FF7A00",
-      "appID": "com.anonymousdev-1.chronuit",
-      "url": "https://github.com/anonymousdev-1/Chronuit/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.chronuit-1.0.0-1",
-      "title": "Chronuit 1.0.0",
-      "caption": "Chronuit 1.0.0 is available. / Chronuit 1.0.0 est disponible.",
-      "date": "2026-12-06T11:21:48Z",
       "tintColor": "#FF7A00",
       "appID": "com.anonymousdev-1.chronuit",
       "url": "https://github.com/anonymousdev-1/Chronuit/releases",
