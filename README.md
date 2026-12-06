@@ -18,12 +18,6 @@ AltStore, SideStore, LiveContainer and Note's. Add it once, and new releases app
 in your app's "Sources" tab with no extra steps.
 
 ### Add the source
-Open this link on your device, in the app you want to add the source to
-(AltStore, SideStore, LiveContainer or Note's):
-
-**➡️ [Add anonymousdev-1 source](https://akaalias.github.io/?source=https://anonymousdev-1.github.io/source/apps.json)**
-
-Or add it manually:
 
 | App | Where | URL |
 |---|---|---|
@@ -55,12 +49,6 @@ AltStore, SideStore, LiveContainer et Note's. Ajoutez-le une fois, et les nouvel
 versions apparaissent dans l'onglet « Sources » sans rien faire de plus.
 
 ### Ajouter la source
-Ouvrez ce lien sur votre appareil, dans l'app où vous voulez ajouter la source
-(AltStore, SideStore, LiveContainer ou Note's) :
-
-**➡️ [Ajouter la source anonymousdev-1](https://akaalias.github.io/?source=https://anonymousdev-1.github.io/source/apps.json)**
-
-Ou ajoutez-la manuellement :
 
 | App | Où | URL |
 |---|---|---|
