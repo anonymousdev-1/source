@@ -708,6 +708,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.0.12",
+          "buildVersion": "1",
+          "date": "2026-12-07T18:02:12Z",
+          "localizedDescription": "Unsigned IPA built from 37b428ad36b656bed27ae46a546f56831a643422. Critical fix: generates a valid reCAPTCHA token via a minimal WKWebView and submits via the Zendesk API with ALL fields prefilled. Snapchat now processes the streak-restoration request - the native API submit alone could not produce a valid reCAPTCHA token, so the streak was never restored.",
+          "downloadURL": "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261207-1802-37b428a/snapfill-1.0.12-37b428a.ipa",
+          "size": 1838219,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.8",
           "buildVersion": "1",
           "date": "2026-12-06T14:52:36Z",
@@ -784,16 +793,26 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.8",
-      "versionDate": "2026-12-06T14:52:36Z",
-      "versionDescription": "Unsigned IPA built from 06def0087e9cd9552baf11d05937edfdd360d547. Critical fix: the app now opens the Snapchat streak-restoration form in the system browser (SFSafariViewController) so reCAPTCHA validates and Snapchat actually processes the request - the native API submit could not generate a valid reCAPTCHA token, so tickets were created but the streak was never restored.",
-      "downloadURL": "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261206-1500-06def00/snapfill-1.0.8-06def00.ipa",
-      "size": 1815974,
+      "version": "1.0.12",
+      "versionDate": "2026-12-07T18:02:12Z",
+      "versionDescription": "Unsigned IPA built from 37b428ad36b656bed27ae46a546f56831a643422. Critical fix: generates a valid reCAPTCHA token via a minimal WKWebView and submits via the Zendesk API with ALL fields prefilled. Snapchat now processes the streak-restoration request - the native API submit alone could not produce a valid reCAPTCHA token, so the streak was never restored.",
+      "downloadURL": "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261207-1802-37b428a/snapfill-1.0.12-37b428a.ipa",
+      "size": 1838219,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/snapfill"
     }
   ],
   "news": [
+    {
+      "identifier": "com.anonymousdev-1.snapfill-1.0.12-1",
+      "title": "SnapFill 1.0.12",
+      "caption": "SnapFill 1.0.12 is available. / SnapFill 1.0.12 est disponible.",
+      "date": "2026-12-07T18:02:12Z",
+      "tintColor": "#00C7FF",
+      "appID": "com.anonymousdev-1.snapfill",
+      "url": "https://github.com/anonymousdev-1/snapfill/releases",
+      "notify": true
+    },
     {
       "identifier": "com.anonymousdev-1.snapfill-1.0.8-1",
       "title": "SnapFill 1.0.8",
@@ -802,7 +821,7 @@
       "tintColor": "#00C7FF",
       "appID": "com.anonymousdev-1.snapfill",
       "url": "https://github.com/anonymousdev-1/snapfill/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.note-s-2.4.8-248",
@@ -839,16 +858,6 @@
       "title": "SnapFill 1.0.6",
       "caption": "SnapFill 1.0.6 is available. / SnapFill 1.0.6 est disponible.",
       "date": "2026-12-05T13:12:52Z",
-      "tintColor": "#00C7FF",
-      "appID": "com.anonymousdev-1.snapfill",
-      "url": "https://github.com/anonymousdev-1/snapfill/releases",
-      "notify": false
-    },
-    {
-      "identifier": "com.anonymousdev-1.snapfill-1.0.5-1",
-      "title": "SnapFill 1.0.5",
-      "caption": "SnapFill 1.0.5 is available. / SnapFill 1.0.5 est disponible.",
-      "date": "2026-12-05T00:14:56Z",
       "tintColor": "#00C7FF",
       "appID": "com.anonymousdev-1.snapfill",
       "url": "https://github.com/anonymousdev-1/snapfill/releases",
