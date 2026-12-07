@@ -708,6 +708,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.0.14",
+          "buildVersion": "1",
+          "date": "2026-12-07T18:53:21Z",
+          "localizedDescription": "Unsigned IPA built from 697f5ba170dc742e13b902c9fbf9e69b784a46b3. Critical fix: the WebView now loads the REAL Snapchat form page (help.snapchat.com) so reCAPTCHA v3 initializes with a valid origin and generates a VALID token - the previous loadHTMLString approach produced an invalid token (about:blank origin) that Snapchat rejected, so the streak was never restored. The app then submits via the Zendesk API with ALL fields prefilled.",
+          "downloadURL": "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261207-1855-697f5ba/snapfill-1.0.14-697f5ba.ipa",
+          "size": 1841515,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.12",
           "buildVersion": "1",
           "date": "2026-12-07T18:02:12Z",
@@ -793,16 +802,26 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.12",
-      "versionDate": "2026-12-07T18:02:12Z",
-      "versionDescription": "Unsigned IPA built from 37b428ad36b656bed27ae46a546f56831a643422. Critical fix: generates a valid reCAPTCHA token via a minimal WKWebView and submits via the Zendesk API with ALL fields prefilled. Snapchat now processes the streak-restoration request - the native API submit alone could not produce a valid reCAPTCHA token, so the streak was never restored.",
-      "downloadURL": "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261207-1802-37b428a/snapfill-1.0.12-37b428a.ipa",
-      "size": 1838219,
+      "version": "1.0.14",
+      "versionDate": "2026-12-07T18:53:21Z",
+      "versionDescription": "Unsigned IPA built from 697f5ba170dc742e13b902c9fbf9e69b784a46b3. Critical fix: the WebView now loads the REAL Snapchat form page (help.snapchat.com) so reCAPTCHA v3 initializes with a valid origin and generates a VALID token - the previous loadHTMLString approach produced an invalid token (about:blank origin) that Snapchat rejected, so the streak was never restored. The app then submits via the Zendesk API with ALL fields prefilled.",
+      "downloadURL": "https://github.com/anonymousdev-1/snapfill/releases/download/ipa-20261207-1855-697f5ba/snapfill-1.0.14-697f5ba.ipa",
+      "size": 1841515,
       "beta": false,
       "website": "https://github.com/anonymousdev-1/snapfill"
     }
   ],
   "news": [
+    {
+      "identifier": "com.anonymousdev-1.snapfill-1.0.14-1",
+      "title": "SnapFill 1.0.14",
+      "caption": "SnapFill 1.0.14 is available. / SnapFill 1.0.14 est disponible.",
+      "date": "2026-12-07T18:53:21Z",
+      "tintColor": "#00C7FF",
+      "appID": "com.anonymousdev-1.snapfill",
+      "url": "https://github.com/anonymousdev-1/snapfill/releases",
+      "notify": true
+    },
     {
       "identifier": "com.anonymousdev-1.snapfill-1.0.12-1",
       "title": "SnapFill 1.0.12",
@@ -811,7 +830,7 @@
       "tintColor": "#00C7FF",
       "appID": "com.anonymousdev-1.snapfill",
       "url": "https://github.com/anonymousdev-1/snapfill/releases",
-      "notify": true
+      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.snapfill-1.0.8-1",
@@ -852,16 +871,6 @@
       "appID": "com.anonymousdev-1.note-s3",
       "url": "https://github.com/anonymousdev-1/Note-s/releases",
       "notify": true
-    },
-    {
-      "identifier": "com.anonymousdev-1.snapfill-1.0.6-1",
-      "title": "SnapFill 1.0.6",
-      "caption": "SnapFill 1.0.6 is available. / SnapFill 1.0.6 est disponible.",
-      "date": "2026-12-05T13:12:52Z",
-      "tintColor": "#00C7FF",
-      "appID": "com.anonymousdev-1.snapfill",
-      "url": "https://github.com/anonymousdev-1/snapfill/releases",
-      "notify": false
     },
     {
       "identifier": "com.anonymousdev-1.calculette-vault-1.2.5-125",
