@@ -2,7 +2,9 @@
   "name": "anonymousdev-1",
   "identifier": "io.github.anonymousdev-1.source",
   "subtitle": "Note's · Calculatrice · calcul'ette",
-  "description": "Official source for the apps by anonymousdev-1. Works in AltStore, SideStore, LiveContainer and Note's. Updates are added automatically from the GitHub releases.\n\nSource officielle des apps d'anonymousdev-1. Fonctionne dans AltStore, SideStore, LiveContainer et Note's. Les mises à jour sont ajoutées automatiquement depuis les releases GitHub.",
+  "description": "Official source for the apps by anonymousdev-1. Works in AltStore, SideStore, LiveContainer and Note's. Updates are added automatically from the GitHub releases.
+
+Source officielle des apps d'anonymousdev-1. Fonctionne dans AltStore, SideStore, LiveContainer et Note's. Les mises à jour sont ajoutées automatiquement depuis les releases GitHub.",
   "website": "https://github.com/anonymousdev-1",
   "tintColor": "#F7931E",
   "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/source/main/assets/icon.png?v=7d749ed8a7bb",
@@ -17,7 +19,23 @@
       "bundleIdentifier": "com.anonymousdev-1.note-s",
       "developerName": "anonymousdev-1",
       "subtitle": "Run .ipa apps without installing them, hidden behind Notes.",
-      "localizedDescription": "Run iOS apps (.ipa) without installing them, hidden behind a real Notes app, with an iOS 27-style home screen.\n\n• Decoy: opens as a simple notes app; your secret code (or Face ID / Touch ID) reveals the home screen.\n• iOS 27-style home screen with Liquid Glass, light and dark wallpapers, large icons without names.\n• Based on LiveContainer: each app runs in its own isolated container, signed on the device (JIT-Less).\n• Sources, tweaks (.dylib / .deb / .framework), multitasking, 34 languages, iPhone SE to iPad Pro 13\".\n• Host for Calculatrice, which can run nested inside Note's.\n\n—\n\nLancez des apps iOS (.ipa) sans les installer, cachées derrière une vraie app Notes, avec un écran d'accueil façon iOS 27.\n\n• Leurre : s'ouvre comme une simple app de notes ; votre code secret (ou Face ID / Touch ID) révèle l'écran d'accueil.\n• Écran d'accueil façon iOS 27 avec Liquid Glass, fonds d'écran clair et sombre, grandes icônes sans nom.\n• Basée sur LiveContainer : chaque app tourne dans son propre conteneur isolé, signée sur l'appareil (JIT-Less).\n• Sources, tweaks (.dylib / .deb / .framework), multitâche, 34 langues, de l'iPhone SE à l'iPad Pro 13\".\n• Hôte de Calculatrice, qui peut tourner à l'intérieur de Note's.",
+      "localizedDescription": "Run iOS apps (.ipa) without installing them, hidden behind a real Notes app, with an iOS 27-style home screen.
+
+• Decoy: opens as a simple notes app; your secret code (or Face ID / Touch ID) reveals the home screen.
+• iOS 27-style home screen with Liquid Glass, light and dark wallpapers, large icons without names.
+• Based on LiveContainer: each app runs in its own isolated container, signed on the device (JIT-Less).
+• Sources, tweaks (.dylib / .deb / .framework), multitasking, 34 languages, iPhone SE to iPad Pro 13".
+• Host for Calculatrice, which can run nested inside Note's.
+
+—
+
+Lancez des apps iOS (.ipa) sans les installer, cachées derrière une vraie app Notes, avec un écran d'accueil façon iOS 27.
+
+• Leurre : s'ouvre comme une simple app de notes ; votre code secret (ou Face ID / Touch ID) révèle l'écran d'accueil.
+• Écran d'accueil façon iOS 27 avec Liquid Glass, fonds d'écran clair et sombre, grandes icônes sans nom.
+• Basée sur LiveContainer : chaque app tourne dans son propre conteneur isolé, signée sur l'appareil (JIT-Less).
+• Sources, tweaks (.dylib / .deb / .framework), multitâche, 34 langues, de l'iPhone SE à l'iPad Pro 13".
+• Hôte de Calculatrice, qui peut tourner à l'intérieur de Note's.",
       "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/icon.png",
       "tintColor": "#F59E0B",
       "category": "utilities",
@@ -46,7 +64,10 @@
           "version": "2.4.8",
           "buildVersion": "248",
           "date": "2026-12-05T15:39:42Z",
-          "localizedDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**\n\n- Shared apps now **always launch in the Note's copy at the top of the \"Multiple Note's\" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.\n- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
+          "localizedDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**
+
+- Shared apps now **always launch in the Note's copy at the top of the "Multiple Note's" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.
+- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.8/Notes.ipa",
           "size": 17382429,
           "minOSVersion": "15.0"
@@ -55,7 +76,9 @@
           "version": "2.4.7",
           "buildVersion": "247",
           "date": "2026-12-04T19:55:41Z",
-          "localizedDescription": "**2.4.7 — dedicated callback scheme / schéma de callback dédié**\n\n- Note's now also registers the dedicated **notes://** URL scheme (in addition to livecontainer://). It lets apps — like the new Calculatrice 1.2.5 \"Refresh from SideStore\" cascade — send it a certificate callback without any ambiguity with the LiveContainer app, which claims the same livecontainer:// scheme. / Note's enregistre désormais le schéma d'URL dédié **notes://** (en plus de livecontainer://). Il permet aux apps — comme la cascade « Rafraîchir depuis SideStore » de la Calculatrice 1.2.5 — de lui envoyer un callback de certificat sans aucune ambiguïté avec l'app LiveContainer, qui revendique le même schéma livecontainer://.",
+          "localizedDescription": "**2.4.7 — dedicated callback scheme / schéma de callback dédié**
+
+- Note's now also registers the dedicated **notes://** URL scheme (in addition to livecontainer://). It lets apps — like the new Calculatrice 1.2.5 "Refresh from SideStore" cascade — send it a certificate callback without any ambiguity with the LiveContainer app, which claims the same livecontainer:// scheme. / Note's enregistre désormais le schéma d'URL dédié **notes://** (en plus de livecontainer://). Il permet aux apps — comme la cascade « Rafraîchir depuis SideStore » de la Calculatrice 1.2.5 — de lui envoyer un callback de certificat sans aucune ambiguïté avec l'app LiveContainer, qui revendique le même schéma livecontainer://.",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.7/Notes.ipa",
           "size": 17380685,
           "minOSVersion": "15.0"
@@ -64,7 +87,9 @@
           "version": "2.4.6",
           "buildVersion": "246",
           "date": "2026-12-04T11:52:33Z",
-          "localizedDescription": "**2.4.6 — certificate export / export du certificat**\n\n- New in Settings › JIT-Less signing: **\"Exporter le certificat de signature (.p12)\"** — saves the exact PKCS#12 file used by the signer to the app's Export folder (visible in the Files app), shows its password, and opens the share sheet. Useful to back up your signing identity or re-import it into another app (Calculatrice, SideStore…). / Nouveau dans Réglages › Signature JIT-Less : **« Exporter le certificat de signature (.p12) »** — enregistre le fichier PKCS#12 utilisé par le signataire dans le dossier Export de l'app (visible dans Fichiers), affiche son mot de passe et ouvre la feuille de partage. Pratique pour sauvegarder votre identité de signature ou la réimporter dans une autre app (Calculatrice, SideStore…).",
+          "localizedDescription": "**2.4.6 — certificate export / export du certificat**
+
+- New in Settings › JIT-Less signing: **"Exporter le certificat de signature (.p12)"** — saves the exact PKCS#12 file used by the signer to the app's Export folder (visible in the Files app), shows its password, and opens the share sheet. Useful to back up your signing identity or re-import it into another app (Calculatrice, SideStore…). / Nouveau dans Réglages › Signature JIT-Less : **« Exporter le certificat de signature (.p12) »** — enregistre le fichier PKCS#12 utilisé par le signataire dans le dossier Export de l'app (visible dans Fichiers), affiche son mot de passe et ouvre la feuille de partage. Pratique pour sauvegarder votre identité de signature ou la réimporter dans une autre app (Calculatrice, SideStore…).",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.6/Notes.ipa",
           "size": 17380697,
           "minOSVersion": "15.0"
@@ -73,7 +98,9 @@
           "version": "2.4.5",
           "buildVersion": "245",
           "date": "2026-12-04T07:04:34Z",
-          "localizedDescription": "**2.4.5 — icon picker fixed for real / sélecteur d'icône vraiment corrigé**\n\n- **The color rows were not tappable at all**: the SwiftUI Picker requires the selection tag on each row's root view — it was on the inner text, so taps did nothing and the icon never changed. Now tapping a color shows the iOS confirmation and the springboard icon changes. / **Les lignes de couleurs n'étaient pas cliquables du tout** : le Picker SwiftUI exige la balise de sélection sur la vue racine de chaque ligne — elle était sur le texte, donc les taps ne faisaient rien et l'icône ne changeait jamais. Maintenant, toucher une couleur affiche la confirmation iOS et l'icône change.",
+          "localizedDescription": "**2.4.5 — icon picker fixed for real / sélecteur d'icône vraiment corrigé**
+
+- **The color rows were not tappable at all**: the SwiftUI Picker requires the selection tag on each row's root view — it was on the inner text, so taps did nothing and the icon never changed. Now tapping a color shows the iOS confirmation and the springboard icon changes. / **Les lignes de couleurs n'étaient pas cliquables du tout** : le Picker SwiftUI exige la balise de sélection sur la vue racine de chaque ligne — elle était sur le texte, donc les taps ne faisaient rien et l'icône ne changeait jamais. Maintenant, toucher une couleur affiche la confirmation iOS et l'icône change.",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.5/Notes.ipa",
           "size": 17375088,
           "minOSVersion": "15.0"
@@ -82,7 +109,9 @@
           "version": "2.4.4",
           "buildVersion": "244",
           "date": "2026-12-03T22:12:06Z",
-          "localizedDescription": "**2.4.4 — wallpaper preview clipping fix / correctif aperçus fond d'écran**\n\n- The two wallpaper previews are now strictly clipped to their own tile: no more overlap between the previews and no bleed over the page edges. / Les deux aperçus sont maintenant strictement rognés à leur propre tuile : plus de chevauchement entre les aperçus et plus de débordement sur les bords de la page.",
+          "localizedDescription": "**2.4.4 — wallpaper preview clipping fix / correctif aperçus fond d'écran**
+
+- The two wallpaper previews are now strictly clipped to their own tile: no more overlap between the previews and no bleed over the page edges. / Les deux aperçus sont maintenant strictement rognés à leur propre tuile : plus de chevauchement entre les aperçus et plus de débordement sur les bords de la page.",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.4/Notes.ipa",
           "size": 17374648,
           "minOSVersion": "15.0"
@@ -91,7 +120,10 @@
           "version": "2.4.3",
           "buildVersion": "243",
           "date": "2026-12-03T21:56:57Z",
-          "localizedDescription": "**2.4.3 — Home screen wallpaper fixes / correctifs fond d'écran**\n\n- **Preview proportions fixed**: the wallpaper previews keep a real phone shape and the image no longer stretches the settings page. / **Aperçus corrigés** : les aperçus de fond d'écran gardent une forme d'écran réaliste et l'image ne déforme plus la page de réglages.\n- **Independent light / dark slots**: setting just the light OR the dark wallpaper no longer fills the other slot. \"Same image if only one is chosen\" is now off by default (toggle still available). / **Emplacements indépendants** : ajouter seulement le fond clair OU le fond sombre ne remplit plus l'autre emplacement. « Même image si une seule est choisie » est désactivé par défaut (l'interrupteur reste disponible).",
+          "localizedDescription": "**2.4.3 — Home screen wallpaper fixes / correctifs fond d'écran**
+
+- **Preview proportions fixed**: the wallpaper previews keep a real phone shape and the image no longer stretches the settings page. / **Aperçus corrigés** : les aperçus de fond d'écran gardent une forme d'écran réaliste et l'image ne déforme plus la page de réglages.
+- **Independent light / dark slots**: setting just the light OR the dark wallpaper no longer fills the other slot. "Same image if only one is chosen" is now off by default (toggle still available). / **Emplacements indépendants** : ajouter seulement le fond clair OU le fond sombre ne remplit plus l'autre emplacement. « Même image si une seule est choisie » est désactivé par défaut (l'interrupteur reste disponible).",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.3/Notes.ipa",
           "size": 17374535,
           "minOSVersion": "15.0"
@@ -100,7 +132,11 @@
           "version": "2.4.2",
           "buildVersion": "242",
           "date": "2026-12-03T21:31:49Z",
-          "localizedDescription": "**2.4.2 — Multiple Note's**\n\n- \"Simultaneous multi-containers\" becomes **Multiple Note's**: the settings page now gives direct download links for **Note's 2** and **Note's 3** instead of re-packaged LiveContainer 2/3. / « Multi-conteneurs simultanés » devient **Multiples Note's** : la page Réglages donne maintenant des liens directs pour télécharger **Note's 2** et **Note's 3** au lieu des LiveContainer 2/3 re-packagés.\n- **Note's 2 & 3 are secondary copies**: same features as before **plus interface customization**, but they do not install guest apps — install everything from Note's and convert the apps to *shared apps* to use them everywhere. / **Note's 2 et 3 sont des copies secondaires** : mêmes fonctionnalités **plus la personnalisation de l'interface**, mais elles n'installent pas d'apps invitées — installez tout depuis Note's et convertissez les apps en *apps partagées* pour les utiliser partout.\n- Launch priority of the copies for shared apps: Note's / Note's 2 / Note's 3.",
+          "localizedDescription": "**2.4.2 — Multiple Note's**
+
+- "Simultaneous multi-containers" becomes **Multiple Note's**: the settings page now gives direct download links for **Note's 2** and **Note's 3** instead of re-packaged LiveContainer 2/3. / « Multi-conteneurs simultanés » devient **Multiples Note's** : la page Réglages donne maintenant des liens directs pour télécharger **Note's 2** et **Note's 3** au lieu des LiveContainer 2/3 re-packagés.
+- **Note's 2 & 3 are secondary copies**: same features as before **plus interface customization**, but they do not install guest apps — install everything from Note's and convert the apps to *shared apps* to use them everywhere. / **Note's 2 et 3 sont des copies secondaires** : mêmes fonctionnalités **plus la personnalisation de l'interface**, mais elles n'installent pas d'apps invitées — installez tout depuis Note's et convertissez les apps en *apps partagées* pour les utiliser partout.
+- Launch priority of the copies for shared apps: Note's / Note's 2 / Note's 3.",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.2/Notes.ipa",
           "size": 17375091,
           "minOSVersion": "15.0"
@@ -109,7 +145,10 @@
           "version": "2.4.1",
           "buildVersion": "241",
           "date": "2026-12-03T20:13:38Z",
-          "localizedDescription": "**2.4.1 — fix / correctif**\n\n- **Fix: changing the app icon now works** (Settings › App icon). / **Correctif : le changement d'icône fonctionne maintenant** (Réglages › Icône de l'app).\n- If the system still refuses, an alert now shows the exact reason. / Si le système refuse encore, une alerte affiche la raison exacte.",
+          "localizedDescription": "**2.4.1 — fix / correctif**
+
+- **Fix: changing the app icon now works** (Settings › App icon). / **Correctif : le changement d'icône fonctionne maintenant** (Réglages › Icône de l'app).
+- If the system still refuses, an alert now shows the exact reason. / Si le système refuse encore, une alerte affiche la raison exacte.",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.1/Notes.ipa",
           "size": 17382588,
           "minOSVersion": "15.0"
@@ -118,7 +157,14 @@
           "version": "2.4.0",
           "buildVersion": "240",
           "date": "2026-12-03T18:50:46Z",
-          "localizedDescription": "**New in 2.4**\n\n- **Choose the app icon** — Settings › App icon: red, blue, green, purple, pink or black hat. / **Icône au choix** — Réglages › Icône de l'app : chapeau rouge, bleu, vert, violet, rose ou noir.\n- **Cancel button** while an export/import is running. / **Bouton Annuler** pendant un export/import.\n- **Import directly from the Files app** — the picker opens right away. / **Import direct depuis l'app Fichiers** — le sélecteur s'ouvre immédiatement.\n- **Note's 2 & Note's 3** — same app, separate bundles (red / blue hat) so several copies can live side by side, each with its own data. / **Note's 2 et Note's 3** — même app, bundles séparés (chapeau rouge / bleu) pour installer plusieurs copies côte à côte, chacune avec ses données.\n\nDownloads / Téléchargements : `Notes.ipa` (Note's) · `Notes-2.ipa` (Note's 2) · `Notes-3.ipa` (Note's 3) · `Notes-LiveContainer.ipa` (hôte LiveContainer)",
+          "localizedDescription": "**New in 2.4**
+
+- **Choose the app icon** — Settings › App icon: red, blue, green, purple, pink or black hat. / **Icône au choix** — Réglages › Icône de l'app : chapeau rouge, bleu, vert, violet, rose ou noir.
+- **Cancel button** while an export/import is running. / **Bouton Annuler** pendant un export/import.
+- **Import directly from the Files app** — the picker opens right away. / **Import direct depuis l'app Fichiers** — le sélecteur s'ouvre immédiatement.
+- **Note's 2 & Note's 3** — same app, separate bundles (red / blue hat) so several copies can live side by side, each with its own data. / **Note's 2 et Note's 3** — même app, bundles séparés (chapeau rouge / bleu) pour installer plusieurs copies côte à côte, chacune avec ses données.
+
+Downloads / Téléchargements : `Notes.ipa` (Note's) · `Notes-2.ipa` (Note's 2) · `Notes-3.ipa` (Note's 3) · `Notes-LiveContainer.ipa` (hôte LiveContainer)",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.0/Notes.ipa",
           "size": 14690692,
           "minOSVersion": "15.0"
@@ -127,7 +173,13 @@
           "version": "2.3.1",
           "buildVersion": "232",
           "date": "2026-12-03T17:25:59Z",
-          "localizedDescription": "Export / Import de toutes les données + import direct depuis l'autre LiveContainer.\n\n- Sauvegardes enregistrées automatiquement dans le dossier Sauvegardes de l'app\n- Reprise automatique par fichier après fermeture ou erreur\n- Nouveau bouton « Importer depuis un autre LiveContainer » (dossier partagé)\n- Écran de partage d'IPA renommé Note's\n- Progression en direct (%), export et import bien plus rapides",
+          "localizedDescription": "Export / Import de toutes les données + import direct depuis l'autre LiveContainer.
+
+- Sauvegardes enregistrées automatiquement dans le dossier Sauvegardes de l'app
+- Reprise automatique par fichier après fermeture ou erreur
+- Nouveau bouton « Importer depuis un autre LiveContainer » (dossier partagé)
+- Écran de partage d'IPA renommé Note's
+- Progression en direct (%), export et import bien plus rapides",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.3.1/Notes.ipa",
           "size": 8647462,
           "minOSVersion": "15.0"
@@ -136,7 +188,23 @@
           "version": "2.2.2",
           "buildVersion": "222",
           "date": "2026-12-02T20:43:15Z",
-          "localizedDescription": "## Note's 2.2.2\n\n### 🇬🇧 English\n- **First release on this repository.**\n- **New bundle ID: `com.anonymousdev-1.note-s`.** It installs as a new app next to older versions, which used `com.kdt.livecontainer`. If you need your apps and data, export them from the old app first.\n- **Support buttons** at the bottom of Settings: *Support me on Ko-fi* and *My GitHub*, translated into the 34 languages.\n- Includes everything from 2.2.x: iOS 27-style home screen, separate light and dark wallpapers, Standard / Large icons, a fixed signing issue (\"code signature is invalid\"), nested Calculatrice, and 34 languages.\n\n**Install:** download `Notes.ipa`, then add it in SideStore › My Apps › + and choose **Keep extensions**.\n\n### 🇫🇷 Français\n- **Première version sur ce dépôt.**\n- **Nouvel identifiant : `com.anonymousdev-1.note-s`.** Note's s'installe comme une nouvelle app, à côté des anciennes versions, qui utilisaient `com.kdt.livecontainer`. Si vous avez besoin de vos apps et de vos données, exportez-les d'abord depuis l'ancienne app.\n- **Boutons de soutien** en bas des Réglages : *Me soutenir sur Ko-fi* et *Mon GitHub*, traduits dans les 34 langues.\n- Comprend tout le contenu des versions 2.2.x : écran d'accueil façon iOS 27, fonds d'écran clair et sombre séparés, icônes Standard / Grandes, correction de la signature (« code signature is invalid »), Calculatrice imbriquée et 34 langues.\n\n**Installation :** téléchargez `Notes.ipa`, puis ajoutez-le dans SideStore › Mes apps › + et choisissez **Garder les extensions**.",
+          "localizedDescription": "## Note's 2.2.2
+
+### 🇬🇧 English
+- **First release on this repository.**
+- **New bundle ID: `com.anonymousdev-1.note-s`.** It installs as a new app next to older versions, which used `com.kdt.livecontainer`. If you need your apps and data, export them from the old app first.
+- **Support buttons** at the bottom of Settings: *Support me on Ko-fi* and *My GitHub*, translated into the 34 languages.
+- Includes everything from 2.2.x: iOS 27-style home screen, separate light and dark wallpapers, Standard / Large icons, a fixed signing issue ("code signature is invalid"), nested Calculatrice, and 34 languages.
+
+**Install:** download `Notes.ipa`, then add it in SideStore › My Apps › + and choose **Keep extensions**.
+
+### 🇫🇷 Français
+- **Première version sur ce dépôt.**
+- **Nouvel identifiant : `com.anonymousdev-1.note-s`.** Note's s'installe comme une nouvelle app, à côté des anciennes versions, qui utilisaient `com.kdt.livecontainer`. Si vous avez besoin de vos apps et de vos données, exportez-les d'abord depuis l'ancienne app.
+- **Boutons de soutien** en bas des Réglages : *Me soutenir sur Ko-fi* et *Mon GitHub*, traduits dans les 34 langues.
+- Comprend tout le contenu des versions 2.2.x : écran d'accueil façon iOS 27, fonds d'écran clair et sombre séparés, icônes Standard / Grandes, correction de la signature (« code signature is invalid »), Calculatrice imbriquée et 34 langues.
+
+**Installation :** téléchargez `Notes.ipa`, puis ajoutez-le dans SideStore › Mes apps › + et choisissez **Garder les extensions**.",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.2.2/Notes.ipa",
           "size": 8607873,
           "minOSVersion": "15.0"
@@ -190,7 +258,10 @@
       },
       "version": "2.4.8",
       "versionDate": "2026-12-05T15:39:42Z",
-      "versionDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**\n\n- Shared apps now **always launch in the Note's copy at the top of the \"Multiple Note's\" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.\n- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
+      "versionDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**
+
+- Shared apps now **always launch in the Note's copy at the top of the "Multiple Note's" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.
+- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
       "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.8/Notes.ipa",
       "size": 17382429,
       "beta": false,
@@ -201,7 +272,11 @@
       "bundleIdentifier": "com.anonymousdev-1.note-s2",
       "developerName": "anonymousdev-1",
       "subtitle": "A second Note's with a red hat — install it side by side with the original.",
-      "localizedDescription": "The second copy of Note's (bundle com.anonymousdev-1.note-s2, red hat). Identical to Note's — decoy Notes app, secret code, iOS 27-style home screen, guest apps — but a separate app, so it can be installed next to Note's or Note's 3. Each copy keeps its own data, its own settings and its own guest apps.\n\n—\n\nLa deuxième copie de Note's (bundle com.anonymousdev-1.note-s2, chapeau rouge). Identique à Note's — leurre Notes, code secret, écran d'accueil façon iOS 27, apps invitées — mais c'est une app séparée : installez-la à côté de Note's ou de Note's 3. Chaque copie garde ses données, ses réglages et ses apps invitées.",
+      "localizedDescription": "The second copy of Note's (bundle com.anonymousdev-1.note-s2, red hat). Identical to Note's — decoy Notes app, secret code, iOS 27-style home screen, guest apps — but a separate app, so it can be installed next to Note's or Note's 3. Each copy keeps its own data, its own settings and its own guest apps.
+
+—
+
+La deuxième copie de Note's (bundle com.anonymousdev-1.note-s2, chapeau rouge). Identique à Note's — leurre Notes, code secret, écran d'accueil façon iOS 27, apps invitées — mais c'est une app séparée : installez-la à côté de Note's ou de Note's 3. Chaque copie garde ses données, ses réglages et ses apps invitées.",
       "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/icon-2.png",
       "tintColor": "#FF3B30",
       "category": "utilities",
@@ -230,7 +305,10 @@
           "version": "2.4.8",
           "buildVersion": "248",
           "date": "2026-12-05T15:39:42Z",
-          "localizedDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**\n\n- Shared apps now **always launch in the Note's copy at the top of the \"Multiple Note's\" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.\n- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
+          "localizedDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**
+
+- Shared apps now **always launch in the Note's copy at the top of the "Multiple Note's" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.
+- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.8/Notes-2.ipa",
           "size": 17365733,
           "minOSVersion": "15.0"
@@ -239,7 +317,9 @@
           "version": "2.4.7",
           "buildVersion": "247",
           "date": "2026-12-04T19:55:41Z",
-          "localizedDescription": "**2.4.7 — dedicated callback scheme / schéma de callback dédié**\n\n- Note's now also registers the dedicated **notes://** URL scheme (in addition to livecontainer://). It lets apps — like the new Calculatrice 1.2.5 \"Refresh from SideStore\" cascade — send it a certificate callback without any ambiguity with the LiveContainer app, which claims the same livecontainer:// scheme. / Note's enregistre désormais le schéma d'URL dédié **notes://** (en plus de livecontainer://). Il permet aux apps — comme la cascade « Rafraîchir depuis SideStore » de la Calculatrice 1.2.5 — de lui envoyer un callback de certificat sans aucune ambiguïté avec l'app LiveContainer, qui revendique le même schéma livecontainer://.",
+          "localizedDescription": "**2.4.7 — dedicated callback scheme / schéma de callback dédié**
+
+- Note's now also registers the dedicated **notes://** URL scheme (in addition to livecontainer://). It lets apps — like the new Calculatrice 1.2.5 "Refresh from SideStore" cascade — send it a certificate callback without any ambiguity with the LiveContainer app, which claims the same livecontainer:// scheme. / Note's enregistre désormais le schéma d'URL dédié **notes://** (en plus de livecontainer://). Il permet aux apps — comme la cascade « Rafraîchir depuis SideStore » de la Calculatrice 1.2.5 — de lui envoyer un callback de certificat sans aucune ambiguïté avec l'app LiveContainer, qui revendique le même schéma livecontainer://.",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.7/Notes-2.ipa",
           "size": 17363986,
           "minOSVersion": "15.0"
@@ -248,7 +328,9 @@
           "version": "2.4.6",
           "buildVersion": "246",
           "date": "2026-12-04T11:52:33Z",
-          "localizedDescription": "**2.4.6 — certificate export / export du certificat**\n\n- New in Settings › JIT-Less signing: **\"Exporter le certificat de signature (.p12)\"** — saves the exact PKCS#12 file used by the signer to the app's Export folder (visible in the Files app), shows its password, and opens the share sheet. Useful to back up your signing identity or re-import it into another app (Calculatrice, SideStore…). / Nouveau dans Réglages › Signature JIT-Less : **« Exporter le certificat de signature (.p12) »** — enregistre le fichier PKCS#12 utilisé par le signataire dans le dossier Export de l'app (visible dans Fichiers), affiche son mot de passe et ouvre la feuille de partage. Pratique pour sauvegarder votre identité de signature ou la réimporter dans une autre app (Calculatrice, SideStore…).",
+          "localizedDescription": "**2.4.6 — certificate export / export du certificat**
+
+- New in Settings › JIT-Less signing: **"Exporter le certificat de signature (.p12)"** — saves the exact PKCS#12 file used by the signer to the app's Export folder (visible in the Files app), shows its password, and opens the share sheet. Useful to back up your signing identity or re-import it into another app (Calculatrice, SideStore…). / Nouveau dans Réglages › Signature JIT-Less : **« Exporter le certificat de signature (.p12) »** — enregistre le fichier PKCS#12 utilisé par le signataire dans le dossier Export de l'app (visible dans Fichiers), affiche son mot de passe et ouvre la feuille de partage. Pratique pour sauvegarder votre identité de signature ou la réimporter dans une autre app (Calculatrice, SideStore…).",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.6/Notes-2.ipa",
           "size": 17363972,
           "minOSVersion": "15.0"
@@ -257,7 +339,9 @@
           "version": "2.4.5",
           "buildVersion": "245",
           "date": "2026-12-04T07:04:34Z",
-          "localizedDescription": "**2.4.5 — icon picker fixed for real / sélecteur d'icône vraiment corrigé**\n\n- **The color rows were not tappable at all**: the SwiftUI Picker requires the selection tag on each row's root view — it was on the inner text, so taps did nothing and the icon never changed. Now tapping a color shows the iOS confirmation and the springboard icon changes. / **Les lignes de couleurs n'étaient pas cliquables du tout** : le Picker SwiftUI exige la balise de sélection sur la vue racine de chaque ligne — elle était sur le texte, donc les taps ne faisaient rien et l'icône ne changeait jamais. Maintenant, toucher une couleur affiche la confirmation iOS et l'icône change.",
+          "localizedDescription": "**2.4.5 — icon picker fixed for real / sélecteur d'icône vraiment corrigé**
+
+- **The color rows were not tappable at all**: the SwiftUI Picker requires the selection tag on each row's root view — it was on the inner text, so taps did nothing and the icon never changed. Now tapping a color shows the iOS confirmation and the springboard icon changes. / **Les lignes de couleurs n'étaient pas cliquables du tout** : le Picker SwiftUI exige la balise de sélection sur la vue racine de chaque ligne — elle était sur le texte, donc les taps ne faisaient rien et l'icône ne changeait jamais. Maintenant, toucher une couleur affiche la confirmation iOS et l'icône change.",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.5/Notes-2.ipa",
           "size": 17358355,
           "minOSVersion": "15.0"
@@ -266,7 +350,9 @@
           "version": "2.4.4",
           "buildVersion": "244",
           "date": "2026-12-03T22:12:06Z",
-          "localizedDescription": "**2.4.4 — wallpaper preview clipping fix / correctif aperçus fond d'écran**\n\n- The two wallpaper previews are now strictly clipped to their own tile: no more overlap between the previews and no bleed over the page edges. / Les deux aperçus sont maintenant strictement rognés à leur propre tuile : plus de chevauchement entre les aperçus et plus de débordement sur les bords de la page.",
+          "localizedDescription": "**2.4.4 — wallpaper preview clipping fix / correctif aperçus fond d'écran**
+
+- The two wallpaper previews are now strictly clipped to their own tile: no more overlap between the previews and no bleed over the page edges. / Les deux aperçus sont maintenant strictement rognés à leur propre tuile : plus de chevauchement entre les aperçus et plus de débordement sur les bords de la page.",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.4/Notes-2.ipa",
           "size": 17357914,
           "minOSVersion": "15.0"
@@ -275,7 +361,10 @@
           "version": "2.4.3",
           "buildVersion": "243",
           "date": "2026-12-03T21:56:57Z",
-          "localizedDescription": "**2.4.3 — Home screen wallpaper fixes / correctifs fond d'écran**\n\n- **Preview proportions fixed**: the wallpaper previews keep a real phone shape and the image no longer stretches the settings page. / **Aperçus corrigés** : les aperçus de fond d'écran gardent une forme d'écran réaliste et l'image ne déforme plus la page de réglages.\n- **Independent light / dark slots**: setting just the light OR the dark wallpaper no longer fills the other slot. \"Same image if only one is chosen\" is now off by default (toggle still available). / **Emplacements indépendants** : ajouter seulement le fond clair OU le fond sombre ne remplit plus l'autre emplacement. « Même image si une seule est choisie » est désactivé par défaut (l'interrupteur reste disponible).",
+          "localizedDescription": "**2.4.3 — Home screen wallpaper fixes / correctifs fond d'écran**
+
+- **Preview proportions fixed**: the wallpaper previews keep a real phone shape and the image no longer stretches the settings page. / **Aperçus corrigés** : les aperçus de fond d'écran gardent une forme d'écran réaliste et l'image ne déforme plus la page de réglages.
+- **Independent light / dark slots**: setting just the light OR the dark wallpaper no longer fills the other slot. "Same image if only one is chosen" is now off by default (toggle still available). / **Emplacements indépendants** : ajouter seulement le fond clair OU le fond sombre ne remplit plus l'autre emplacement. « Même image si une seule est choisie » est désactivé par défaut (l'interrupteur reste disponible).",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.3/Notes-2.ipa",
           "size": 17357802,
           "minOSVersion": "15.0"
@@ -284,7 +373,11 @@
           "version": "2.4.2",
           "buildVersion": "242",
           "date": "2026-12-03T21:31:49Z",
-          "localizedDescription": "**2.4.2 — Multiple Note's**\n\n- \"Simultaneous multi-containers\" becomes **Multiple Note's**: the settings page now gives direct download links for **Note's 2** and **Note's 3** instead of re-packaged LiveContainer 2/3. / « Multi-conteneurs simultanés » devient **Multiples Note's** : la page Réglages donne maintenant des liens directs pour télécharger **Note's 2** et **Note's 3** au lieu des LiveContainer 2/3 re-packagés.\n- **Note's 2 & 3 are secondary copies**: same features as before **plus interface customization**, but they do not install guest apps — install everything from Note's and convert the apps to *shared apps* to use them everywhere. / **Note's 2 et 3 sont des copies secondaires** : mêmes fonctionnalités **plus la personnalisation de l'interface**, mais elles n'installent pas d'apps invitées — installez tout depuis Note's et convertissez les apps en *apps partagées* pour les utiliser partout.\n- Launch priority of the copies for shared apps: Note's / Note's 2 / Note's 3.",
+          "localizedDescription": "**2.4.2 — Multiple Note's**
+
+- "Simultaneous multi-containers" becomes **Multiple Note's**: the settings page now gives direct download links for **Note's 2** and **Note's 3** instead of re-packaged LiveContainer 2/3. / « Multi-conteneurs simultanés » devient **Multiples Note's** : la page Réglages donne maintenant des liens directs pour télécharger **Note's 2** et **Note's 3** au lieu des LiveContainer 2/3 re-packagés.
+- **Note's 2 & 3 are secondary copies**: same features as before **plus interface customization**, but they do not install guest apps — install everything from Note's and convert the apps to *shared apps* to use them everywhere. / **Note's 2 et 3 sont des copies secondaires** : mêmes fonctionnalités **plus la personnalisation de l'interface**, mais elles n'installent pas d'apps invitées — installez tout depuis Note's et convertissez les apps en *apps partagées* pour les utiliser partout.
+- Launch priority of the copies for shared apps: Note's / Note's 2 / Note's 3.",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.2/Notes-2.ipa",
           "size": 17358358,
           "minOSVersion": "15.0"
@@ -293,7 +386,10 @@
           "version": "2.4.1",
           "buildVersion": "241",
           "date": "2026-12-03T20:13:38Z",
-          "localizedDescription": "**2.4.1 — fix / correctif**\n\n- **Fix: changing the app icon now works** (Settings › App icon). / **Correctif : le changement d'icône fonctionne maintenant** (Réglages › Icône de l'app).\n- If the system still refuses, an alert now shows the exact reason. / Si le système refuse encore, une alerte affiche la raison exacte.",
+          "localizedDescription": "**2.4.1 — fix / correctif**
+
+- **Fix: changing the app icon now works** (Settings › App icon). / **Correctif : le changement d'icône fonctionne maintenant** (Réglages › Icône de l'app).
+- If the system still refuses, an alert now shows the exact reason. / Si le système refuse encore, une alerte affiche la raison exacte.",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.1/Notes-2.ipa",
           "size": 17365908,
           "minOSVersion": "15.0"
@@ -302,7 +398,14 @@
           "version": "2.4.0",
           "buildVersion": "240",
           "date": "2026-12-03T18:50:46Z",
-          "localizedDescription": "**New in 2.4**\n\n- **Choose the app icon** — Settings › App icon: red, blue, green, purple, pink or black hat. / **Icône au choix** — Réglages › Icône de l'app : chapeau rouge, bleu, vert, violet, rose ou noir.\n- **Cancel button** while an export/import is running. / **Bouton Annuler** pendant un export/import.\n- **Import directly from the Files app** — the picker opens right away. / **Import direct depuis l'app Fichiers** — le sélecteur s'ouvre immédiatement.\n- **Note's 2 & Note's 3** — same app, separate bundles (red / blue hat) so several copies can live side by side, each with its own data. / **Note's 2 et Note's 3** — même app, bundles séparés (chapeau rouge / bleu) pour installer plusieurs copies côte à côte, chacune avec ses données.\n\nDownloads / Téléchargements : `Notes.ipa` (Note's) · `Notes-2.ipa` (Note's 2) · `Notes-3.ipa` (Note's 3) · `Notes-LiveContainer.ipa` (hôte LiveContainer)",
+          "localizedDescription": "**New in 2.4**
+
+- **Choose the app icon** — Settings › App icon: red, blue, green, purple, pink or black hat. / **Icône au choix** — Réglages › Icône de l'app : chapeau rouge, bleu, vert, violet, rose ou noir.
+- **Cancel button** while an export/import is running. / **Bouton Annuler** pendant un export/import.
+- **Import directly from the Files app** — the picker opens right away. / **Import direct depuis l'app Fichiers** — le sélecteur s'ouvre immédiatement.
+- **Note's 2 & Note's 3** — same app, separate bundles (red / blue hat) so several copies can live side by side, each with its own data. / **Note's 2 et Note's 3** — même app, bundles séparés (chapeau rouge / bleu) pour installer plusieurs copies côte à côte, chacune avec ses données.
+
+Downloads / Téléchargements : `Notes.ipa` (Note's) · `Notes-2.ipa` (Note's 2) · `Notes-3.ipa` (Note's 3) · `Notes-LiveContainer.ipa` (hôte LiveContainer)",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.0/Notes-2.ipa",
           "size": 14687291,
           "minOSVersion": "15.0"
@@ -356,7 +459,10 @@
       },
       "version": "2.4.8",
       "versionDate": "2026-12-05T15:39:42Z",
-      "versionDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**\n\n- Shared apps now **always launch in the Note's copy at the top of the \"Multiple Note's\" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.\n- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
+      "versionDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**
+
+- Shared apps now **always launch in the Note's copy at the top of the "Multiple Note's" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.
+- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
       "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.8/Notes-2.ipa",
       "size": 17365733,
       "beta": false,
@@ -367,7 +473,11 @@
       "bundleIdentifier": "com.anonymousdev-1.note-s3",
       "developerName": "anonymousdev-1",
       "subtitle": "A third Note's with a blue hat — install it side by side with the others.",
-      "localizedDescription": "The third copy of Note's (bundle com.anonymousdev-1.note-s3, blue hat). Identical to Note's — decoy Notes app, secret code, iOS 27-style home screen, guest apps — but a separate app, so it can be installed next to Note's or Note's 2. Each copy keeps its own data, its own settings and its own guest apps.\n\n—\n\nLa troisième copie de Note's (bundle com.anonymousdev-1.note-s3, chapeau bleu). Identique à Note's — leurre Notes, code secret, écran d'accueil façon iOS 27, apps invitées — mais c'est une app séparée : installez-la à côté de Note's ou de Note's 2. Chaque copie garde ses données, ses réglages et ses apps invitées.",
+      "localizedDescription": "The third copy of Note's (bundle com.anonymousdev-1.note-s3, blue hat). Identical to Note's — decoy Notes app, secret code, iOS 27-style home screen, guest apps — but a separate app, so it can be installed next to Note's or Note's 2. Each copy keeps its own data, its own settings and its own guest apps.
+
+—
+
+La troisième copie de Note's (bundle com.anonymousdev-1.note-s3, chapeau bleu). Identique à Note's — leurre Notes, code secret, écran d'accueil façon iOS 27, apps invitées — mais c'est une app séparée : installez-la à côté de Note's ou de Note's 2. Chaque copie garde ses données, ses réglages et ses apps invitées.",
       "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/Note-s/main/docs/screenshots/icon-3.png",
       "tintColor": "#007AFF",
       "category": "utilities",
@@ -396,7 +506,10 @@
           "version": "2.4.8",
           "buildVersion": "248",
           "date": "2026-12-05T15:39:42Z",
-          "localizedDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**\n\n- Shared apps now **always launch in the Note's copy at the top of the \"Multiple Note's\" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.\n- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
+          "localizedDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**
+
+- Shared apps now **always launch in the Note's copy at the top of the "Multiple Note's" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.
+- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.8/Notes-3.ipa",
           "size": 17366449,
           "minOSVersion": "15.0"
@@ -405,7 +518,9 @@
           "version": "2.4.7",
           "buildVersion": "247",
           "date": "2026-12-04T19:55:41Z",
-          "localizedDescription": "**2.4.7 — dedicated callback scheme / schéma de callback dédié**\n\n- Note's now also registers the dedicated **notes://** URL scheme (in addition to livecontainer://). It lets apps — like the new Calculatrice 1.2.5 \"Refresh from SideStore\" cascade — send it a certificate callback without any ambiguity with the LiveContainer app, which claims the same livecontainer:// scheme. / Note's enregistre désormais le schéma d'URL dédié **notes://** (en plus de livecontainer://). Il permet aux apps — comme la cascade « Rafraîchir depuis SideStore » de la Calculatrice 1.2.5 — de lui envoyer un callback de certificat sans aucune ambiguïté avec l'app LiveContainer, qui revendique le même schéma livecontainer://.",
+          "localizedDescription": "**2.4.7 — dedicated callback scheme / schéma de callback dédié**
+
+- Note's now also registers the dedicated **notes://** URL scheme (in addition to livecontainer://). It lets apps — like the new Calculatrice 1.2.5 "Refresh from SideStore" cascade — send it a certificate callback without any ambiguity with the LiveContainer app, which claims the same livecontainer:// scheme. / Note's enregistre désormais le schéma d'URL dédié **notes://** (en plus de livecontainer://). Il permet aux apps — comme la cascade « Rafraîchir depuis SideStore » de la Calculatrice 1.2.5 — de lui envoyer un callback de certificat sans aucune ambiguïté avec l'app LiveContainer, qui revendique le même schéma livecontainer://.",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.7/Notes-3.ipa",
           "size": 17364651,
           "minOSVersion": "15.0"
@@ -414,7 +529,9 @@
           "version": "2.4.6",
           "buildVersion": "246",
           "date": "2026-12-04T11:52:33Z",
-          "localizedDescription": "**2.4.6 — certificate export / export du certificat**\n\n- New in Settings › JIT-Less signing: **\"Exporter le certificat de signature (.p12)\"** — saves the exact PKCS#12 file used by the signer to the app's Export folder (visible in the Files app), shows its password, and opens the share sheet. Useful to back up your signing identity or re-import it into another app (Calculatrice, SideStore…). / Nouveau dans Réglages › Signature JIT-Less : **« Exporter le certificat de signature (.p12) »** — enregistre le fichier PKCS#12 utilisé par le signataire dans le dossier Export de l'app (visible dans Fichiers), affiche son mot de passe et ouvre la feuille de partage. Pratique pour sauvegarder votre identité de signature ou la réimporter dans une autre app (Calculatrice, SideStore…).",
+          "localizedDescription": "**2.4.6 — certificate export / export du certificat**
+
+- New in Settings › JIT-Less signing: **"Exporter le certificat de signature (.p12)"** — saves the exact PKCS#12 file used by the signer to the app's Export folder (visible in the Files app), shows its password, and opens the share sheet. Useful to back up your signing identity or re-import it into another app (Calculatrice, SideStore…). / Nouveau dans Réglages › Signature JIT-Less : **« Exporter le certificat de signature (.p12) »** — enregistre le fichier PKCS#12 utilisé par le signataire dans le dossier Export de l'app (visible dans Fichiers), affiche son mot de passe et ouvre la feuille de partage. Pratique pour sauvegarder votre identité de signature ou la réimporter dans une autre app (Calculatrice, SideStore…).",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.6/Notes-3.ipa",
           "size": 17364729,
           "minOSVersion": "15.0"
@@ -423,7 +540,9 @@
           "version": "2.4.5",
           "buildVersion": "245",
           "date": "2026-12-04T07:04:34Z",
-          "localizedDescription": "**2.4.5 — icon picker fixed for real / sélecteur d'icône vraiment corrigé**\n\n- **The color rows were not tappable at all**: the SwiftUI Picker requires the selection tag on each row's root view — it was on the inner text, so taps did nothing and the icon never changed. Now tapping a color shows the iOS confirmation and the springboard icon changes. / **Les lignes de couleurs n'étaient pas cliquables du tout** : le Picker SwiftUI exige la balise de sélection sur la vue racine de chaque ligne — elle était sur le texte, donc les taps ne faisaient rien et l'icône ne changeait jamais. Maintenant, toucher une couleur affiche la confirmation iOS et l'icône change.",
+          "localizedDescription": "**2.4.5 — icon picker fixed for real / sélecteur d'icône vraiment corrigé**
+
+- **The color rows were not tappable at all**: the SwiftUI Picker requires the selection tag on each row's root view — it was on the inner text, so taps did nothing and the icon never changed. Now tapping a color shows the iOS confirmation and the springboard icon changes. / **Les lignes de couleurs n'étaient pas cliquables du tout** : le Picker SwiftUI exige la balise de sélection sur la vue racine de chaque ligne — elle était sur le texte, donc les taps ne faisaient rien et l'icône ne changeait jamais. Maintenant, toucher une couleur affiche la confirmation iOS et l'icône change.",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.5/Notes-3.ipa",
           "size": 17358263,
           "minOSVersion": "15.0"
@@ -432,7 +551,9 @@
           "version": "2.4.4",
           "buildVersion": "244",
           "date": "2026-12-03T22:12:06Z",
-          "localizedDescription": "**2.4.4 — wallpaper preview clipping fix / correctif aperçus fond d'écran**\n\n- The two wallpaper previews are now strictly clipped to their own tile: no more overlap between the previews and no bleed over the page edges. / Les deux aperçus sont maintenant strictement rognés à leur propre tuile : plus de chevauchement entre les aperçus et plus de débordement sur les bords de la page.",
+          "localizedDescription": "**2.4.4 — wallpaper preview clipping fix / correctif aperçus fond d'écran**
+
+- The two wallpaper previews are now strictly clipped to their own tile: no more overlap between the previews and no bleed over the page edges. / Les deux aperçus sont maintenant strictement rognés à leur propre tuile : plus de chevauchement entre les aperçus et plus de débordement sur les bords de la page.",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.4/Notes-3.ipa",
           "size": 17357776,
           "minOSVersion": "15.0"
@@ -441,7 +562,10 @@
           "version": "2.4.3",
           "buildVersion": "243",
           "date": "2026-12-03T21:56:57Z",
-          "localizedDescription": "**2.4.3 — Home screen wallpaper fixes / correctifs fond d'écran**\n\n- **Preview proportions fixed**: the wallpaper previews keep a real phone shape and the image no longer stretches the settings page. / **Aperçus corrigés** : les aperçus de fond d'écran gardent une forme d'écran réaliste et l'image ne déforme plus la page de réglages.\n- **Independent light / dark slots**: setting just the light OR the dark wallpaper no longer fills the other slot. \"Same image if only one is chosen\" is now off by default (toggle still available). / **Emplacements indépendants** : ajouter seulement le fond clair OU le fond sombre ne remplit plus l'autre emplacement. « Même image si une seule est choisie » est désactivé par défaut (l'interrupteur reste disponible).",
+          "localizedDescription": "**2.4.3 — Home screen wallpaper fixes / correctifs fond d'écran**
+
+- **Preview proportions fixed**: the wallpaper previews keep a real phone shape and the image no longer stretches the settings page. / **Aperçus corrigés** : les aperçus de fond d'écran gardent une forme d'écran réaliste et l'image ne déforme plus la page de réglages.
+- **Independent light / dark slots**: setting just the light OR the dark wallpaper no longer fills the other slot. "Same image if only one is chosen" is now off by default (toggle still available). / **Emplacements indépendants** : ajouter seulement le fond clair OU le fond sombre ne remplit plus l'autre emplacement. « Même image si une seule est choisie » est désactivé par défaut (l'interrupteur reste disponible).",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.3/Notes-3.ipa",
           "size": 17358515,
           "minOSVersion": "15.0"
@@ -450,7 +574,11 @@
           "version": "2.4.2",
           "buildVersion": "242",
           "date": "2026-12-03T21:31:49Z",
-          "localizedDescription": "**2.4.2 — Multiple Note's**\n\n- \"Simultaneous multi-containers\" becomes **Multiple Note's**: the settings page now gives direct download links for **Note's 2** and **Note's 3** instead of re-packaged LiveContainer 2/3. / « Multi-conteneurs simultanés » devient **Multiples Note's** : la page Réglages donne maintenant des liens directs pour télécharger **Note's 2** et **Note's 3** au lieu des LiveContainer 2/3 re-packagés.\n- **Note's 2 & 3 are secondary copies**: same features as before **plus interface customization**, but they do not install guest apps — install everything from Note's and convert the apps to *shared apps* to use them everywhere. / **Note's 2 et 3 sont des copies secondaires** : mêmes fonctionnalités **plus la personnalisation de l'interface**, mais elles n'installent pas d'apps invitées — installez tout depuis Note's et convertissez les apps en *apps partagées* pour les utiliser partout.\n- Launch priority of the copies for shared apps: Note's / Note's 2 / Note's 3.",
+          "localizedDescription": "**2.4.2 — Multiple Note's**
+
+- "Simultaneous multi-containers" becomes **Multiple Note's**: the settings page now gives direct download links for **Note's 2** and **Note's 3** instead of re-packaged LiveContainer 2/3. / « Multi-conteneurs simultanés » devient **Multiples Note's** : la page Réglages donne maintenant des liens directs pour télécharger **Note's 2** et **Note's 3** au lieu des LiveContainer 2/3 re-packagés.
+- **Note's 2 & 3 are secondary copies**: same features as before **plus interface customization**, but they do not install guest apps — install everything from Note's and convert the apps to *shared apps* to use them everywhere. / **Note's 2 et 3 sont des copies secondaires** : mêmes fonctionnalités **plus la personnalisation de l'interface**, mais elles n'installent pas d'apps invitées — installez tout depuis Note's et convertissez les apps en *apps partagées* pour les utiliser partout.
+- Launch priority of the copies for shared apps: Note's / Note's 2 / Note's 3.",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.2/Notes-3.ipa",
           "size": 17359066,
           "minOSVersion": "15.0"
@@ -459,7 +587,10 @@
           "version": "2.4.1",
           "buildVersion": "241",
           "date": "2026-12-03T20:13:38Z",
-          "localizedDescription": "**2.4.1 — fix / correctif**\n\n- **Fix: changing the app icon now works** (Settings › App icon). / **Correctif : le changement d'icône fonctionne maintenant** (Réglages › Icône de l'app).\n- If the system still refuses, an alert now shows the exact reason. / Si le système refuse encore, une alerte affiche la raison exacte.",
+          "localizedDescription": "**2.4.1 — fix / correctif**
+
+- **Fix: changing the app icon now works** (Settings › App icon). / **Correctif : le changement d'icône fonctionne maintenant** (Réglages › Icône de l'app).
+- If the system still refuses, an alert now shows the exact reason. / Si le système refuse encore, une alerte affiche la raison exacte.",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.1/Notes-3.ipa",
           "size": 17366564,
           "minOSVersion": "15.0"
@@ -468,7 +599,14 @@
           "version": "2.4.0",
           "buildVersion": "240",
           "date": "2026-12-03T18:50:46Z",
-          "localizedDescription": "**New in 2.4**\n\n- **Choose the app icon** — Settings › App icon: red, blue, green, purple, pink or black hat. / **Icône au choix** — Réglages › Icône de l'app : chapeau rouge, bleu, vert, violet, rose ou noir.\n- **Cancel button** while an export/import is running. / **Bouton Annuler** pendant un export/import.\n- **Import directly from the Files app** — the picker opens right away. / **Import direct depuis l'app Fichiers** — le sélecteur s'ouvre immédiatement.\n- **Note's 2 & Note's 3** — same app, separate bundles (red / blue hat) so several copies can live side by side, each with its own data. / **Note's 2 et Note's 3** — même app, bundles séparés (chapeau rouge / bleu) pour installer plusieurs copies côte à côte, chacune avec ses données.\n\nDownloads / Téléchargements : `Notes.ipa` (Note's) · `Notes-2.ipa` (Note's 2) · `Notes-3.ipa` (Note's 3) · `Notes-LiveContainer.ipa` (hôte LiveContainer)",
+          "localizedDescription": "**New in 2.4**
+
+- **Choose the app icon** — Settings › App icon: red, blue, green, purple, pink or black hat. / **Icône au choix** — Réglages › Icône de l'app : chapeau rouge, bleu, vert, violet, rose ou noir.
+- **Cancel button** while an export/import is running. / **Bouton Annuler** pendant un export/import.
+- **Import directly from the Files app** — the picker opens right away. / **Import direct depuis l'app Fichiers** — le sélecteur s'ouvre immédiatement.
+- **Note's 2 & Note's 3** — same app, separate bundles (red / blue hat) so several copies can live side by side, each with its own data. / **Note's 2 et Note's 3** — même app, bundles séparés (chapeau rouge / bleu) pour installer plusieurs copies côte à côte, chacune avec ses données.
+
+Downloads / Téléchargements : `Notes.ipa` (Note's) · `Notes-2.ipa` (Note's 2) · `Notes-3.ipa` (Note's 3) · `Notes-LiveContainer.ipa` (hôte LiveContainer)",
           "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.0/Notes-3.ipa",
           "size": 14687162,
           "minOSVersion": "15.0"
@@ -522,7 +660,10 @@
       },
       "version": "2.4.8",
       "versionDate": "2026-12-05T15:39:42Z",
-      "versionDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**\n\n- Shared apps now **always launch in the Note's copy at the top of the \"Multiple Note's\" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.\n- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
+      "versionDescription": "**2.4.8 — launch priority enforced / priorité de lancement appliquée**
+
+- Shared apps now **always launch in the Note's copy at the top of the "Multiple Note's" launch priority**, no matter which copy you started the launch from (previously they opened in the copy you tapped from). The app keeps its container, launch URL and JIT settings. / Les apps partagées se lancent désormais **toujours dans la copie Note's en tête de la priorité de lancement « Multiples Note's »**, peu importe la copie depuis laquelle vous lancez (auparavant elles s'ouvraient dans la copie du lancement). L'app conserve son conteneur, son URL de lancement et ses réglages JIT.
+- The launch priority list now correctly recognizes Note's 2 and Note's 3 (the saved order was previously ignored when picking copies for shortcuts, share sheet and multitask handoff). / La liste de priorité reconnaît désormais correctement Note's 2 et Note's 3 (l'ordre enregistré était auparavant ignoré lors du choix de la copie pour les raccourcis, le menu partage et le relais multitâche).",
       "downloadURL": "https://github.com/anonymousdev-1/Note-s/releases/download/v2.4.8/Notes-3.ipa",
       "size": 17366449,
       "beta": false,
@@ -533,7 +674,23 @@
       "bundleIdentifier": "com.anonymousdev-1.calculette-vault",
       "developerName": "anonymousdev-1",
       "subtitle": "A real calculator that secretly launches one hidden app.",
-      "localizedDescription": "A real iOS 26-style calculator that secretly launches one hidden app. Type your code, then \"=\".\n\n• Only a calculator when opened: no menu, no tab bar, nothing suspicious.\n• App code + \"=\" launches the hidden app (an .ipa you choose) instantly, full screen.\n• Admin code + \"=\" opens the secret Administration panel: hidden app, certificate, language, tweaks, backups.\n• On-device signing without a computer (JIT-Less), certificate refresh from SideStore.\n• Works on its own (SideStore / AltStore) or nested inside Note's. 34 languages.\n\n—\n\nUne vraie calculatrice façon iOS 26 qui lance en secret une app cachée. Tapez votre code, puis « = ».\n\n• Rien qu'une calculatrice à l'ouverture : pas de menu, pas de barre d'onglets, rien de suspect.\n• Code App + « = » lance instantanément l'app cachée (une .ipa de votre choix), en plein écran.\n• Code Admin + « = » ouvre le panneau Administration secret : app cachée, certificat, langue, tweaks, sauvegardes.\n• Signature sur l'appareil sans ordinateur (JIT-Less), certificat actualisé depuis SideStore.\n• Fonctionne seule (SideStore / AltStore) ou à l'intérieur de Note's. 34 langues.",
+      "localizedDescription": "A real iOS 26-style calculator that secretly launches one hidden app. Type your code, then "=".
+
+• Only a calculator when opened: no menu, no tab bar, nothing suspicious.
+• App code + "=" launches the hidden app (an .ipa you choose) instantly, full screen.
+• Admin code + "=" opens the secret Administration panel: hidden app, certificate, language, tweaks, backups.
+• On-device signing without a computer (JIT-Less), certificate refresh from SideStore.
+• Works on its own (SideStore / AltStore) or nested inside Note's. 34 languages.
+
+—
+
+Une vraie calculatrice façon iOS 26 qui lance en secret une app cachée. Tapez votre code, puis « = ».
+
+• Rien qu'une calculatrice à l'ouverture : pas de menu, pas de barre d'onglets, rien de suspect.
+• Code App + « = » lance instantanément l'app cachée (une .ipa de votre choix), en plein écran.
+• Code Admin + « = » ouvre le panneau Administration secret : app cachée, certificat, langue, tweaks, sauvegardes.
+• Signature sur l'appareil sans ordinateur (JIT-Less), certificat actualisé depuis SideStore.
+• Fonctionne seule (SideStore / AltStore) ou à l'intérieur de Note's. 34 langues.",
       "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/calculette_vault/main/docs/screenshots/icon.png",
       "tintColor": "#FF9F0A",
       "category": "utilities",
@@ -560,7 +717,10 @@
           "version": "1.2.5",
           "buildVersion": "125",
           "date": "2026-12-04T19:55:48Z",
-          "localizedDescription": "**1.2.5 — SideStore certificate refresh cascade / cascade de rafraîchissement du certificat**\n\n- \"Rafraîchir depuis SideStore\" now runs a sequential cascade: 1) callback to itself (calculatrice://), 2) callback to Note's (notes://, needs Note's 2.4.7+), 3) callback to LiveContainer (livecontainer://) — each attempt only runs if the previous one failed. / « Rafraîchir depuis SideStore » exécute désormais une cascade séquentielle : 1) callback vers elle-même (calculatrice://), 2) callback vers Note's (notes://, nécessite Note's 2.4.7+), 3) callback vers LiveContainer (livecontainer://) — chaque test ne s'exécute que si le précédent n'a rien donné.\n- Success is detected either by a direct callback or by the signing certificate changing in the shared stores; a waiting UI with a Cancel button shows the current target. The keychain fallback is unchanged. / Le succès est détecté par callback direct OU par changement du certificat stocké dans les magasins partagés ; une interface d'attente avec un bouton Annuler affiche la cible en cours. Le repli trousseau est inchangé.",
+          "localizedDescription": "**1.2.5 — SideStore certificate refresh cascade / cascade de rafraîchissement du certificat**
+
+- "Rafraîchir depuis SideStore" now runs a sequential cascade: 1) callback to itself (calculatrice://), 2) callback to Note's (notes://, needs Note's 2.4.7+), 3) callback to LiveContainer (livecontainer://) — each attempt only runs if the previous one failed. / « Rafraîchir depuis SideStore » exécute désormais une cascade séquentielle : 1) callback vers elle-même (calculatrice://), 2) callback vers Note's (notes://, nécessite Note's 2.4.7+), 3) callback vers LiveContainer (livecontainer://) — chaque test ne s'exécute que si le précédent n'a rien donné.
+- Success is detected either by a direct callback or by the signing certificate changing in the shared stores; a waiting UI with a Cancel button shows the current target. The keychain fallback is unchanged. / Le succès est détecté par callback direct OU par changement du certificat stocké dans les magasins partagés ; une interface d'attente avec un bouton Annuler affiche la cible en cours. Le repli trousseau est inchangé.",
           "downloadURL": "https://github.com/anonymousdev-1/calculette_vault/releases/download/v1.2.5/Calculatrice.ipa",
           "size": 4995901,
           "minOSVersion": "15.0"
@@ -569,7 +729,11 @@
           "version": "1.2.4",
           "buildVersion": "124",
           "date": "2026-12-03T18:55:40Z",
-          "localizedDescription": "**New in 1.2.4**\n\n- **Certificate options always available** — \"Import/Replace a certificate (.p12)\" is now always visible, even when a certificate is already installed. / **Options certificat toujours visibles** — « Importer/Remplacer un certificat (.p12) » reste affichée même quand un certificat est déjà installé.\n- **Import certificate from SideStore** — also offered when the calculator runs nested inside Note's (best effort: it may not work there). / **Importer depuis SideStore** — proposée aussi quand la Calculatrice tourne dans Note's (au mieux : peut ne pas fonctionner dans ce cas).\n- **Wider SideStore search** — the certificate is looked up in the vault itself, LiveContainer, SideStore and AltStore keychain services. / **Recherche élargie** — le certificat est cherché dans les trousseaux de la Calculatrice elle-même, de LiveContainer, de SideStore et d'AltStore.",
+          "localizedDescription": "**New in 1.2.4**
+
+- **Certificate options always available** — "Import/Replace a certificate (.p12)" is now always visible, even when a certificate is already installed. / **Options certificat toujours visibles** — « Importer/Remplacer un certificat (.p12) » reste affichée même quand un certificat est déjà installé.
+- **Import certificate from SideStore** — also offered when the calculator runs nested inside Note's (best effort: it may not work there). / **Importer depuis SideStore** — proposée aussi quand la Calculatrice tourne dans Note's (au mieux : peut ne pas fonctionner dans ce cas).
+- **Wider SideStore search** — the certificate is looked up in the vault itself, LiveContainer, SideStore and AltStore keychain services. / **Recherche élargie** — le certificat est cherché dans les trousseaux de la Calculatrice elle-même, de LiveContainer, de SideStore et d'AltStore.",
           "downloadURL": "https://github.com/anonymousdev-1/calculette_vault/releases/download/v1.2.4/Calculatrice.ipa",
           "size": 4987611,
           "minOSVersion": "15.0"
@@ -578,7 +742,25 @@
           "version": "1.2.3",
           "buildVersion": "123",
           "date": "2026-12-02T20:43:18Z",
-          "localizedDescription": "## Calculatrice 1.2.3\n\n### 🇬🇧 English\n- **First release on this repository.**\n- **New bundle ID: `com.anonymousdev-1.calculette-vault`.** It installs as a new app next to older versions, which used `com.calcvault.calculatrice`. You will set your codes again and re-import your hidden app.\n- **Support buttons** at the bottom of Administration: *Support me on Ko-fi* and *My GitHub*, translated into the 34 languages.\n- The footer now shows the real app version.\n- Works standalone (SideStore) and inside [Note's](https://github.com/anonymousdev-1/Note-s), where it uses Note's certificate.\n\n**Install:** download `Calculatrice.ipa`, then add it in SideStore (or inside Note's).\n\n### 🇫🇷 Français\n- **Première version sur ce dépôt.**\n- **Nouvel identifiant : `com.anonymousdev-1.calculette-vault`.** Calculatrice s'installe comme une nouvelle app, à côté des anciennes versions, qui utilisaient `com.calcvault.calculatrice`. Vous recréerez vos codes et réimporterez votre app cachée.\n- **Boutons de soutien** en bas d'Administration : *Me soutenir sur Ko-fi* et *Mon GitHub*, traduits dans les 34 langues.\n- Le pied de page affiche maintenant la vraie version de l'app.\n- Fonctionne seule (SideStore) et dans [Note's](https://github.com/anonymousdev-1/Note-s), où elle utilise le certificat de Note's.\n\n**Installation :** téléchargez `Calculatrice.ipa`, puis ajoutez-le dans SideStore (ou dans Note's).",
+          "localizedDescription": "## Calculatrice 1.2.3
+
+### 🇬🇧 English
+- **First release on this repository.**
+- **New bundle ID: `com.anonymousdev-1.calculette-vault`.** It installs as a new app next to older versions, which used `com.calcvault.calculatrice`. You will set your codes again and re-import your hidden app.
+- **Support buttons** at the bottom of Administration: *Support me on Ko-fi* and *My GitHub*, translated into the 34 languages.
+- The footer now shows the real app version.
+- Works standalone (SideStore) and inside [Note's](https://github.com/anonymousdev-1/Note-s), where it uses Note's certificate.
+
+**Install:** download `Calculatrice.ipa`, then add it in SideStore (or inside Note's).
+
+### 🇫🇷 Français
+- **Première version sur ce dépôt.**
+- **Nouvel identifiant : `com.anonymousdev-1.calculette-vault`.** Calculatrice s'installe comme une nouvelle app, à côté des anciennes versions, qui utilisaient `com.calcvault.calculatrice`. Vous recréerez vos codes et réimporterez votre app cachée.
+- **Boutons de soutien** en bas d'Administration : *Me soutenir sur Ko-fi* et *Mon GitHub*, traduits dans les 34 langues.
+- Le pied de page affiche maintenant la vraie version de l'app.
+- Fonctionne seule (SideStore) et dans [Note's](https://github.com/anonymousdev-1/Note-s), où elle utilise le certificat de Note's.
+
+**Installation :** téléchargez `Calculatrice.ipa`, puis ajoutez-le dans SideStore (ou dans Note's).",
           "downloadURL": "https://github.com/anonymousdev-1/calculette_vault/releases/download/v1.2.3/Calculatrice.ipa",
           "size": 4987172,
           "minOSVersion": "15.0"
@@ -632,7 +814,10 @@
       },
       "version": "1.2.5",
       "versionDate": "2026-12-04T19:55:48Z",
-      "versionDescription": "**1.2.5 — SideStore certificate refresh cascade / cascade de rafraîchissement du certificat**\n\n- \"Rafraîchir depuis SideStore\" now runs a sequential cascade: 1) callback to itself (calculatrice://), 2) callback to Note's (notes://, needs Note's 2.4.7+), 3) callback to LiveContainer (livecontainer://) — each attempt only runs if the previous one failed. / « Rafraîchir depuis SideStore » exécute désormais une cascade séquentielle : 1) callback vers elle-même (calculatrice://), 2) callback vers Note's (notes://, nécessite Note's 2.4.7+), 3) callback vers LiveContainer (livecontainer://) — chaque test ne s'exécute que si le précédent n'a rien donné.\n- Success is detected either by a direct callback or by the signing certificate changing in the shared stores; a waiting UI with a Cancel button shows the current target. The keychain fallback is unchanged. / Le succès est détecté par callback direct OU par changement du certificat stocké dans les magasins partagés ; une interface d'attente avec un bouton Annuler affiche la cible en cours. Le repli trousseau est inchangé.",
+      "versionDescription": "**1.2.5 — SideStore certificate refresh cascade / cascade de rafraîchissement du certificat**
+
+- "Rafraîchir depuis SideStore" now runs a sequential cascade: 1) callback to itself (calculatrice://), 2) callback to Note's (notes://, needs Note's 2.4.7+), 3) callback to LiveContainer (livecontainer://) — each attempt only runs if the previous one failed. / « Rafraîchir depuis SideStore » exécute désormais une cascade séquentielle : 1) callback vers elle-même (calculatrice://), 2) callback vers Note's (notes://, nécessite Note's 2.4.7+), 3) callback vers LiveContainer (livecontainer://) — chaque test ne s'exécute que si le précédent n'a rien donné.
+- Success is detected either by a direct callback or by the signing certificate changing in the shared stores; a waiting UI with a Cancel button shows the current target. The keychain fallback is unchanged. / Le succès est détecté par callback direct OU par changement du certificat stocké dans les magasins partagés ; une interface d'attente avec un bouton Annuler affiche la cible en cours. Le repli trousseau est inchangé.",
       "downloadURL": "https://github.com/anonymousdev-1/calculette_vault/releases/download/v1.2.5/Calculatrice.ipa",
       "size": 4995901,
       "beta": false,
@@ -643,7 +828,27 @@
       "bundleIdentifier": "com.anonymousdev-1.calcul-ette",
       "developerName": "anonymousdev-1",
       "subtitle": "🔞 18+ · Native Pornhub player hidden behind a calculator.",
-      "localizedDescription": "🔞 18+ ONLY. A 100 % native iOS video player for Pornhub, hidden behind a working calculator. Unofficial client, not affiliated with Pornhub / Aylo.\n\n• Calculator decoy and passcode lock (4, 6, 8 digits or custom length), Face ID / Touch ID.\n• Home, Suggestions with infinite scroll, Shorties, search, account, history, playlists.\n• Encrypted offline downloads (AES-256) with auto-resume, speed and time remaining.\n• Optional recording during playback (camera only when you tap Record).\n• External VPN check, 34 languages, iPhone SE to iPad Pro 13\".\n\nScreenshots: thumbnails are hidden and explicit text is blurred, for obvious reasons.\n\n—\n\n🔞 RÉSERVÉ AUX 18 ANS ET PLUS. Un lecteur vidéo iOS 100 % natif pour Pornhub, caché derrière une calculatrice qui fonctionne. Client non officiel, sans lien avec Pornhub / Aylo.\n\n• Calculatrice leurre et code d'accès (4, 6, 8 chiffres ou longueur au choix), Face ID / Touch ID.\n• Accueil, Suggestions en défilement infini, Shorties, recherche, compte, historique, playlists.\n• Téléchargements hors ligne chiffrés (AES-256) avec reprise automatique, vitesse et temps restant.\n• Enregistrement optionnel pendant la lecture (caméra seulement quand vous touchez Filmer).\n• Vérification du VPN externe, 34 langues, de l'iPhone SE à l'iPad Pro 13\".\n\nCaptures : les miniatures sont masquées et les textes explicites floutés, pour des raisons évidentes.",
+      "localizedDescription": "🔞 18+ ONLY. A 100 % native iOS video player for Pornhub, hidden behind a working calculator. Unofficial client, not affiliated with Pornhub / Aylo.
+
+• Calculator decoy and passcode lock (4, 6, 8 digits or custom length), Face ID / Touch ID.
+• Home, Suggestions with infinite scroll, Shorties, search, account, history, playlists.
+• Encrypted offline downloads (AES-256) with auto-resume, speed and time remaining.
+• Optional recording during playback (camera only when you tap Record).
+• External VPN check, 34 languages, iPhone SE to iPad Pro 13".
+
+Screenshots: thumbnails are hidden and explicit text is blurred, for obvious reasons.
+
+—
+
+🔞 RÉSERVÉ AUX 18 ANS ET PLUS. Un lecteur vidéo iOS 100 % natif pour Pornhub, caché derrière une calculatrice qui fonctionne. Client non officiel, sans lien avec Pornhub / Aylo.
+
+• Calculatrice leurre et code d'accès (4, 6, 8 chiffres ou longueur au choix), Face ID / Touch ID.
+• Accueil, Suggestions en défilement infini, Shorties, recherche, compte, historique, playlists.
+• Téléchargements hors ligne chiffrés (AES-256) avec reprise automatique, vitesse et temps restant.
+• Enregistrement optionnel pendant la lecture (caméra seulement quand vous touchez Filmer).
+• Vérification du VPN externe, 34 langues, de l'iPhone SE à l'iPad Pro 13".
+
+Captures : les miniatures sont masquées et les textes explicites floutés, pour des raisons évidentes.",
       "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/calcul-ette/main/docs/screenshots/icon.png",
       "tintColor": "#F7931E",
       "category": "entertainment",
@@ -672,7 +877,23 @@
           "version": "4.4.4",
           "buildVersion": "53",
           "date": "2026-12-02T21:15:18Z",
-          "localizedDescription": "## calcul'ette 4.4.4\n\n> 🔞 **18+ only.** Unofficial Pornhub video client hidden behind a working calculator. Not affiliated with Pornhub / Aylo.\n\n### 🇬🇧 English\n- **New bundle ID** `com.anonymousdev-1.calcul-ette` — installs as a new app next to older versions (data from previous versions is not migrated).\n- **Support** section at the bottom of Settings: Ko-fi button and link to GitHub.\n- Clean project: a single `calcul-ette.xcodeproj`, sources without version suffixes.\n- Install with SideStore, AltStore, or Note's (unsigned IPA, sign it yourself).\n\n### 🇫🇷 Français\n- **Nouvel identifiant** `com.anonymousdev-1.calcul-ette` : s'installe comme une nouvelle app à côté des anciennes versions (les données des versions précédentes ne sont pas reprises).\n- Section **Soutien** en bas des Réglages : bouton Ko-fi et lien vers GitHub.\n- Projet nettoyé : un seul `calcul-ette.xcodeproj`, sources sans suffixe de version.\n- Installation avec SideStore, AltStore ou Note's (IPA non signée, à signer soi-même).\n\n> 🔞 **Réservé aux 18 ans et plus.** Client vidéo Pornhub non officiel caché derrière une vraie calculatrice. Aucun lien avec Pornhub / Aylo.",
+          "localizedDescription": "## calcul'ette 4.4.4
+
+> 🔞 **18+ only.** Unofficial Pornhub video client hidden behind a working calculator. Not affiliated with Pornhub / Aylo.
+
+### 🇬🇧 English
+- **New bundle ID** `com.anonymousdev-1.calcul-ette` — installs as a new app next to older versions (data from previous versions is not migrated).
+- **Support** section at the bottom of Settings: Ko-fi button and link to GitHub.
+- Clean project: a single `calcul-ette.xcodeproj`, sources without version suffixes.
+- Install with SideStore, AltStore, or Note's (unsigned IPA, sign it yourself).
+
+### 🇫🇷 Français
+- **Nouvel identifiant** `com.anonymousdev-1.calcul-ette` : s'installe comme une nouvelle app à côté des anciennes versions (les données des versions précédentes ne sont pas reprises).
+- Section **Soutien** en bas des Réglages : bouton Ko-fi et lien vers GitHub.
+- Projet nettoyé : un seul `calcul-ette.xcodeproj`, sources sans suffixe de version.
+- Installation avec SideStore, AltStore ou Note's (IPA non signée, à signer soi-même).
+
+> 🔞 **Réservé aux 18 ans et plus.** Client vidéo Pornhub non officiel caché derrière une vraie calculatrice. Aucun lien avec Pornhub / Aylo.",
           "downloadURL": "https://github.com/anonymousdev-1/calcul-ette/releases/download/v4.4.4/calculette_V44_4.ipa",
           "size": 2934576,
           "minOSVersion": "15.0"
@@ -689,7 +910,23 @@
       },
       "version": "4.4.4",
       "versionDate": "2026-12-02T21:15:18Z",
-      "versionDescription": "## calcul'ette 4.4.4\n\n> 🔞 **18+ only.** Unofficial Pornhub video client hidden behind a working calculator. Not affiliated with Pornhub / Aylo.\n\n### 🇬🇧 English\n- **New bundle ID** `com.anonymousdev-1.calcul-ette` — installs as a new app next to older versions (data from previous versions is not migrated).\n- **Support** section at the bottom of Settings: Ko-fi button and link to GitHub.\n- Clean project: a single `calcul-ette.xcodeproj`, sources without version suffixes.\n- Install with SideStore, AltStore, or Note's (unsigned IPA, sign it yourself).\n\n### 🇫🇷 Français\n- **Nouvel identifiant** `com.anonymousdev-1.calcul-ette` : s'installe comme une nouvelle app à côté des anciennes versions (les données des versions précédentes ne sont pas reprises).\n- Section **Soutien** en bas des Réglages : bouton Ko-fi et lien vers GitHub.\n- Projet nettoyé : un seul `calcul-ette.xcodeproj`, sources sans suffixe de version.\n- Installation avec SideStore, AltStore ou Note's (IPA non signée, à signer soi-même).\n\n> 🔞 **Réservé aux 18 ans et plus.** Client vidéo Pornhub non officiel caché derrière une vraie calculatrice. Aucun lien avec Pornhub / Aylo.",
+      "versionDescription": "## calcul'ette 4.4.4
+
+> 🔞 **18+ only.** Unofficial Pornhub video client hidden behind a working calculator. Not affiliated with Pornhub / Aylo.
+
+### 🇬🇧 English
+- **New bundle ID** `com.anonymousdev-1.calcul-ette` — installs as a new app next to older versions (data from previous versions is not migrated).
+- **Support** section at the bottom of Settings: Ko-fi button and link to GitHub.
+- Clean project: a single `calcul-ette.xcodeproj`, sources without version suffixes.
+- Install with SideStore, AltStore, or Note's (unsigned IPA, sign it yourself).
+
+### 🇫🇷 Français
+- **Nouvel identifiant** `com.anonymousdev-1.calcul-ette` : s'installe comme une nouvelle app à côté des anciennes versions (les données des versions précédentes ne sont pas reprises).
+- Section **Soutien** en bas des Réglages : bouton Ko-fi et lien vers GitHub.
+- Projet nettoyé : un seul `calcul-ette.xcodeproj`, sources sans suffixe de version.
+- Installation avec SideStore, AltStore ou Note's (IPA non signée, à signer soi-même).
+
+> 🔞 **Réservé aux 18 ans et plus.** Client vidéo Pornhub non officiel caché derrière une vraie calculatrice. Aucun lien avec Pornhub / Aylo.",
       "downloadURL": "https://github.com/anonymousdev-1/calcul-ette/releases/download/v4.4.4/calculette_V44_4.ipa",
       "size": 2934576,
       "beta": false,
@@ -700,7 +937,25 @@
       "bundleIdentifier": "com.anonymousdev-1.snapfill",
       "developerName": "anonymousdev-1",
       "subtitle": "Prefill the Snapchat streak restore form and submit it in one tap.",
-      "localizedDescription": "Prefill the Snapchat Streak Restoration request form and submit it in one tap. 100% native iOS, no WebView.\n\n• Reproduces the Snapchat streak restore form in a pure native SwiftUI interface.\n• Every field is pre-filled from a profile you configure in Settings (email, username, account email, mobile, description).\n• Multiple profiles: create, edit, delete and switch the active one, stored locally.\n• Only the last two fields stay free: the chat type (friend or group) and the friend's username / group name.\n• Submit sends the request directly to Snapchat support through the same anonymous API the web form uses.\n• Unsigned IPA, installed with LiveContainer / SideStore / FlareStore. 39 languages.\n\n—\n\nPré-remplir le formulaire de demande de restauration de streak Snapchat et le soumettre en un clic. 100 % natif iOS, sans WebView.\n\n• Reproduit le formulaire de restauration de streak Snapchat dans une interface SwiftUI 100 % native.\n• Tous les champs sont pré-remplis à partir d'un profil configuré dans les Réglages (e-mail, nom d'utilisateur, e-mail du compte, mobile, description).\n• Plusieurs profils : créer, modifier, supprimer et choisir le profil actif, stockés localement.\n• Seuls les 2 derniers champs restent libres : le type de conversation (ami ou groupe) et le nom de l'ami / du groupe.\n• Soumettre envoie la demande directement au support Snapchat via la même API anonyme que le formulaire web.\n• IPA non signé, installable via LiveContainer / SideStore / FlareStore. 39 langues.",
+      "localizedDescription": "Prefill the Snapchat Streak Restoration request form and submit it in one tap. 100% native iOS. A minimal WebView only generates the reCAPTCHA token that makes Snapchat process the request.
+
+• Reproduces the Snapchat streak restore form in a pure native SwiftUI interface.
+• Every field is pre-filled from a profile you configure in Settings (email, username, account email, mobile, description).
+• Multiple profiles: create, edit, delete and switch the active one, stored locally.
+• Only the last two fields stay free: the chat type (friend or group) and the friend's username / group name.
+• Submit sends the request directly to Snapchat support through the same anonymous API the web form uses.
+• Unsigned IPA, installed with LiveContainer / SideStore / FlareStore. 39 languages.
+
+—
+
+Pré-remplir le formulaire de demande de restauration de streak Snapchat et le soumettre en un clic. 100 % natif iOS. Un WebView minimal ne génère que le token reCAPTCHA qui fait traiter la demande par Snapchat.
+
+• Reproduit le formulaire de restauration de streak Snapchat dans une interface SwiftUI 100 % native.
+• Tous les champs sont pré-remplis à partir d'un profil configuré dans les Réglages (e-mail, nom d'utilisateur, e-mail du compte, mobile, description).
+• Plusieurs profils : créer, modifier, supprimer et choisir le profil actif, stockés localement.
+• Seuls les 2 derniers champs restent libres : le type de conversation (ami ou groupe) et le nom de l'ami / du groupe.
+• Soumettre envoie la demande directement au support Snapchat via la même API anonyme que le formulaire web.
+• IPA non signé, installable via LiveContainer / SideStore / FlareStore. 39 langues.",
       "iconURL": "https://raw.githubusercontent.com/anonymousdev-1/snapfill/main/docs/screenshots/icon.png",
       "tintColor": "#00C7FF",
       "category": "utilities",
