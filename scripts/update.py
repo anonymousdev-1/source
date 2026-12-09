@@ -152,12 +152,19 @@ def main():
             })
         print(f"{repo_name}: {len(versions)} version(s), latest {latest['version']} ({latest['buildVersion']})", file=sys.stderr)
 
+    # Manual entries are used for explicitly labelled test builds hosted outside
+    # GitHub releases. Keep them through every scheduled refresh.
+    for manual in config.get("manualApps", []):
+        if any(a["bundleIdentifier"] == manual["bundleIdentifier"] for a in apps):
+            raise ValueError("Duplicate bundle identifier: " + manual["bundleIdentifier"])
+        apps.append(manual)
+
     src = dict(config["source"])
     src["apps"] = apps
     src["news"] = sorted(news, key=lambda n: n["date"], reverse=True)[:MAX_NEWS]
 
     # Keep the per-version cache in a separate file so apps.json stays clean.
-    cache = {v["downloadURL"]: v["_perm"] for a in apps for v in a["versions"]}
+    cache = {v["downloadURL"]: v["_perm"] for a in apps for v in a["versions"] if "_perm" in v}
     for a in apps:
         for v in a["versions"]:
             v.pop("_perm", None)
